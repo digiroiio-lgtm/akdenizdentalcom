@@ -5,7 +5,7 @@ ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
 LANGS = ["en", "de", "pl", "ro", "ru"]
 ISO639 = {"en", "de", "pl", "ro", "ru"}
 ISO3166 = {"GB", "IE", "DE", "AT", "CH", "PL", "RO", "MD", "RU"}
-REDIRECTED = {r["source"].lstrip("/") for r in json.load(open(ROOT.parent / "vercel.json")).get("redirects", [])}
+REDIRECTED = {r["source"].lstrip("/") for r in json.load(open(ROOT.parent / "vercel.json")).get("redirects", []) if not r["source"].endswith("/index")}
 
 def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
 def rel_of(url):

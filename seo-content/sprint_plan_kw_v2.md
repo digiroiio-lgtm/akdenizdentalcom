@@ -53,11 +53,11 @@ Kalıp: tedavi + ülke/şehir + fiyat. Veri Semrush'tan, Aralık 2026. Ölçüm 
 
 | Dil | Şablon | Örnek |
 |---|---|---|
-| EN | [Tedavi] in Turkey: Price from £X \| Antalya | All-on-4 in Turkey: Price from £1,900 \| Antalya |
-| DE | [Tedavi] Türkei: Kosten ab X £ \| Antalya | All-on-4 Türkei: Kosten ab 1.900 £ \| Antalya |
-| PL | [Tedavi] w Turcji – cena od X £ \| Antalya | Implanty All-on-4 w Turcji – cena od 1900 £ |
-| RO | [Tedavi]: preț de la X £ \| Antalya, Turcia | All-on-4: preț de la 1.900 £ \| Antalya, Turcia |
-| RU | [Tedavi]: цена от X £ \| Анталья, Турция | All-on-4: цена от 1 900 £ \| Анталья, Турция |
+| EN | [Tedavi] in Turkey: Price from €X \| Antalya | All-on-4 in Turkey: Price from €3,500 \| Antalya |
+| DE | [Tedavi] Türkei: Kosten ab X € \| Antalya | All-on-4 Türkei: Kosten ab 3.500 € \| Antalya |
+| PL | [Tedavi] w Turcji – cena od X € \| Antalya | Implanty All-on-4 w Turcji – cena od 3500 € |
+| RO | [Tedavi]: preț de la X € \| Antalya, Turcia | All-on-4: preț de la 3.500 € \| Antalya, Turcia |
+| RU | [Tedavi]: цена от X € \| Анталья, Турция | All-on-4: цена от 3 500 € \| Анталья, Турция |
 
 Fiyatı olmayan sayfalarda rakam yerine "Price/Kosten/Cena/Preț/Цена" kelimesi kullanılır. Bu sayfalar: implant, beyazlatma, diş eti.
 
@@ -66,5 +66,5 @@ Fiyatı olmayan sayfalarda rakam yerine "Price/Kosten/Cena/Preț/Цена" kelim
 | Konu | Neden |
 |---|---|
 | İmplant (tek diş), beyazlatma ve diş eti için "…'dan başlayan" fiyat | Bu sayfalarda yayınlanmış fiyat yok; title ve description'a rakam yazamıyorum. Fiyat gelmezse sadece "fiyat" kelimesiyle ilerlerim. |
-| Para birimi tercihi | EN/RO/RU için £, DE/PL için € daha doğal olabilir. Şu an çoğu fiyat £ cinsinden. |
+| Para birimi | Karar verildi: fiyatlar euro (€). E-max "200 £'dan" fiyatının euro karşılığı hâlâ gerekli. |
 | Onay | S1 ile başlayayım mı? S1 düşük riskli; sadece title ve description değişiyor. |

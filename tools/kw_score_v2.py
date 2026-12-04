@@ -36,7 +36,7 @@ for l in ["en", "de", "pl", "ro", "ru"]:
         m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', t); desc = html.unescape(m.group(1)) if m else ""
         h1 = text(re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S).group(1))
         h2 = [text(x) for x in re.findall(r"<h2[^>]*>(.*?)</h2>", t, re.S)]
-        body = re.sub(r"<(script|style|header|footer|nav)\b.*?</\1>", " ", t, flags=re.S | re.I)
+        body = re.sub(r"<(script|style|header|footer|nav|aside)\b.*?</\1>", " ", t, flags=re.S | re.I)
         body = re.sub(r"<!--.*?-->", " ", body, flags=re.S)
         m = re.search(r'class="pbmit-tbar-title"', body); body = body[m.start():] if m else body
         bt = text(body).lower(); words = len(bt.split()) or 1

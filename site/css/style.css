@@ -531,7 +531,7 @@
 	position: relative;
 }
 .simple-process-box:before{
-	background: url(../images/homepage-3/bg/step-counter-bg.png) repeat 0 0;
+	background: none;
     content: "";
     position: absolute;
     width: 1366px;
