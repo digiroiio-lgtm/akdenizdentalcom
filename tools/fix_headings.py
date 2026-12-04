@@ -34,14 +34,33 @@ H2_REPLACE = {
  "de/e-max": {"Welche Vorteile haben E-Max-Veneers und Laminat-Veneers?": "Welche Vorteile haben Emax Veneers und Laminat-Veneers?"},
  "ro/e-max": {"Fațete E-Max și fațete laminate: cheia unui zâmbet încrezător": "Fațete dentare E-Max și fațete laminate: cheia unui zâmbet încrezător"},
 }
+# full <title> text (also replaced in og:title / twitter:title / JSON-LD where identical)
+TITLE = {
+ "zirconium-crowns": "Zirconia Crowns in Antalya, Turkey | Akdeniz Dental",
+ "de/zirconium-crowns": "Zirkonkrone in Antalya, Türkei: Kosten | Akdeniz Dental",
+ "de/gum-contouring": "Zahnfleischkorrektur: Ablauf &amp; Risiken | Akdeniz Dental",
+ "pl/gum-contouring": "Plastyka dziąseł w Antalyi, Turcja | Akdeniz Dental",
+ "pl/hollywood-smile": "Hollywood Smile w Turcji – Antalya | Akdeniz Dental",
+ "ro/dental-implants": "Implant dentar în Antalya, Turcia: preț | Akdeniz Dental",
+ "ro/hollywood-smile": "Hollywood Smile în Antalya, Turcia | Akdeniz Dental",
+ "ro/zirconium-crowns": "Coroane zirconiu în Antalya, Turcia: preț | Akdeniz Dental",
+ "ro/teeth-whitening-turkey-antalya": "Albire dinți în Antalya, Turcia: metode și îngrijire",
+ "ro/gum-contouring": "Gingivoplastie: procedură și riscuri | Akdeniz Dental",
+ "ru/dental-implants": "Имплантация зубов в Анталье, Турция | Akdeniz Dental",
+ "ru/gum-contouring": "Гингивопластика в Анталье: процедура и риски | Akdeniz Dental",
+}
 n = 0
-for rel in sorted(set(H1) | set(H3_TO_H2) | set(H2_REPLACE)):
+for rel in sorted(set(H1) | set(H3_TO_H2) | set(H2_REPLACE) | set(TITLE)):
     f = SITE / f"{rel}.html"; t = f.read_text("utf-8"); o = t
     if rel in H1:
         old = re.search(r'<h1 class="pbmit-tbar-title">(.*?)</h1>', t).group(1)
         if old != H1[rel]:
             t = t.replace(f'<h1 class="pbmit-tbar-title">{old}</h1>', f'<h1 class="pbmit-tbar-title">{H1[rel]}</h1>', 1)
             t = re.sub(r'(property="og:title"\s+content=")' + re.escape(old) + '"', r'\g<1>' + H1[rel] + '"', t)
+    if rel in TITLE:
+        old = re.search(r"<title>(.*?)</title>", t).group(1)
+        if old != TITLE[rel]:
+            t = t.replace(old, TITLE[rel])
     if rel in H3_TO_H2:
         it = iter(H3_TO_H2[rel])
         def sub(m):

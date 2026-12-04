@@ -48,3 +48,6 @@ Ayrıca DE ve RO E-max sayfalarında H2 metni düzeltildi.
 - DE/PL/RO/RU sayfalarına EN'deki gibi yeni bölümler eklemek: "fiyat", "öncesi-sonrası", "ne kadar dayanır". Bunun için yeni metin gerekiyor. H2 hedefi 70+.
 
 Kredi: yaklaşık 3.900 kullanıldı, 14.800 kaldı.
+
+## Title güncellemesi
+H1'i değişen 12 sayfanın `<title>`'ı aynı terimlerle güncellendi. Değişiklik og:title, twitter:title ve JSON-LD name alanlarına da uygulandı. EN E-max'ın title'ı zaten "Emax Veneers" olduğu için dokunulmadı.
