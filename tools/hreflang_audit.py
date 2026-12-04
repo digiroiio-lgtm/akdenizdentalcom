@@ -8,7 +8,9 @@ ISO3166 = {"GB", "IE", "DE", "AT", "CH", "PL", "RO", "MD", "RU"}
 REDIRECTED = {r["source"].lstrip("/") for r in json.load(open(ROOT.parent / "vercel.json")).get("redirects", [])}
 
 def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
-def rel_of(url): return url.replace(BASE + "/", "").rstrip("/") or "index"
+def rel_of(url):
+    r = url.replace(BASE + "/", "").rstrip("/") or "index"
+    return r + "/index" if r in ("de", "pl", "ro", "ru") else r
 
 pages = {}
 for f in sorted(ROOT.rglob("*.html")):
@@ -48,7 +50,7 @@ def mark(k, ok, rel, why=""):
     if not ok and len(ex[k]) < 4: ex[k].append(f"{rel} {why}".strip())
 
 for rel, p in idx.items():
-    h = p["hre"]; codes = [c for c, _ in h]; url_self = BASE + "/" if rel == "index" else f"{BASE}/{rel}"
+    h = p["hre"]; codes = [c for c, _ in h]; url_self = BASE + "/" if rel == "index" else (f"{BASE}/{rel[:-6]}" if rel.endswith("/index") else f"{BASE}/{rel}")
     mark("present", bool(h), rel)
     mark("self", any(u == url_self for _, u in h), rel)
     bad = []
@@ -84,7 +86,8 @@ for rel, p in idx.items():
     if not m: continue
     for href in re.findall(r'href="([^"]+)"', m.group(1)):
         sw_tot += 1
-        target = href.replace("../", "").replace(".html", "")
+        target = href.replace("../", "").replace(".html", "").strip("/")
+        target = target + "/index" if target in ("de", "pl", "ro", "ru", "") else target
         sw_ok += target.split("/")[-1] == p["slug"]
 
 out = dict(score=round(score / total * 100, 1), pages=len(idx),

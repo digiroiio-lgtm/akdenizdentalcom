@@ -9,7 +9,7 @@ HREFLANG = {"en": ["en", "en-GB", "en-IE"], "de": ["de", "de-DE", "de-AT", "de-C
             "ro": ["ro", "ro-RO", "ro-MD"], "ru": ["ru", "ru-RU"]}
 
 def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
-def url_of(rel): return BASE + "/" if rel == "index" else f"{BASE}/{rel}"
+def url_of(rel): return BASE + "/" if rel == "index" else (f"{BASE}/{rel[:-6]}" if rel.endswith("/index") else f"{BASE}/{rel}")
 
 pages = sorted(str(p.relative_to(ROOT))[:-5] for p in ROOT.rglob("*.html"))
 by_slug = {}

@@ -6,6 +6,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/ru/index",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/ro/index",
+      "destination": "/ro",
+      "permanent": true
+    },
+    {
+      "source": "/pl/index",
+      "destination": "/pl",
+      "permanent": true
+    },
+    {
+      "source": "/de/index",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
       "source": "/de/research-style-1",
       "destination": "/de/clinic-gallery",
       "permanent": true

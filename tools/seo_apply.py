@@ -39,7 +39,7 @@ def split(rel):
     return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
 
 def url_of(rel):
-    return BASE + "/" if rel == "index" else f"{BASE}/{rel}"
+    return BASE + "/" if rel == "index" else (f"{BASE}/{rel[:-6]}" if rel.endswith("/index") else f"{BASE}/{rel}")
 
 def esc(s): return html.escape(s, quote=True)
 def plain(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()

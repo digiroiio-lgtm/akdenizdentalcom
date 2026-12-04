@@ -9,7 +9,7 @@ TREAT = {"dental-implants","all-on-4","all-on-6","hollywood-smile","zirconium-cr
 CORE = {"index","our-history","our-team","before-after","faq","services","contact-us","clinic-gallery","akdeniz-dental-lab","blog","dental-finance-turkey"}
 def plain(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
-def url_of(rel): return BASE + "/" if rel == "index" else f"{BASE}/{rel}"
+def url_of(rel): return BASE + "/" if rel == "index" else (f"{BASE}/{rel[:-6]}" if rel.endswith("/index") else f"{BASE}/{rel}")
 def typ(slug): return "Doktor" if slug in DOCTORS else "Tedavi" if slug in TREAT else "Ana" if slug in CORE else "Blog"
 
 pages = {}
@@ -73,6 +73,7 @@ for rel, p in pages.items():
     if "x-default" not in hre: fail("x-default yok", rel)
     for c, h in hre.items():
         tr = h.replace(BASE + "/", "") or "index"
+        tr = tr + "/index" if tr in ("de", "pl", "ro", "ru") else tr
         if tr not in pages: fail("hreflang olmayan sayfaya gidiyor", f"{rel}→{h}")
     if u not in sitemap: fail("Sitemap'te yok", rel)
     if titles[p["title"]] > 1: fail("Tekrar eden title", rel)
@@ -89,9 +90,11 @@ for rel, p in pages.items():
         path = urllib.parse.urlparse(urllib.parse.urljoin(u if rel != "index" else BASE + "/index", h)).path.lstrip("/")
         path = path[:-5] if path.endswith(".html") else path
         path = path or "index"
+        path = path + "/index" if path.rstrip("/") in ("de", "pl", "ro", "ru") else path
         if not ((ROOT / (path + ".html")).exists() or (ROOT / path).is_file()): fail("Kırık iç link", f"{rel}→{h}")
 for s in sitemap:
     tr = s.replace(BASE + "/", "") or "index"
+    tr = tr + "/index" if tr in ("de", "pl", "ro", "ru") else tr
     if tr not in pages: fail("Sitemap'te olmayan sayfa", s)
 
 # ---- output ----

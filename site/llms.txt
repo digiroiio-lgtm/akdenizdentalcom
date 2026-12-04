@@ -26,10 +26,10 @@
 - [Blog](https://akdenizdental.com/blog)
 
 ## Other languages
-- [Deutsch](https://akdenizdental.com/de/index)
-- [Polski](https://akdenizdental.com/pl/index)
-- [Română](https://akdenizdental.com/ro/index)
-- [Русский](https://akdenizdental.com/ru/index)
+- [Deutsch](https://akdenizdental.com/de)
+- [Polski](https://akdenizdental.com/pl)
+- [Română](https://akdenizdental.com/ro)
+- [Русский](https://akdenizdental.com/ru)
 
 ## Optional
 - [Sitemap](https://akdenizdental.com/sitemap.xml)
