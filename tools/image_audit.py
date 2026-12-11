@@ -66,7 +66,10 @@ for f in sorted(ROOT.rglob("*.html")):
 # orphan image files (never referenced anywhere)
 all_html = "".join(p.read_text("utf-8") for p in ROOT.rglob("*.html")) + "".join(p.read_text("utf-8") for p in ROOT.rglob("*.css"))
 img_files = [p for p in (ROOT / "images").rglob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".avif")]
-orphans = [str(p.relative_to(ROOT)) for p in img_files if p.name not in all_html]
+# files Google already indexes (GSC) are never orphans: deleting them loses image-search traffic
+_gp = pathlib.Path(__file__).resolve().parent.parent / "seo-content" / "gsc_protected_files.txt"
+GSC_KEEP = {l.strip().removeprefix("site/") for l in _gp.read_text().splitlines() if l.strip() and not l.startswith("#")} if _gp.exists() else set()
+orphans = [str(p.relative_to(ROOT)) for p in img_files if p.name not in all_html and str(p.relative_to(ROOT)) not in GSC_KEEP]
 orphan_kb = sum((ROOT / o).stat().st_size for o in orphans) // 1024
 
 N = len(rows); U = {r["src"] for r in rows}
