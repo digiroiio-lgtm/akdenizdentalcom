@@ -16,6 +16,11 @@ FOOTER = {"COMPANY", "About Us", "Opening Hours", "FIRMA", "O nas", "Godziny otw
           "Service Details", "Szczegóły dotyczące usług", "Dienstleistungsdetails", "Detalii serviciu", "Детали услуги",
           "How Can We Assist You ?", "How Can We Assist You?", "Jak możemy Ci pomóc ?", "Jak możemy Ci pomóc?",
           "Wie können wir Ihnen weiterhelfen?", "Cum vă putem ajuta?", "Чем мы можем помочь?"}
+# original headings in the wrong language (checked by hand): keep the new localized heading
+WRONG_LANG_HEADINGS = {("de/services", "Лечение"), ("ro/all-on-4", "All-on-4 Zahnimplantate im Ausland, Türkei, Antalya"),
+                       ("pl/all-on-4", "Зубные имплантаты All-on-4")}  # prefix match
+def wrong_lang(rel, text): return (rel.startswith(LANG_PREFIX) and text == "BLOGS") or any(r == rel and text.startswith(x) for r, x in WRONG_LANG_HEADINGS)
+LANG_PREFIX = ("de/", "pl/", "ro/", "ru/")
 # checked by hand: same section, wording and following paragraph both rewritten
 MANUAL_PAIRS = {("dental-implants", "Dental implant types"): "What Types of Dental Implants Are There?"}
 KEEP_NEW_H2 = {"Real Patient Stories from Antalya", "Prawdziwe historie pacjentów z Antalyi", "Uśmiechy naszych pacjentów"}
@@ -40,12 +45,13 @@ def protect(rel, dry):
     if o is None or not f.exists(): return [f"{rel}: skipped (no original or current file)"]
     t = f.read_text("utf-8"); log = []
     ot, ct = title(o), title(t)
-    if ot and ct and ot != ct and ot != GENERIC_TITLE:
+    en = not rel.startswith(LANG_PREFIX)  # non-EN: old titles/descriptions were generic English, keep new localized ones
+    if en and ot and ct and ot != ct and ot != GENERIC_TITLE:
         t = t.replace(ct, ot); log.append(f"title: {ct!r} -> {ot!r}")
     od, cd = desc(o), desc(t)
-    if od and cd and od != cd and not od.startswith(GENERIC_DESC):
+    if en and od and cd and od != cd and not od.startswith(GENERIC_DESC):
         t = t.replace(cd, od); log.append("description restored")
-    if ot and ot != GENERIC_TITLE:  # social titles follow the original page title
+    if en and ot and ot != GENERIC_TITLE:  # social titles follow the original page title
         for k in ("og:title", "twitter:title"):
             om_ = re.search(r'(?:property|name)="' + k + r'"\s+content="([^"]*)"', o)
             cm_ = re.search(r'((?:property|name)="' + k + r'"\s+content=")([^"]*)"', t)
@@ -53,7 +59,7 @@ def protect(rel, dry):
                 t = t[:cm_.start(2)] + om_.group(1) + t[cm_.end(2):]; log.append(f"{k} restored")
     if rel not in WRONG_LANG:
         om, cm = h1(o), h1(t)
-        if om and cm and txt(om.group(2)) != txt(cm.group(2)):
+        if om and cm and txt(om.group(2)) != txt(cm.group(2)) and not wrong_lang(rel, txt(om.group(2))):
             new_inner = om.group(2).strip()
             t = t[:cm.start(2)] + new_inner + t[cm.end(2):]
             log.append(f"h1: {txt(cm.group(2))!r} -> {txt(new_inner)!r}")
@@ -82,6 +88,7 @@ def protect(rel, dry):
             if i not in ui: log.append(f"h2 NOT PAIRED (original kept out): {a[i]!r}")
         for i, j in sorted(pairs, key=lambda p: -p[1]):
             if b[j] in KEEP_NEW_H2: continue
+            if wrong_lang(rel, a[i]): log.append(f"h2 kept (original in wrong language): {a[i]!r}"); continue
             new = oh[i].group(2).strip().replace("Tooh ", "Tooth ")
             m = ch[j]; t = t[:m.start(2)] + new + t[m.end(2):]
             log.append(f"h2: {b[j]!r} -> {txt(new)!r}")

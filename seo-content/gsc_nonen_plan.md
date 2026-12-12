@@ -1,4 +1,6 @@
-# Aşama 3 önerisi: diğer diller (henüz uygulanmadı)
+# Aşama 3: diğer diller (12.12.2026'da kullanıcı onayıyla uygulandı)
+
+Ek: PL/DE/RO blog sayfalarındaki İngilizce 'BLOGS' başlığı da yanlış dil sayıldı, yerel hali kaldı.
 
 Toplam 72 sayfa · A: 66 · B: 4 · C: 2
 
