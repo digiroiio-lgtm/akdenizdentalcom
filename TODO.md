@@ -75,3 +75,11 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## ⏸️ Diğer dillerde benzer içerik karışıklıkları (düşük trafik, sonra bakılacak)
 - `de/how-long-after-dental-implants-can-i-eat-normally` (25 tık): canlıda B1 diş rengi başlıkları var.
 - `de/our-history` ve `ro/our-history`: pl/our-history'deki gibi eski H2 başlığı H1'e dönüşmüş.
+
+## Doktor sayfaları (28.12.2026)
+- [x] 1. tur yayında: 42 sayfa (pl 6, de 12, ro 12, ru 12) + `pl/ayse-boharali` unvan düzeltmesi. Araç: `tools/doctor_profiles.py --lang …`
+- [ ] 2. tur: Google'da görünen 17 sayfaya (12 İngilizce + 5 Lehçe) ve `pl/ayse-boharali` sayfasına bilgi tablosu. 4 Ocak karşılaştırması temizse ve onayla; önce az görünen 4 İngilizce sayfa
+- [ ] Klinikten: Duygu Kolay Toklu, Funda Özen, Mehmet Büyüktarakçı diplomalarındaki tam ibare; eksik mezuniyet yılları (Özen, Büyüktarakçı, Kaçmaz)
+- [ ] Klinikten: diller, oda üyeliği, doktorun kendi cümlesi (mesaj metni `seo-content/drafts/2026-12-doktor-sayfalari-taslagi.html` içinde)
+- [ ] Mustafa Akça 5 sayfayı gerçekten kontrol etti mi, hangi tarihte? Etmediyse `reviewedBy` kaldırılacak
+- [ ] 4 Trustpilot yorumu (5 doktor) açılıp doğrulanırsa doktor sayfalarına link
