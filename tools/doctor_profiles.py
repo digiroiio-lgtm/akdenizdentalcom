@@ -1,7 +1,7 @@
 """Doctor pages: add a fact block (area of work, education, role), links to related pages, Person JSON-LD, and replace
 unprovable claims / unconfirmed specialist titles with plain sentences. Runs one language at a time, idempotent.
 Refuses pages in seo-content/gsc_protected_pages.txt; only exception: pl/ayse-boharali, where just the wrong academic
-title "Dr n. med." is corrected. Never changes URL, title, H1 or H2 elsewhere.
+title "Dr n. med." is corrected. Never changes URL, title or H1 elsewhere; de/ro/ru also get the on-page SEO step (seo()).
 Usage: python3 tools/doctor_profiles.py --lang pl|de|ro|ru
 """
 import re, sys, json, html, pathlib
@@ -73,7 +73,7 @@ FIX = {
   IL: [("Jego podejście zorientowane na pacjenta i najwyższy…oczekiwania.", "W leczeniu kieruje się potrzebami pacjenta i dba o szczegóły techniczne.")]},
  "de": {
   A: [("Sein feines ästhetisches Gespür…Weltklasseniveau.", "Bei seiner Arbeit achtet er auf Ästhetik und Genauigkeit.")],
-  M: [("Seine chirurgische Präzision, seine…Gesichtschirurgie.", "Er legt Wert auf präzises Arbeiten und eine patientenorientierte Betreuung.")],
+  M: [("Er ist Experte für anspruchsvolle chirurgische Eingriffe, darunter", "Seine Schwerpunkte sind chirurgische Eingriffe wie"), ("Seine chirurgische Präzision, seine…Gesichtschirurgie.", "Er legt Wert auf präzises Arbeiten und eine patientenorientierte Betreuung.")],
   S: [("Ihr durchdachter Ansatz…Ergebnisse.", "Ihr Ziel sind sichere und vorhersehbare Eingriffe.")],
   B: [("Spezialist für Ästhetik |", "Ästhetischer Zahnarzt |"), ("ist Spezialist für Ästhetik bei", "ist ästhetischer Zahnarzt bei"), ("Bekannt für seinen außergewöhnlichen…klinische Ergebnisse.", "Er sorgt dafür, dass jede Behandlung mit einer genauen Diagnose und einem durchdachten Plan beginnt."),
       ("Er sorgt dafür, dass jede Behandlung mit höchster…vorhersehbare Ergebnisse.", "Er sorgt dafür, dass jede Behandlung mit einer genauen Diagnose und einem durchdachten Plan beginnt.")],
@@ -85,15 +85,16 @@ FIX = {
        ("; bekannt ist sie dafür, Zähne zu retten, die anderswo als nicht behandelbar galten.", "."),
        ("durch und verbindet modernste Technologie…nicht behandelbar galten.", "durch, mit dem Ziel, den eigenen Zahn möglichst zu erhalten.")],
   FU: [("<p>Ästhetische Zahnärztin / Prothetikerin</p>", "<p>Zahnärztin | Prothetik und ästhetische Zahnheilkunde</p>")],
-  BU: [("<p>Oralchirurg / Parodontologe</p>", "<p>Zahnarzt | Parodontologie und Implantologie</p>"),
+  BU: [("kennen: Oralchirurg und Parodontologe bei", "kennen: Zahnarzt mit Schwerpunkt Parodontologie bei"), (", Türkei: Zahnfleisch und Implantate. Jetzt anfragen.", ", Türkei. Jetzt Beratung anfragen."), ("ist Oralchirurg und Parodontologe bei", "ist Zahnarzt mit Schwerpunkt Parodontologie und Implantologie bei"), ("<p>Oralchirurg / Parodontologe</p>", "<p>Zahnarzt | Parodontologie und Implantologie</p>"),
        ("ist auf die Behandlung von Zahnfleischerkrankungen, Implantatchirurgie und fortgeschrittene Parodontaltherapie spezialisiert", "behandelt Zahnfleischerkrankungen und führt Implantatchirurgie und fortgeschrittene Parodontaltherapie durch"),
        ("Erfolg von Implantaten zu sichern", "Erfolg von Implantaten zu unterstützen")],
-  IS: [("Bekannt für seine Meisterschaft…stabile Ergebnisse.", "Er arbeitet mit modernen kieferorthopädischen Systemen und achtet auf die Gesichtsästhetik.")],
+  IS: [("kennen: Fachzahnarzt für Kieferorthopädie und", "kennen: Kieferorthopäde und"), ("ist er der Visionär hinter der fortschrittlichen kieferorthopädischen Planung und dem langfristig angelegten Smile Design", "verantwortet er die kieferorthopädische Planung und das langfristig angelegte Smile Design"),
+       ("Er steht hinter der fortschrittlichen…in der Gesichtsästhetik.", "Er arbeitet mit modernen kieferorthopädischen Systemen und plant Behandlungen mit Blick auf langfristiges Smile Design und Gesichtsästhetik."), ("Bekannt für seine Meisterschaft…stabile Ergebnisse.", "Er arbeitet mit modernen kieferorthopädischen Systemen und achtet auf die Gesichtsästhetik.")],
   IL: [("durch äußerst langlebige", "durch langlebige"), ("Seine patientenorientierte Philosophie…übertreffen.", "Er arbeitet patientenorientiert und achtet auf technische Details.")]},
  "ro": {
   A: [("Viziunea sa estetică rafinată…clasă mondială.", "În activitatea sa acordă atenție esteticii și preciziei.")],
-  M: [("Precizia chirurgicală, deciziile…maxilo-facială.", "Pune accent pe precizia chirurgicală și pe grija centrată pe pacient.")],
-  S: [("Abordarea sa rafinată…superioare.", "Scopul său este ca intervențiile să fie sigure și previzibile.")],
+  M: [("Este expert în proceduri chirurgicale avansate, inclusiv", "Efectuează proceduri chirurgicale avansate, inclusiv"), ("Turcia, expert în implanturi.", "Turcia: implanturi dentare."), ("Precizia chirurgicală, deciziile…maxilo-facială.", "Pune accent pe precizia chirurgicală și pe grija centrată pe pacient.")],
+  S: [("Turcia, expertă în implantologie.", "Turcia: implantologie."), ("Abordarea sa rafinată…superioare.", "Scopul său este ca intervențiile să fie sigure și previzibile.")],
   B: [("Specialist în estetică dentară |", "Medic stomatolog estetician |"), ("este specialist în estetică dentară și", "este medic stomatolog estetician și"), ("activitatea de specialist în estetică dentară", "activitatea de medic stomatolog estetician"),
       ("Cunoscut pentru intuiția…de succes.", "Se asigură că fiecare tratament începe cu un diagnostic precis și cu o planificare atentă.")],
   BO: [("impecabile din punct de vedere vizual…încrederea pacienților.", "la care contează atât aspectul, cât și funcția.")],
@@ -103,14 +104,14 @@ FIX = {
        ("Este foarte respectată pentru tratamentele de canal…remarcabilă.", "Efectuează tratamente de canal sub microscop și tratează cazuri endodontice complexe."),
        ("Cunoscută pentru salvarea…ridicate de succes.", "Scopul său este păstrarea dintelui natural ori de câte ori este posibil."), (", inclusiv dinți considerați netratabili în alte clinici", "")],
   FU: [("<p>Medic stomatolog estetician / Medic protetician</p>", "<p>Medic stomatolog | Protetică și estetică dentară</p>")],
-  BU: [("<p>Chirurg oral / Medic parodontolog</p>", "<p>Medic stomatolog | Parodontologie și implantologie</p>"),
+  BU: [("Büyüktarakçı, chirurg oral și parodontolog la", "Büyüktarakçı, medic stomatolog în parodontologie la"), ("este chirurg oral și medic parodontolog la", "este medic stomatolog cu activitate în parodontologie și implantologie la"), ("<p>Chirurg oral / Medic parodontolog</p>", "<p>Medic stomatolog | Parodontologie și implantologie</p>"),
        ("este specializat în tratamentul bolilor gingivale, chirurgia implantară și îngrijirea", "se ocupă de tratamentul bolilor gingivale, de chirurgia implantară și de îngrijirea"),
        ("Este specializat în tratamentul bolilor gingivale, chirurgia implantară și îngrijirea", "Se ocupă de tratamentul bolilor gingivale, de chirurgia implantară și de îngrijirea")],
-  IS: [("Renumit pentru măiestria…stabile.", "Lucrează cu sisteme ortodontice moderne și acordă atenție esteticii faciale.")],
+  IS: [("medic ortodont specialist și", "medic ortodont și"), ("este vizionarul din spatele planificării ortodontice avansate și al designului zâmbetului pe termen lung", "răspunde de planificarea ortodontică și de designul zâmbetului pe termen lung"), ("Renumit pentru măiestria…stabile.", "Lucrează cu sisteme ortodontice moderne și acordă atenție esteticii faciale.")],
   IL: [("extrem de durabile și superioare din punct de vedere estetic", "durabile și estetice"), ("Filosofia sa centrată pe pacient și excelența…așteptările.", "Lucrează centrat pe pacient și acordă atenție detaliilor tehnice.")]},
  "ru": {
-  A: [("Тонкое эстетическое видение…мирового уровня.", "В работе он уделяет внимание эстетике и точности.")],
-  M: [("Хирургическая точность, уверенность…хирургии.", "В работе он делает упор на хирургическую точность и заботу о пациенте.")],
+  A: [("он признан экспертом в полной реабилитации полости рта, циркониевых реставрациях и комплексном преображении улыбки", "он занимается полной реабилитацией полости рта, циркониевыми реставрациями и комплексным преображением улыбки"), ("Он признан экспертом в полной реабилитации полости рта, циркониевых реставрациях и комплексном преображении улыбки, а также в работе со сложными эстетическими случаями.", "Он занимается полной реабилитацией полости рта, циркониевыми реставрациями и комплексным преображением улыбки, а также сложными эстетическими случаями."), ("Тонкое эстетическое видение…мирового уровня.", "В работе он уделяет внимание эстетике и точности.")],
+  M: [("Он эксперт в сложных хирургических вмешательствах, включая хирургическую имплантацию, костную пластику и сложное удаление зубов.", "Он проводит сложные хирургические вмешательства, включая имплантацию, костную пластику и сложное удаление зубов."), ("Хирургическая точность, уверенность…хирургии.", "В работе он делает упор на хирургическую точность и заботу о пациенте.")],
   S: [("Тонкий подход в сочетании…результаты.", "Её цель — безопасные и предсказуемые операции.")],
   B: [("Специалист по эстетической стоматологии |", "Стоматолог-эстетист |"), ("— специалист по эстетической стоматологии и", "— стоматолог-эстетист и"), ("работы специалистом по эстетической стоматологии", "работы стоматологом-эстетистом"),
       ("Известный исключительной диагностической…клинических результатов.", "Он следит за тем, чтобы каждое лечение начиналось с точной диагностики и продуманного плана.")],
@@ -121,11 +122,45 @@ FIX = {
        ("Её высоко ценят за лечение…интуицией.", "Она лечит корневые каналы под микроскопом и ведёт сложные эндодонтические случаи."),
        ("Известная тем, что сохраняет…лечение.", "Её цель — по возможности сохранить собственный зуб пациента."), (", в том числе за зубы, которые в других клиниках считали безнадёжными", "")],
   FU: [("<p>Стоматолог-эстетист / Ортопед-стоматолог</p>", "<p>Стоматолог | Ортопедическая и эстетическая стоматология</p>")],
-  BU: [("<p>Хирург-стоматолог / Пародонтолог</p>", "<p>Стоматолог | Пародонтология и имплантация</p>"),
+  BU: [("— хирург-стоматолог и пародонтолог клиники", "— стоматолог (пародонтология) клиники"), ("— хирург-стоматолог и пародонтолог в", "— стоматолог, работающий в области пародонтологии и имплантации, в"), ("<p>Хирург-стоматолог / Пародонтолог</p>", "<p>Стоматолог | Пародонтология и имплантация</p>"),
        ("специализируется на лечении заболеваний дёсен, хирургической имплантации и углублённой пародонтологической помощи", "занимается лечением заболеваний дёсен, хирургической имплантацией и углублённой пародонтологической помощью")],
-  IS: [("Признанный мастер…стабильных результатов.", "Он работает с современными ортодонтическими системами и уделяет внимание эстетике лица.")],
+  IS: [("он является идейным вдохновителем передового ортодонтического планирования и долгосрочного дизайна улыбки", "он отвечает за ортодонтическое планирование и долгосрочный дизайн улыбки"), ("Dr. Ömer İsen является идейным вдохновителем передового ортодонтического планирования и долгосрочного дизайна улыбки", "Dr. Ömer İsen отвечает за ортодонтическое планирование и долгосрочный дизайн улыбки"), ("Признанный мастер…стабильных результатов.", "Он работает с современными ортодонтическими системами и уделяет внимание эстетике лица.")],
   IL: [("исключительно прочные и эстетически совершенные", "прочные и эстетичные"), ("Ориентированность на пациента и техническое…ожидания.", "Он ориентируется на потребности пациента и внимателен к техническим деталям.")]},
 }
+# On-page SEO for de/ro/ru (pages new since the relaunch, no search history): image alt/title, H2 with the area of work,
+# heading order, breadcrumb and links between doctors. H1, title and URL stay.
+SEO = {
+ "de": dict(alt="{n}, {j} bei Akdeniz Dental in Antalya", h2="{n} in Antalya: {a}", old=" – Fachgebiete bei Akdeniz Dental, Antalya", team="Unser Team", home="Startseite", all="Weitere Ärzte", split="Bekannt für ihr außergewöhnliches",
+  a=dict(plan_full="Zirkonkronen und Smile Design", ortho="Kieferorthopädie und Smile Design", surg="Kieferchirurgie und Implantate", endo="Wurzelkanalbehandlung")),
+ "ro": dict(alt="{n}, {j} la Akdeniz Dental în Antalya", h2="{n} în Antalya: {a}", old=" – domenii de expertiză la Akdeniz Dental, Antalya", team="Echipa noastră", home="Acasă", all="Alți medici", split="Renumită pentru ochiul",
+  a=dict(plan_full="coroane de zirconiu și designul zâmbetului", ortho="ortodonție și designul zâmbetului", surg="chirurgie orală și implanturi dentare", endo="tratament de canal")),
+ "ru": dict(alt="{n}, {j} клиники Akdeniz Dental в Анталье", h2="{n} в Анталье: {a}", old=" — направления работы в Akdeniz Dental, Анталья", team="Наша команда", home="Главная", all="Другие врачи", split="Известная исключительным",
+  a=dict(plan_full="циркониевые коронки и дизайн улыбки", ortho="ортодонтия и дизайн улыбки", surg="челюстно-лицевая хирургия и импланты", endo="лечение корневых каналов")),
+}
+NAME = {s: re.search(r'<div class="col-md-3">.*?<(?:h3|p class="h3"[^>]*)>(.*?)</', (SITE / f"de/{s}.html").read_text("utf-8"), re.S).group(1).strip() for s in DOC}
+def seo(txt, lang, slug):
+    c, t, n = SEO[lang], T[lang], NAME[slug]; job = t.get("jobf", t["job"]) if slug in FEMALE else t["job"]; key = DOC[slug][0]
+    alt = c["alt"].format(n=n, j=job if lang == "de" else job[0].lower() + job[1:])
+    area = c["a"].get(key) or (t[key] if lang == "de" else t[key][0].lower() + t[key][1:]); h2 = c["h2"].format(n=n, a=area)
+    i = txt.index('<div class="col-md-3">'); j = txt.index('<div class="col-md-9 card">'); side = txt[i:j]
+    side = re.sub(r'\balt="[^"]*"', f'alt="{alt}"', side, count=1); side = re.sub(r'\btitle="[^"]*"', f'title="{n}"', side, count=1)
+    side = re.sub(r"<h3>(.*?)</h3>", r'<p class="h3" style="font-size:26px;font-weight:700;line-height:36px;color:#130947">\1</p>', side); txt = txt[:i] + side + txt[j:]
+    txt = txt.replace(f'<h2 class="ad-h2">{n}{c["old"]}</h2>', f'<h2 class="ad-h2">{h2}</h2>')
+    if f">{h2}</h2>" not in txt:  # page without a second section: split the paragraph
+        assert txt.count("<p>") and re.search(r"\. " + c["split"], txt), (lang, slug)
+        txt = re.sub(r"\. " + c["split"], f'.</p>\n\t\t\t\t\t\t<h2 class="ad-h2">{h2}</h2>\n\t\t\t\t\t\t<p>{c["split"]}', txt, count=1)
+    if "og:image:alt" not in txt: txt = re.sub(r'([ \t]*<meta property="og:image" content="[^"]*" ?/?>\n)', lambda m: m[1] + f'\t<meta property="og:image:alt" content="{alt}" />\n', txt, count=1)
+    assert "og:image:alt" in txt, slug
+    url = BASE + lang; item = lambda k, name, u: {"@type": "ListItem", "position": k, "name": name, "item": u}
+    crumb = {"@type": "BreadcrumbList", "itemListElement": [item(1, c["home"], url), item(2, c["team"], url + "/our-team"), item(3, n, f"{url}/{slug}")]}
+    def rep(m):
+        d = json.loads(m[2])
+        if d.get("@type") != "ProfilePage": return m[0]
+        d["breadcrumb"] = crumb; d["dateModified"] = "2026-12-28"
+        return m[1] + "\n" + json.dumps(d, ensure_ascii=False, indent=1) + "\n\t" + m[3]
+    txt = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', rep, txt, flags=re.S)
+    others = ", ".join(f'<a href="/{lang}/{s}">{NAME[s]}</a>' for s in DOC if s != slug)
+    return txt.replace("\n\t\t\t<!-- doctor:end -->", f'\n\t\t\t<p>{c["all"]}: {others}. <a href="/{lang}/our-team">{c["team"]}</a></p>\n\t\t\t<!-- doctor:end -->')
 def pattern(old):
     part = lambda s: r"\s+".join(re.escape(w) for w in re.split(r"\s+", s))
     return re.compile(r'[^<"]*?'.join(part(x) for x in old.split("…")))
@@ -174,6 +209,7 @@ def main():
         if not title_only:
             txt = BLOCK.sub("", txt); i = txt.index('<div class="card-body">'); end = txt.index("</div>", i); last = txt.rindex("</p>", i, end) + 4
             txt = add_person(txt[:last] + block(lang, slug) + txt[last:], lang, slug)
+            if lang in SEO: txt = seo(txt, lang, slug)
         if txt != src: f.write_bytes(txt.encode("utf-8")); n += 1
     print(lang, "değişen sayfa:", n)
 if __name__ == "__main__": main()
