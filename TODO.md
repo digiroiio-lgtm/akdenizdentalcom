@@ -92,3 +92,9 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Not: `rebuild_links.py` site haritası tarihlerini git tarihinden alır; bir sonraki çalıştırmada Sprint 1'deki görünmez değişiklikler yüzünden tüm tarihler 28.12 olur. Yalnızca değişen sayfaların tarihini bırak.
 - [x] Görünen breadcrumb metni düzeltildi (kullanıcı onayladı, 28.12): de/services, de/zirconium-crowns, de|pl|ro/all-on-4-dental-implants-abroad, pl|ro/how-long-after-dental-implants-can-i-eat-normally
 - [x] JivoChat (iki kod) ve terapimedya.com izleme kodu: bilinen partnerler, kullanıcı kararıyla KALIYOR. Kaldırma, değiştirme.
+
+## Sprint 2 (28.12.2026 başladı)
+- [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
+- [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
+- [ ] EN how-long-after-dental-implants-can-i-eat-normally (korunan): aynı bozuk kaynak linki (iki adres tek linkte), onay bekliyor
+- [ ] Fiyat rehberleri (RO, EN, DE, PL): kullanıcıdan fiyat listesi bekleniyor
