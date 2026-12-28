@@ -96,5 +96,5 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
-- [ ] EN how-long-after-dental-implants-can-i-eat-normally (korunan): aynı bozuk kaynak linki (iki adres tek linkte), onay bekliyor
+- [x] EN how-long-after-dental-implants-can-i-eat-normally: bozuk kaynak linki düzeltildi (kullanıcı onayladı)
 - [ ] Fiyat rehberleri (RO, EN, DE, PL): kullanıcıdan fiyat listesi bekleniyor
