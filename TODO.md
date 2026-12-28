@@ -4,7 +4,12 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 
 ---
 
-## ⏸️ Canlıya alma: DNS kayıtlarının Cloudflare'de Vercel'e aktarılması
+## ⏳ Canlıya alma: DNS kayıtlarının Cloudflare'de Vercel'e aktarılması
+**28.12.2026:**
+- Vercel yayın sürümü güncellendi: dpl_AGwxEqs8sKuK8Lfht4xtmFkezfcs, commit 5365fa3.
+- Yayın sürümünde Google'daki 218 adres test edildi. Açılmayan 10 adres canlı sitede de açılmıyor.
+- Not: DNS Squarespace'te değil, Cloudflare'de (ad sunucuları denver/vera.ns.cloudflare.com).
+- Sıradaki adım: kullanıcı Cloudflare DNS kayıtlarının ekran görüntüsünü gönderecek.
 **Durum:** Beklemede (kullanıcı kararıyla ertelendi — henüz canlıya alınmayacak)
 **Eklenme:** 2026-11-27
 

@@ -5,17 +5,15 @@ Test sitesi: https://akdenizdentalcom-git-claude-peaceful-curie-uwnz7e-tortilla.
 | Kontrol | Sonuç |
 |---|---|
 | Google'da görünen adres | 218 |
-| Sorunsuz | 205 |
-| Sorunlu | 13 (tık alan: 0) |
+| Sorunsuz | 208 |
+| Sorunlu | 10 (tık alan: 0) |
 | Yönlendirilen | 43 |
-| Site haritasındaki adres | 285 (sorunlu: 0) |
+| Site haritasındaki adres | 286 (sorunlu: 0) |
 
 ## Sorunlu adresler
 
 | Adres | Tık 16 ay | Tık 28 gün | Sorun |
 |---|---|---|---|
-| /can-enamel-regrow | 0 | 0 | son durum 404 |
-| /images/blog/what-is-e-max-veneer.jpg | 0 | 0 | son durum 404 |
 | /pl/what-are-screwless-dental-implantats | 0 | 0 | son durum 404 |
 | /bad-breath-tooth-after-extraction | 0 | 0 | son durum 404 |
 | /what-is-b1-tooth-shade | 0 | 0 | son durum 404 |
@@ -26,7 +24,6 @@ Test sitesi: https://akdenizdentalcom-git-claude-peaceful-curie-uwnz7e-tortilla.
 | /hydrogen-peroxide-teeth-whitening | 0 | 0 | son durum 404 |
 | /ro/how-long-after-dental-implants-can-i-eat-normal | 0 | 0 | son durum 404 |
 | /what-is-b1-tooth-shade-complete-tooth-shade-guide | 0 | 0 | son durum 404 |
-| /images/after-img-01.jpg | 0 | 0 | son durum 404 |
 
 ## Yönlendirmeler
 
