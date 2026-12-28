@@ -5,7 +5,7 @@ Usage: python3 tools/related_links.py site [--dry]
 """
 import re, sys, html, pathlib, collections
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from page_lang import HIDDEN, folder_lang, slug_of
+from page_lang import HIDDEN, content_lang, folder_lang, slug_of
 ROOT = pathlib.Path(sys.argv[1]); DRY = "--dry" in sys.argv
 PROTECTED = {l.strip() for l in (ROOT.parent / "seo-content" / "gsc_protected_pages.txt").read_text().splitlines()
              if l.strip() and not l.startswith("#")}
@@ -44,7 +44,8 @@ def is_blog(rel): return slug_of(rel) not in NOT_BLOG and rel not in HIDDEN and 
 
 by_lang = collections.defaultdict(list)
 for rel in pages:
-    if is_blog(rel): by_lang[folder_lang(rel)].append(rel)
+    # a page written in another language than its folder (German text under /pl/) is no target for that folder
+    if is_blog(rel) and content_lang(rel) == folder_lang(rel): by_lang[folder_lang(rel)].append(rel)
 tokens = lambda s: set(slug_of(s).split("-"))
 
 changed, inbound = [], collections.Counter()
