@@ -318,7 +318,7 @@
   </url>
   <url>
     <loc>https://akdenizdental.com/blog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://akdenizdental.com/blog"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://akdenizdental.com/blog"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://akdenizdental.com/blog"/>
@@ -334,6 +334,7 @@
     <xhtml:link rel="alternate" hreflang="ro-RO" href="https://akdenizdental.com/ro/blog"/>
     <xhtml:link rel="alternate" hreflang="ro-MD" href="https://akdenizdental.com/ro/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://akdenizdental.com/blog"/>
+    <image:image><image:loc>https://akdenizdental.com/images/blog/can-enamel-regrow.webp</image:loc></image:image>
     <image:image><image:loc>https://akdenizdental.com/images/blog/clean/how-long-do-emax-veneers-last-480.webp</image:loc></image:image>
     <image:image><image:loc>https://akdenizdental.com/images/blog/clean/how-long-do-veneers-last-antalya-turkey-480.webp</image:loc></image:image>
     <image:image><image:loc>https://akdenizdental.com/images/blog/clean/replace-missing-teeth-antalya-turkey-480.webp</image:loc></image:image>
@@ -364,6 +365,16 @@
     <image:image><image:loc>https://akdenizdental.com/images/blog/clean/all-on-4-dental-implants-abroad-480.webp</image:loc></image:image>
     <image:image><image:loc>https://akdenizdental.com/images/blog/clean/what-are-screwless-dental-implants-screw-implant-or-bonding-480.webp</image:loc></image:image>
     <image:image><image:loc>https://akdenizdental.com/images/blog/all-on-4-aftercare-antalya.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://akdenizdental.com/can-enamel-regrow</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akdenizdental.com/can-enamel-regrow"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://akdenizdental.com/can-enamel-regrow"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://akdenizdental.com/can-enamel-regrow"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akdenizdental.com/can-enamel-regrow"/>
+    <image:image><image:loc>https://akdenizdental.com/images/blog/can-enamel-regrow.webp</image:loc></image:image>
+    <image:image><image:loc>https://akdenizdental.com/images/blog/can-enamel-regrow-diagram.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://akdenizdental.com/can-i-get-dental-implants-after-having-dentures</loc>

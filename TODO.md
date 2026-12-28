@@ -61,7 +61,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - 13 adres 404 veriyor, hepsi 0 tık. Bunlardan 3'ü canlıda hâlâ açılıyor:
   - `/can-enamel-regrow`: canlıya 29.11'de, bizim kopyadan sonra eklenmiş yeni blog yazısı. 28 günde 1.351 gösterim, ortalama sıra 6,5.
   - `images/blog/what-is-e-max-veneer.jpg`, `images/after-img-01.jpg`
-- **Karar bekliyor:** Bu yazı ve 2 görsel yeni siteye eklensin mi? Eski yazım hatalı adresler (/what-is-b1-tooth-shade vb.) doğru sayfalara yönlendirilsin mi?
+- ✅ 28.12.2026: `/can-enamel-regrow` (canlıdaki içerik, başlıklar ve schema birebir, menü/alt bilgi yeni şablondan), blog listesindeki kartı ve 2 görsel eklendi.
+- Açık soru (acil değil): eski yazım hatalı adresler (/what-is-b1-tooth-shade vb.) doğru sayfalara yönlendirilsin mi?
 
 ## ⏸️ Screwless sayfasını Almanca adrese taşıma (canlıya geçişten 4–6 hafta sonra)
 **Durum:** Canlıya geçiş oturunca yapılacak (kullanıcı kararı, 28.12.2026).

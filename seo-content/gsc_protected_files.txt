@@ -37,3 +37,5 @@ site/images/homepage-1/service/service-06b.jpg
 site/images/homepage-1/team/ayse-kus.jpg
 site/images/homepage-1/team/team-2.jpg
 site/images/homepage-1/team/team-3.jpg
+site/images/blog/what-is-e-max-veneer.jpg
+site/images/after-img-01.jpg
