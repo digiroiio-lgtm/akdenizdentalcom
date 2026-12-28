@@ -55,8 +55,13 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Canlıyla karşılaştırma: tık alan 85 EN/PL sayfasının 81'i birebir aynı. Kalan 4 fark bilinçli: b1 "Tooh" yazım düzeltmesi, pl/all-on-4 Rusça H2, pl/blog "BLOGS", dental-finance alt bilgi başlıkları.
 - Sayfa durum listesi: `seo-content/gsc_page_status.csv`. EN 58 sayfanın 58'i KORU. PL 27 KORU, 30 SERBEST. H1/H2 geliştirmesi sadece SERBEST sayfalarda yapılacak.
 
-## ⏸️ Adım 3: test sitesinde Google'daki 222 adresin otomatik kontrolü
-**Durum:** Kullanıcı onayı bekliyor.
+## ✅ Adım 3: test sitesinde Google'daki adreslerin otomatik kontrolü (28.12.2026)
+- `tools/preview_check.py`, rapor `seo-content/preview_check_report.md`.
+- 218 farklı adres kontrol edildi: tık alan adreslerde sorun yok. Site haritasındaki 285 adresin hepsi 200 dönüyor ve canonical doğru.
+- 13 adres 404 veriyor, hepsi 0 tık. Bunlardan 3'ü canlıda hâlâ açılıyor:
+  - `/can-enamel-regrow`: canlıya 29.11'de, bizim kopyadan sonra eklenmiş yeni blog yazısı. 28 günde 1.351 gösterim, ortalama sıra 6,5.
+  - `images/blog/what-is-e-max-veneer.jpg`, `images/after-img-01.jpg`
+- **Karar bekliyor:** Bu yazı ve 2 görsel yeni siteye eklensin mi? Eski yazım hatalı adresler (/what-is-b1-tooth-shade vb.) doğru sayfalara yönlendirilsin mi?
 
 ## ⏸️ Screwless sayfasını Almanca adrese taşıma (canlıya geçişten 4–6 hafta sonra)
 **Durum:** Canlıya geçiş oturunca yapılacak (kullanıcı kararı, 28.12.2026).
