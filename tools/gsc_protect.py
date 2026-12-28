@@ -16,10 +16,11 @@ FOOTER = {"COMPANY", "About Us", "Opening Hours", "FIRMA", "O nas", "Godziny otw
           "Service Details", "Szczegóły dotyczące usług", "Dienstleistungsdetails", "Detalii serviciu", "Детали услуги",
           "How Can We Assist You ?", "How Can We Assist You?", "Jak możemy Ci pomóc ?", "Jak możemy Ci pomóc?",
           "Wie können wir Ihnen weiterhelfen?", "Cum vă putem ajuta?", "Чем мы можем помочь?"}
-# original headings in the wrong language or copied from another page (checked by hand): keep the new localized heading
+# original headings in the wrong language copied from another page, or with an academic title the doctor does not hold (checked by hand): keep the new localized heading
 WRONG_LANG_HEADINGS = {("de/services", "Лечение"), ("ro/all-on-4", "All-on-4 Zahnimplantate im Ausland, Türkei, Antalya"),
                        ("pl/all-on-4", "Зубные имплантаты All-on-4"),
-                       ("de/zirconium-crowns", "Smile-Design in Antalya"), ("ro/services", "Akdeniz Dental Behandlungen")}  # prefix match
+                       ("de/zirconium-crowns", "Smile-Design in Antalya"), ("ro/services", "Akdeniz Dental Behandlungen"),
+                       ("pl/ayse-boharali", "Dr n. med. Ayşe")}  # prefix match
 def wrong_lang(rel, text): return (rel.startswith(LANG_PREFIX) and text == "BLOGS") or any(r == rel and text.startswith(x) for r, x in WRONG_LANG_HEADINGS)
 LANG_PREFIX = ("de/", "pl/", "ro/", "ru/")
 # checked by hand: same section, wording and following paragraph both rewritten
