@@ -93,6 +93,15 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Görünen breadcrumb metni düzeltildi (kullanıcı onayladı, 28.12): de/services, de/zirconium-crowns, de|pl|ro/all-on-4-dental-implants-abroad, pl|ro/how-long-after-dental-implants-can-i-eat-normally
 - [x] JivoChat (iki kod) ve terapimedya.com izleme kodu: bilinen partnerler, kullanıcı kararıyla KALIYOR. Kaldırma, değiştirme.
 
+## akdenizdental.pl bağlantısı (28.12.2026)
+
+- pl/contact-us → akdenizdental.pl/kontakt ve pl/our-history → akdenizdental.pl/o-nas (birer cümle, kullanıcı onaylı).
+- [ ] 4 Ocak kontrolünde bu iki sayfaya ve marka/"opinie"/"cennik" aramalarına ayrıca bak.
+- [ ] 4–6 hafta sonra: pl/faq → akdenizdental.pl/dane/cennik-kliniki linki değerlendirilecek (onayla).
+- Tedavi, fiyat ve yorum sayfalarından .pl'ye link verme: iki site aynı aramalarda çıkıyor.
+- Lehçe fiyat rehberi .com'da yayınlanmamalı, beklemede: .pl'de aynı konu var (/koszt, /dane/cennik-kliniki).
+- .pl'deki 30.09.2026 fiyat listesi RO/EN/DE rehberlerini doldurabilir: önce kullanıcı onayı.
+
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
