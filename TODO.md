@@ -91,4 +91,4 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Telefonlar: +90 507 ve +90 541 ikisi de aktif, Romence +44 kalıyor (kullanıcı kararı). Dokunulmaz.
 - Not: `rebuild_links.py` site haritası tarihlerini git tarihinden alır; bir sonraki çalıştırmada Sprint 1'deki görünmez değişiklikler yüzünden tüm tarihler 28.12 olur. Yalnızca değişen sayfaların tarihini bırak.
 - [x] Görünen breadcrumb metni düzeltildi (kullanıcı onayladı, 28.12): de/services, de/zirconium-crowns, de|pl|ro/all-on-4-dental-implants-abroad, pl|ro/how-long-after-dental-implants-can-i-eat-normally
-- [ ] İki JivoChat kodu ve terapimedya.com izleme kodu: hangileri gerekli, kullanıcıya soruldu
+- [x] JivoChat (iki kod) ve terapimedya.com izleme kodu: bilinen partnerler, kullanıcı kararıyla KALIYOR. Kaldırma, değiştirme.
