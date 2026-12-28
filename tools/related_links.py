@@ -66,7 +66,7 @@ for rel in sorted(pages):
              f'\n\t\t\t\t\t\t\t\t\t\t<ul>{items}\n\t\t\t\t\t\t\t\t\t\t</ul>'
              + (f'\n\t\t\t\t\t\t\t\t\t\t<p><strong>{hub_label}:</strong> <a href="{HUB[tp]}">{html.escape(h1_of(hub))}</a></p>' if hub in pages else "")
              + '\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<!-- related:end -->')
-    t2 = re.sub(r"<!-- related:start -->.*?<!-- related:end -->", "", t, flags=re.S)
+    t2 = re.sub(r"<!-- related:start -->.*?<!-- related:end -->(?:\n\t{8})?", "", t, flags=re.S)
     # end of the main article column: the closing tag of <div class="pbmit-service-contant">
     i = t2.index('<div class="pbmit-service-contant">'); p, d = i + len('<div class="pbmit-service-contant">'), 1
     while d:
