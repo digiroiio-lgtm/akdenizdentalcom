@@ -44,3 +44,18 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
 ## ⏸️ Search Console erişimi
 **Durum:** Beklemede — bağlı hesabın akdenizdental.com mülküne erişimi yok. Erişim verilince sitemap gönderimi, indeksleme ve 7 günlük hata raporu.
+
+## ⏸️ EN + PL site haritaları ve trafik koruma son düzeltmeleri
+**Durum:** Beklemede (kullanıcı 28.12.2026'da "şimdilik bekle" dedi). Plan hazır, siteye henüz dokunulmadı.
+**Kontrol sonucu (24.12.2026, bugünkü canlı siteyle):** 85 trafik sayfasının 79'u birebir aynı. Farklar ya bilinçli ya da aşağıdaki 2 madde.
+
+1. `/pl/what-are-screwless-dental-implants-screw-implant-or-bonding` (16 ayda 2.337 tık): canlıda içerik tamamen **Almanca**, tıklar Almanca aramalardan geliyor ("schraubenlose zahnimplantate" 716 tık).
+   - **Kullanıcı kararı:** Almanca içerik bu adreste korunacak.
+   - Yeni `/de/` kopyası geçici olarak noindex olacak ve site haritasına girmeyecek (noindex için onay bekleniyor).
+2. `/pl/our-history` (96 tık): eski H2 "KLINIKA AKDENIZ DENTAL" birebir geri konacak. Bu başlık bizde H1 "Nasza historia…" olmuştu.
+3. Site haritaları dile göre ayrılacak:
+   - Dosyalar: `sitemap-en.xml`, `sitemap-pl.xml` (ayrıca `-de`, `-ro`, `-ru`). `sitemap.xml` hepsini listeleyen dizin olacak.
+   - `tools/rebuild_links.py` ve site haritasını okuyan denetim araçları buna göre güncellenecek.
+4. Sayfa durum listesi (`seo-content/gsc_page_status.csv`):
+   - EN 58 sayfanın hepsi Google'da görünüyor, hepsi korunacak.
+   - PL'de 27 sayfa korunacak, 30 yeni sayfa geliştirmeye açık.
