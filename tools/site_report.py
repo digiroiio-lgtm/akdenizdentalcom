@@ -1,5 +1,7 @@
 """Internal QA + H1/H2 scoring. Usage: python3 tools/site_report.py site"""
 import re, json, sys, html, pathlib, collections, urllib.parse
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from page_lang import content_lang, slug_of, HIDDEN, read_sitemaps
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
 LANGS = ["en", "de", "pl", "ro", "ru"]
 GEO = {"en": r"antalya|turkey", "de": r"antalya|türkei", "pl": r"antaly|turcj", "ro": r"antalya|turcia", "ru": r"анталь|анталии|анталию|турци"}
@@ -8,14 +10,14 @@ DOCTORS = {"ali-burak-bozkurt","ali-burak-kacmaz","ayse-boharali","ayse-kuskacma
 TREAT = {"dental-implants","all-on-4","all-on-6","hollywood-smile","zirconium-crowns","e-max"}
 CORE = {"index","our-history","our-team","before-after","faq","services","contact-us","clinic-gallery","akdeniz-dental-lab","blog","dental-finance-turkey"}
 def plain(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
-def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
+def split(rel): return content_lang(rel), slug_of(rel)  # honours tools/page_lang.py overrides
 def url_of(rel): return BASE + "/" if rel == "index" else (f"{BASE}/{rel[:-6]}" if rel.endswith("/index") else f"{BASE}/{rel}")
 def typ(slug): return "Doktor" if slug in DOCTORS else "Tedavi" if slug in TREAT else "Ana" if slug in CORE else "Blog"
 
 pages = {}
 for f in sorted(ROOT.rglob("*.html")):
     rel = str(f.relative_to(ROOT))[:-5]; lang, slug = split(rel)
-    if slug == "thank-you": continue
+    if slug == "thank-you" or rel in HIDDEN: continue  # HIDDEN = intentionally noindex (tools/page_lang.py)
     t = f.read_text("utf-8")
     body = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", t, flags=re.S)
     pages[rel] = dict(lang=lang, slug=slug, t=t,
@@ -62,7 +64,7 @@ def fail(k, ex): issues[k] += 1; len(examples[k]) < 3 and examples[k].append(ex)
 titles = collections.Counter(p["title"] for p in pages.values()); descs = collections.Counter(p["desc"] for p in pages.values())
 by_slug = collections.defaultdict(dict)
 for rel, p in pages.items(): by_slug[p["slug"]][p["lang"]] = rel
-sitemap = set(re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text()))
+sitemap = set(re.findall(r"<loc>([^<]+)</loc>", read_sitemaps(ROOT)))
 for rel, p in pages.items():
     t = p["t"]; u = url_of(rel)
     canon = re.findall(r'<link rel="canonical" href="([^"]+)"', t)

@@ -2,6 +2,8 @@
 canonical, og:locale, JSON-LD inLanguage/country, sitemap xhtml parity, language switcher, body-language heuristic.
 Usage: python3 tools/lang_smoke.py   (exit 1 on failures)"""
 import re, pathlib, json, html, collections, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from page_lang import content_lang, read_sitemaps
 SITE = pathlib.Path(__file__).resolve().parent.parent / "site"; BASE = "https://akdenizdental.com"
 LANGS = ["en", "de", "pl", "ro", "ru"]
 CODES = {"en": {"en", "en-GB", "en-IE"}, "de": {"de", "de-DE", "de-AT", "de-CH"}, "pl": {"pl", "pl-PL"}, "ro": {"ro", "ro-RO", "ro-MD"}, "ru": {"ru", "ru-RU"}}
@@ -20,7 +22,7 @@ for f in SITE.rglob("*.html"):
     t = f.read_text("utf-8")
     if re.search(r'name="robots"[^>]*noindex', t): continue
     pages[rel] = t
-def lang_of(rel): return rel.split("/")[0] if "/" in rel and rel.split("/")[0] in LANGS else "en"
+def lang_of(rel): return content_lang(rel)  # folder language, except tools/page_lang.py overrides
 head_alt = {}
 for rel, t in pages.items():
     L = lang_of(rel); stats["pages"] += 1; stats[f"pages_{L}"] += 1
@@ -72,7 +74,7 @@ for rel, d in head_alt.items():
         tr = rel_of(u)
         if tr in head_alt and url_of(rel) not in head_alt[tr].values(): fails["hreflang_not_reciprocal"].append((rel, tr))
 # sitemap parity
-sm = (SITE / "sitemap.xml").read_text("utf-8")
+sm = read_sitemaps(SITE)
 smap = {}
 for blk in re.findall(r"<url>(.*?)</url>", sm, re.S):
     loc = re.search(r"<loc>(.*?)</loc>", blk).group(1)
@@ -93,7 +95,9 @@ for rel, t in pages.items():
         p = h if h.startswith("/") else "/" + posixpath.normpath(posixpath.join(posixpath.dirname(rel), h))
         tgt = p.strip("/").removesuffix(".html").removesuffix("/index"); tgt = "index" if tgt in ("", ".") else tgt
         tgt = tgt + "/index" if tgt in LANGS else tgt
-        if tgt in alts or (tgt.removesuffix("/index") in LANGS[1:] and len(alts) <= 1): sw_ok += 1
+        home_lang = tgt.removesuffix("/index") if tgt.endswith("/index") else None
+        no_version = home_lang in LANGS[1:] and home_lang not in {lang_of(a) for a in alts}
+        if tgt in alts or no_version: sw_ok += 1
         else: fails["switcher_wrong_target"].append((rel, h))
 stats["switcher_links_ok"] = sw_ok
 for rel, t in pages.items():

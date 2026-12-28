@@ -10,7 +10,7 @@ SITE = ROOT / "site"
 ORIG = "58b48b2"  # first 1:1 mirror of the live site
 GENERIC_TITLE = "Best Dental Clinic in Turkey, Dentist in Antalya, Akdeniz Dental"
 GENERIC_DESC = "Looking for quality dental care in Antalya?"
-WRONG_LANG = {"pl/what-are-screwless-dental-implants-screw-implant-or-bonding"}  # orig H1/H2 were German
+WRONG_LANG = set()  # pl/what-are-screwless… now keeps its original German content (see tools/page_lang.py)
 FOOTER = {"COMPANY", "About Us", "Opening Hours", "FIRMA", "O nas", "Godziny otwarcia", "UNTERNEHMEN", "Über uns",
           "Öffnungszeiten", "COMPANIE", "Despre noi", "Orele de muncă", "КОМПАНИЯ", "О нас", "Часы работы",
           "Service Details", "Szczegóły dotyczące usług", "Dienstleistungsdetails", "Detalii serviciu", "Детали услуги",

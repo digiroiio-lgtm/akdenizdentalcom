@@ -1,6 +1,7 @@
 """Internal image audit (content images only: between </header> and <footer>).
 Usage: python3 tools/image_audit.py site [--json out.json]
 """
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from page_lang import read_sitemaps, content_lang
 import re, sys, json, html, pathlib, collections
 from PIL import Image
 
@@ -77,7 +78,7 @@ def pct(k, neg=False): return round(100 * sum((not r[k]) if neg else r[k] for r 
 uniq = [dict(src=s, **img_info[s]) for s in U if img_info.get(s)]
 big = sorted([u for u in uniq if u["kb"] > 200], key=lambda u: -u["kb"])
 huge_px = [u for u in uniq if u["w"] > 1600]
-sitemap = (ROOT / "sitemap.xml").read_text("utf-8")
+sitemap = read_sitemaps(ROOT)
 first_lazy = [r for r in rows if r["idx"] == 0 and r["lazy"]]
 summary = {
     "img_occurrences": N, "unique_images": len(U), "pages_with_images": len(pages_imgs),

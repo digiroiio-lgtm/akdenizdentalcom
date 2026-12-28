@@ -1,4 +1,5 @@
 """Internal hreflang audit with weighted score. Usage: python3 tools/hreflang_audit.py site"""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from page_lang import read_sitemaps, content_lang, slug_of, HIDDEN
 import re, sys, json, pathlib, collections
 
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
@@ -7,7 +8,7 @@ ISO639 = {"en", "de", "pl", "ro", "ru"}
 ISO3166 = {"GB", "IE", "DE", "AT", "CH", "PL", "RO", "MD", "RU"}
 REDIRECTED = {r["source"].lstrip("/") for r in json.load(open(ROOT.parent / "vercel.json")).get("redirects", []) if not r["source"].endswith("/index")}
 
-def split(rel): return rel.split("/", 1) if rel.split("/")[0] in LANGS[1:] else ("en", rel)
+def split(rel): return content_lang(rel), slug_of(rel)  # honours tools/page_lang.py overrides
 def rel_of(url):
     r = url.replace(BASE + "/", "").rstrip("/") or "index"
     return r + "/index" if r in ("de", "pl", "ro", "ru") else r
@@ -22,9 +23,9 @@ for f in sorted(ROOT.rglob("*.html")):
         html_lang=(re.findall(r'<html[^>]*\blang="([^"]*)"', t) or [""])[0],
         content_lang=re.findall(r'<meta name="content-language" content="([^"]*)"', t),
         noindex='name="robots" content="noindex' in t)
-idx = {r: p for r, p in pages.items() if p["slug"] != "thank-you"}
+idx = {r: p for r, p in pages.items() if p["slug"] != "thank-you" and r not in HIDDEN and not p["noindex"]}
 
-sm = (ROOT / "sitemap.xml").read_text("utf-8")
+sm = read_sitemaps(ROOT)
 sm_alt = {}
 for block in re.findall(r"<url>(.*?)</url>", sm, re.S):
     loc = re.search(r"<loc>([^<]+)</loc>", block).group(1)

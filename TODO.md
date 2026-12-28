@@ -45,17 +45,26 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## ⏸️ Search Console erişimi
 **Durum:** Beklemede — bağlı hesabın akdenizdental.com mülküne erişimi yok. Erişim verilince sitemap gönderimi, indeksleme ve 7 günlük hata raporu.
 
-## ⏸️ EN + PL site haritaları ve trafik koruma son düzeltmeleri
-**Durum:** Beklemede (kullanıcı 28.12.2026'da "şimdilik bekle" dedi). Plan hazır, siteye henüz dokunulmadı.
-**Kontrol sonucu (24.12.2026, bugünkü canlı siteyle):** 85 trafik sayfasının 79'u birebir aynı. Farklar ya bilinçli ya da aşağıdaki 2 madde.
+## ✅ Adım 2: trafik koruma düzeltmeleri + dile göre site haritaları (28.12.2026)
+- `sitemap.xml` artık dizin. Alt haritalar: `sitemap-en.xml` (58), `sitemap-pl.xml` (57), `sitemap-de.xml` (56), `sitemap-ro.xml` (57), `sitemap-ru.xml` (57).
+- `/pl/what-are-screwless-…`: canlıdaki Almanca içerik, H1 ve H2'ler aynı adreste geri kondu. Sayfa dili "de", hreflang kümesinde Almanca sürüm olarak tanımlı.
+  - `/de/` kopyası geçici olarak noindex.
+  - Lehçe çeviri `seo-content/drafts/pl-screwless.html` dosyasında saklanıyor.
+  - Ayarlar `tools/page_lang.py` içinde.
+- `/pl/our-history`: eski H2 "KLINIKA AKDENIZ DENTAL" geri kondu.
+- Canlıyla karşılaştırma: tık alan 85 EN/PL sayfasının 81'i birebir aynı. Kalan 4 fark bilinçli: b1 "Tooh" yazım düzeltmesi, pl/all-on-4 Rusça H2, pl/blog "BLOGS", dental-finance alt bilgi başlıkları.
+- Sayfa durum listesi: `seo-content/gsc_page_status.csv`. EN 58 sayfanın 58'i KORU. PL 27 KORU, 30 SERBEST. H1/H2 geliştirmesi sadece SERBEST sayfalarda yapılacak.
 
-1. `/pl/what-are-screwless-dental-implants-screw-implant-or-bonding` (16 ayda 2.337 tık): canlıda içerik tamamen **Almanca**, tıklar Almanca aramalardan geliyor ("schraubenlose zahnimplantate" 716 tık).
-   - **Kullanıcı kararı:** Almanca içerik bu adreste korunacak.
-   - Yeni `/de/` kopyası geçici olarak noindex olacak ve site haritasına girmeyecek (noindex için onay bekleniyor).
-2. `/pl/our-history` (96 tık): eski H2 "KLINIKA AKDENIZ DENTAL" birebir geri konacak. Bu başlık bizde H1 "Nasza historia…" olmuştu.
-3. Site haritaları dile göre ayrılacak:
-   - Dosyalar: `sitemap-en.xml`, `sitemap-pl.xml` (ayrıca `-de`, `-ro`, `-ru`). `sitemap.xml` hepsini listeleyen dizin olacak.
-   - `tools/rebuild_links.py` ve site haritasını okuyan denetim araçları buna göre güncellenecek.
-4. Sayfa durum listesi (`seo-content/gsc_page_status.csv`):
-   - EN 58 sayfanın hepsi Google'da görünüyor, hepsi korunacak.
-   - PL'de 27 sayfa korunacak, 30 yeni sayfa geliştirmeye açık.
+## ⏸️ Adım 3: test sitesinde Google'daki 222 adresin otomatik kontrolü
+**Durum:** Kullanıcı onayı bekliyor.
+
+## ⏸️ Screwless sayfasını Almanca adrese taşıma (canlıya geçişten 4–6 hafta sonra)
+**Durum:** Canlıya geçiş oturunca yapılacak (kullanıcı kararı, 28.12.2026).
+- `/pl/what-are-screwless-…` → `/de/what-are-screwless-…` kalıcı (301) yönlendirme.
+- `/de/` sayfasındaki noindex kaldırılır. `tools/page_lang.py` içindeki istisna silinir.
+- Lehçe çeviri yeni bir Lehçe adresle yayınlanır.
+- Taşımadan sonra Search Console'da 4 hafta izlenir.
+
+## ⏸️ Diğer dillerde benzer içerik karışıklıkları (düşük trafik, sonra bakılacak)
+- `de/how-long-after-dental-implants-can-i-eat-normally` (25 tık): canlıda B1 diş rengi başlıkları var.
+- `de/our-history` ve `ro/our-history`: pl/our-history'deki gibi eski H2 başlığı H1'e dönüşmüş.
