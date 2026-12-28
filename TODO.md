@@ -4,42 +4,36 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 
 ---
 
-## ⏳ Canlıya alma: DNS kayıtlarının Cloudflare'de Vercel'e aktarılması
-**28.12.2026:**
-- Vercel yayın sürümü güncellendi: dpl_AGwxEqs8sKuK8Lfht4xtmFkezfcs, commit 5365fa3.
-- Yayın sürümünde Google'daki 218 adres test edildi. Açılmayan 10 adres canlı sitede de açılmıyor.
-- Not: DNS Squarespace'te değil, Cloudflare'de (ad sunucuları denver/vera.ns.cloudflare.com).
-- Sıradaki adım: kullanıcı Cloudflare DNS kayıtlarının ekran görüntüsünü gönderecek.
-**Durum:** Beklemede (kullanıcı kararıyla ertelendi — henüz canlıya alınmayacak)
-**Eklenme:** 2026-11-27
+## ✅ Canlıya alma: DNS Vercel'e aktarıldı (28.12.2026)
+**Kurulum (Squarespace → akdenizdental.com → DNS):**
+- Ad sunucuları Cloudflare'den (eski yöneticinin hesabı) Squarespace'e alındı: nsb1–nsb4.squarespacedns.com.
+- A @ = **216.150.1.1** (Vercel). Eski değer, geri dönüş için: 87.106.107.230.
+- CNAME www = cname.vercel-dns.com. Vercel, www'yi ana adrese 308 ile yönlendiriyor.
+- MX: Google × 5 (aspmx…), SPF `include:_spf.google.com`, DKIM × 2. **E-posta kayıtlarına dokunulmadı.**
+- Vercel yayın sürümü: dpl_AGwxEqs8sKuK8Lfht4xtmFkezfcs (commit 5365fa3). Squarespace "Web Sitesi" kısmı kullanılmıyor.
 
-Vercel tarafı hazır, sadece DNS değişikliği bekliyor. Bu adım yapılana kadar akdenizdental.com eski sunucuda (Plesk + Cloudflare) çalışmaya devam eder.
+**Canlı alan adı kontrolü (28.12.2026, sadece Vercel'den gelen cevaplar sayıldı):**
+- SSL geçerli, HSTS açık; http ve www tek adımda ana adrese yönleniyor (http://www iki adım).
+- GSC'deki 218 adres: tık alanlarda sorun yok. Açılmayan 10 adres eski sitede de açılmıyordu, hepsi 0 tık.
+- Site haritası dizini ve 5 dil haritası açılıyor; 286 adres 200 dönüyor, canonical doğru, noindex yok.
+- robots.txt repoyla aynı. Olmayan sayfa gerçek 404 döndürüyor.
+- Title, H1 ve H2 eski siteyle aynı; farklılıklar bilinçli.
+- DNS yayılması sürüyordu: kontrol sırasında isteklerin yaklaşık 1/3'ü hâlâ eski sunucuya gidiyordu.
 
-### Hazır olanlar
-- Vercel projesi: `akdenizdentalcom` (team: tortilla), production deploy READY
-- Domainler projeye eklendi ve doğrulandı: `akdenizdental.com` (ana) ve `www.akdenizdental.com` (→ ana domaine 308 yönlendirme)
-- DNS değişmediği sürece bunların canlı siteye etkisi yok
+**Search Console:** `sitemap.xml` 28.12.2026'da gönderildi, "Site haritası dizini başarıyla işlendi".
 
-### Yapılacak adımlar (Cloudflare → akdenizdental.com → DNS → Records)
-1. Değişiklikten önce mevcut DNS kayıtlarının ekran görüntüsünü al (geri dönüş için).
-2. `@` (akdenizdental.com) **A** kaydı → `76.76.21.21` (fazla A kayıtları silinir, tek kayıt). Proxy: **DNS only** (gri bulut).
-3. `www` → **CNAME** `cname.vercel-dns.com`. Proxy: **DNS only**.
-4. **MX / TXT / mail kayıtlarına dokunulmaz** (info@akdenizdental.com e-postaları).
-5. Kaydet; 5–30 dk içinde yayılır.
-
-### Geçiş sonrası kontrol listesi
-- [ ] SSL sertifikası aktif (https)
-- [ ] Eski URL'ler: `/dental-implants.html` → `/dental-implants`, `/ru/index` 200, eski görsel adresleri → `images/treatments/...` (301)
-- [ ] Form gönderimi → 5 dilde teşekkür sayfası
-- [ ] reCAPTCHA canlı domainde hatasız görünüyor ("Invalid domain for site key" yok) ve form gönderimi kabul ediliyor. Site anahtarı akdenizdental.com için tanımlı; test adresi (vercel.app) listede olmadığı için testte hata vermesi normal. Gerekirse Google reCAPTCHA admin → Domains listesine domain eklenir.
-- [ ] JivoChat, WhatsApp butonu, GA4/GTM, Meta Pixel, Yandex Metrika çalışıyor
-- [ ] 5 dilde örnek sayfalar masaüstü + mobil (Playwright)
-- [ ] `python3 tools/site_report.py site`, `tools/hreflang_audit.py`, `tools/image_audit.py` temiz
-- [ ] Search Console: sitemap.xml gönderimi + kritik sayfaların indekslenmesi (mülke erişim gerekli)
-- [ ] Eski sunucu 1–2 hafta yedek olarak açık kalır, sonra kapatılır
+### Kalan işler
+- [ ] Search Console: 5 dil haritasını ayrıca göndermek (`sitemap-en.xml` … `sitemap-ru.xml`; isteğe bağlı, dil bazında takip için).
+- [ ] Search Console: ilk 20 sayfa için URL denetimi → "Dizine eklenmesini iste" (günde ~10). Ek: /pl/what-are-screwless-… ve /can-enamel-regrow.
+- [ ] 1 gün sonra: DNS yayılması bitti mi, tekrar canlı kontrol (scratchpad'deki live_check betiği / tools/preview_check.py mantığı).
+- [ ] Form gönderimi ve reCAPTCHA canlı alan adında test (5 dilde teşekkür sayfası).
+- [ ] JivoChat, WhatsApp, GA4/GTM, Meta Pixel, Yandex Metrika canlıda çalışıyor mu.
+- [ ] E-posta: Google Workspace yönetim panelinden DKIM anahtarı kontrol edilecek; Squarespace'teki 2 DKIM kaydından fazlası silinecek. DMARC isteğe bağlı eklenebilir.
+- [ ] **04.01.2027** (zamanlanmış hatırlatma): GSC son 7 gün ve 28 gün sayfa verisi → geçiş öncesiyle sayfa sayfa karşılaştırma.
+- [ ] Eski Plesk sunucusu 1–2 hafta yedek olarak açık kalsın, sonra kapatılsın (eski yöneticiyle).
 
 ### Geri dönüş
-Cloudflare'de eski A kayıtlarını (ekran görüntüsündeki) geri koymak yeterli.
+Squarespace DNS'te A @ kaydını 87.106.107.230 yapmak (eski Plesk sunucusu). E-posta kayıtları zaten aynı.
 
 ---
 
@@ -47,8 +41,8 @@ Cloudflare'de eski A kayıtlarını (ekran görüntüsündeki) geri koymak yeter
 **Durum:** Beklemede — production şu an `claude/peaceful-curie-uwnz7e` dalından yayında. Canlıya alma kararıyla birlikte değerlendirilecek.
 PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
-## ⏸️ Search Console erişimi
-**Durum:** Beklemede — bağlı hesabın akdenizdental.com mülküne erişimi yok. Erişim verilince sitemap gönderimi, indeksleme ve 7 günlük hata raporu.
+## ⏸️ Search Console erişimi (otomatik)
+**Durum:** Bağlı GSC aracının hesabı mülke erişemiyor. Kullanıcı Search Console'u kendisi kullanıyor ve verileri CSV olarak gönderiyor; site haritası 28.12.2026'da kullanıcı tarafından gönderildi. İstenirse servis hesabına mülkte okuma yetkisi verilerek veriler otomatik çekilebilir.
 
 ## ✅ Adım 2: trafik koruma düzeltmeleri + dile göre site haritaları (28.12.2026)
 - `sitemap.xml` artık dizin. Alt haritalar: `sitemap-en.xml` (58), `sitemap-pl.xml` (57), `sitemap-de.xml` (56), `sitemap-ro.xml` (57), `sitemap-ru.xml` (57).
