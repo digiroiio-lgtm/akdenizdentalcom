@@ -98,6 +98,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
 - [x] EN how-long-after-dental-implants-can-i-eat-normally: bozuk kaynak linki düzeltildi (kullanıcı onayladı)
 - [ ] Fiyat rehberleri (RO, EN, DE, PL): kullanıcıdan fiyat listesi bekleniyor
+  - PL taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-pl-implant-fiyat-rehberi.html`. "Cena" aramalarında veri yok, en son yayınlanmalı; pl/dental-implants, pl/all-on-4, pl/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - DE taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-de-implant-fiyat-rehberi.html`. DACH için ödeme yolları bekleniyor; de/dental-implants, de/all-on-4, de/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - EN taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-en-implant-fiyat-rehberi.html`. Para birimi (€/£) kararı bekliyor; dental-implants, all-on-4, all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - RO taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-ro-implant-fiyat-rehberi.html`. Yeni sayfa ro/dental-implants ile aynı aramayı hedefliyor ("implant dentar turcia preturi"); yayından sonra ikisi birlikte izlenmeli.
