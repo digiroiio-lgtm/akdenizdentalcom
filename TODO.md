@@ -83,3 +83,12 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] Klinikten: diller, oda üyeliği, doktorun kendi cümlesi (mesaj metni `seo-content/drafts/2026-12-doktor-sayfalari-taslagi.html` içinde)
 - [ ] Mustafa Akça 5 sayfayı gerçekten kontrol etti mi, hangi tarihte? Etmediyse `reviewedBy` kaldırılacak
 - [ ] 4 Trustpilot yorumu (5 doktor) açılıp doğrulanırsa doktor sayfalarına link
+
+## Sprint 1: hız, breadcrumb, doktor onayı (28.12.2026)
+- [x] Başlık arka planı webp (308 KB → 29 KB), ana sayfa slider'ının yeri baştan ayrılıyor (kayma 0,267 → 0)
+- [x] 225 sayfaya breadcrumb verisi: `tools/breadcrumbs.py` (yeni sayfa eklenince tekrar çalıştırılır)
+- [x] 5 İngilizce sayfada kontrol eden doktor: Mehmet Onur Merey (kullanıcı onayladı)
+- Telefonlar: +90 507 ve +90 541 ikisi de aktif, Romence +44 kalıyor (kullanıcı kararı). Dokunulmaz.
+- Not: `rebuild_links.py` site haritası tarihlerini git tarihinden alır; bir sonraki çalıştırmada Sprint 1'deki görünmez değişiklikler yüzünden tüm tarihler 28.12 olur. Yalnızca değişen sayfaların tarihini bırak.
+- [ ] Görünen breadcrumb metni yanlış kopyalanmış sayfalar (korunan, onay bekliyor): de/services, de/zirconium-crowns, de|pl|ro/all-on-4-dental-implants-abroad, pl|ro/how-long-after-dental-implants-can-i-eat-normally
+- [ ] İki JivoChat kodu ve terapimedya.com izleme kodu: hangileri gerekli, kullanıcıya soruldu
