@@ -49,8 +49,10 @@ TITLE = {
  "ru/dental-implants": "Имплантация зубов в Анталье, Турция | Akdeniz Dental",
  "ru/gum-contouring": "Гингивопластика в Анталье: процедура и риски | Akdeniz Dental",
 }
+PROTECTED = {l.strip() for l in (SITE.parent / "seo-content/gsc_protected_pages.txt").read_text().splitlines() if l.strip() and l[0] != "#"}
 n = 0
 for rel in sorted(set(H1) | set(H3_TO_H2) | set(H2_REPLACE) | set(TITLE)):
+    if rel in PROTECTED: continue  # gets Google traffic: headings/titles stay as they are
     f = SITE / f"{rel}.html"; t = f.read_text("utf-8"); o = t
     if rel in H1:
         old = re.search(r'<h1 class="pbmit-tbar-title">(.*?)</h1>', t).group(1)

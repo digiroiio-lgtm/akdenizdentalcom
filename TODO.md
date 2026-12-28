@@ -23,6 +23,7 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 **Search Console:** `sitemap.xml` 28.12.2026'da gönderildi, "Site haritası dizini başarıyla işlendi".
 
 ### Kalan işler
+- [x] 28.12.2026: Google'da henüz görünmeyen 66 blog yazısının H1'i arama ifadesine göre sadeleştirildi (`tools/h1_search_phrases.py`). Title ve H2 değişmedi. Arama hacmi henüz Semrush ile doğrulanmadı.
 - [x] 28.12.2026: Google'da henüz görünmeyen 102 blog yazısına (PL/DE/RO/RU) "ilgili yazılar" bloğu eklendi (`tools/related_links.py`). Korunan sayfalara dokunulmadı (`seo-content/gsc_protected_pages.txt`, 140 sayfa). llms.txt 5 dilde yeniden üretildi (`tools/build_llms.py`).
 - [ ] Search Console: 5 dil haritasını ayrıca göndermek (`sitemap-en.xml` … `sitemap-ru.xml`; isteğe bağlı, dil bazında takip için).
 - [ ] Search Console: ilk 20 sayfa için URL denetimi → "Dizine eklenmesini iste" (günde ~10). Ek: /pl/what-are-screwless-… ve /can-enamel-regrow.
