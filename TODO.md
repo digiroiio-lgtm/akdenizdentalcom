@@ -195,6 +195,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Tedavi menüsüne 4 link eklendi (kemik ekleme sayfası menüde yok, yazıların içinden link alıyor)
 - [ ] Doktor okuması: Dr. Merey (implant, sedasyon, kemik), Dr. Akça (rehabilitasyon, köprü). Onay satırı ancak ondan sonra
 - [x] Sedasyon 400 € karşılığında uygulanıyor (klinik teyidi 29.12.2026)
-- [ ] Klinik teyidi: köprü = kron başına 150 €, kron paketleri 2.800/3.350/3.600 €
+- [x] Klinik teyidi (29.12.2026): köprü = kron başına 150 €, kron paketleri 2.800/3.350/3.600 €
 - [ ] Search Console'da yeni adresler için dizine ekleme isteği
 - Dental Crowns / Dental Veneers / Smile Makeover sayfası açılmadı: zirconium-crowns, e-max ve hollywood-smile ile çakışır
