@@ -170,7 +170,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
 ## Yasal sayfalar (2026-12-29, taslak)
 - [x] `seo-content/drafts/2026-12-gizlilik-politikasi-taslagi.html` (EN + Türkçe özet) ve `2026-12-yasal-sayfalar-raporu.html`.
-- [ ] ACİL, onayla: yetki belgesi (ST-3227) ve ruhsattaki tam ad alt bölümde görünsün (RG 33075, m. 8/1-b ve f). Bugün belge yorum satırında gizli.
+- [x] Güncel yetki belgesi (no 2026007015610080000435199, 24.02.2026) 5 our-history sayfasında (#authorization) ve 292 alt bölümde. ST-3227 eski belgeydi, kullanılmıyor. dental-finance-turkey alt bölümü farklı, oraya eklenmedi.
+- [ ] Kullanıcı: belgedeki karekodu okutup turkiye.gov.tr doğrulamasını görsün.
 - [ ] Avukat onayı + sarı yerler (unvan, MERSIS, süreler, temsilci). Politika, çerez kutusu ve form onayı AYNI GÜN yayınlanır.
 - [ ] Onayla: Yandex webvisor kapat. Formspark sağlık verisine izin vermiyor, form hizmeti kararı.
 - [ ] Klinik: hasta fotoğrafı/yorum onayları (Ek-1), öncesi-sonrası tarihleri. Reklam yöneticisi: Türkiye hedef dışı mı?
