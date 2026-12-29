@@ -1,6 +1,7 @@
 """Build a price guide page from its approved draft (seo-content/drafts/*-implant-fiyat-rehberi.html), using an existing
 article of the same language as the template. Also adds the page to the language sitemap and links it from related blocks
-of articles WITHOUT Google traffic. Never touches protected pages. Then run tools/build_llms.py site.
+of articles WITHOUT Google traffic. Never touches protected pages. Then run tools/build_llms.py site, and
+tools/doctor_review.py site (a rebuilt page loses its reviewing doctor line).
 Usage: python3 tools/price_guide.py ro
 """
 import html, json, pathlib, re, sys

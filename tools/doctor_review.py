@@ -13,7 +13,8 @@ FIELD = {
   bad-breath-after-tooth-extraction can-i-get-dental-implants-after-having-dentures can-you-have-dental-implants-with-gum-disease dental-implant-removal
   how-long-after-dental-implants-can-i-eat-normally how-long-do-all-on-4-dental-implants-last replace-missing-teeth-antalya-turkey
   what-are-screwless-dental-implants-screw-implant-or-bonding what-are-the-problems-with-all-on-4-dental-implants will-all-on-4-dental-implants-look-natural-in-antalya
-  kill-tooth-pain-nerve-in-3-seconds-permanently pain-in-cheekbone-and-teeth will-a-sinus-infection-cause-a-toothache""",
+  kill-tooth-pain-nerve-in-3-seconds-permanently pain-in-cheekbone-and-teeth will-a-sinus-infection-cause-a-toothache
+  pret-implant-dentar-turcia""",
  "mustafa-akca": """e-max hollywood-smile zirconium-crowns b1-tooth-shade does-vaping-stain-teeth emax-veneers-pros-and-cons how-long-do-emax-veneers-last
   how-long-do-veneers-last-antalya-turkey how-long-does-teeth-whitening-last how-many-times-can-a-crown-be-replaced how-to-stop-coffee-staining-teeth
   hydrogen-peroxide-for-teeth-whitening inlay-onlay-vs-crown teeth-whitening-turkey-antalya veneers-vs-crowns why-are-my-teeth-yellow-when-i-brush-them-everyday gum-contouring"""}
