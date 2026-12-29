@@ -119,11 +119,12 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## Site sağlık testi ve puanı (29.12.2026)
 
 - [x] Araç: `python3 tools/smoke_score.py site --live --drafts` (yalnızca okur; rapor `seo-content/smoke/report.html`, geçmiş `history.json`). İlk ölçüm 92,3/100, sonuç KALDI (1 kritik hata).
-- [ ] KRİTİK: pl/what-are-screwless-… sayfası Almanca ama WhatsApp düğmesi Joanna'ya, Lehçe mesajla gidiyor. Dilek'e çevrilecek (kullanıcı onayı bekliyor; sayfa trafik alıyor, yalnızca WhatsApp düğmesi değişir).
+- [x] pl/what-are-screwless-… (Almanca metin) WhatsApp düğmesi Joanna'dan Dilek'e çevrildi (kullanıcı onayladı, 29.12.2026).
 - [x] Doktor onayı, trafik almayan 86 sayfa (DE/PL/RO/RU): görünür satır + `reviewedBy`. Araç: `tools/doctor_review.py`. İmplant ve cerrahi Mehmet Onur Merey, estetik/zirkonyum/E-max/planlama Mustafa Akça. İmzalı onaylar klinikte kâğıt olarak saklanıyor (kullanıcı beyanı, 29.12.2026).
-- [ ] Doktor onayı, trafik alan 64 sayfa: 4 Ocak karşılaştırmasından sonra, onayla.
-- [ ] Doktoru belli olmayan 4 konu (16 trafik almayan sayfa + 4 İngilizce): gum-contouring, kill-tooth-pain, pain-in-cheekbone, sinus-infection. Kim okudu, kullanıcıya soruldu.
+- [ ] Doktor onayı, trafik alan 68 sayfa (4 konunun İngilizceleri dahil): 4 Ocak karşılaştırmasından sonra, onayla.
+- [x] 4 konunun doktoru belli oldu (kullanıcı, 29.12.2026): gum-contouring Akça; kill-tooth-pain, pain-in-cheekbone, sinus-infection Merey. Trafik almayan 16 sayfaya eklendi.
 - [ ] İmza tarihleri gelirse `lastReviewed` eklenir (tarih uydurulmaz).
+- [ ] Telefonda yana taşma (eski sorun, 390 px, denenen 103 sayfanın 20'si; en çok de/will-a-sinus-infection 235 px, de/hydrogen-peroxide 162 px). Olası neden başlıktaki uzun kelimeler; bakılıp onayla düzeltilecek.
 - [ ] Dış tıbbi kaynak: 131 yazı, trafik almayanlardan başlanır.
 - [ ] Trafik alan sayfalardaki küçük eksikler 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] `tools/phone_name_fixes.py` artık danışman hatlarına dokunmuyor.

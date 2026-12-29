@@ -2,7 +2,7 @@
 The clinic keeps the doctors' signed approvals on paper (clinic statement, 29.12.2026).
 Usage: python3 tools/doctor_review.py site [--check]
 Pages with Google traffic (seo-content/gsc_protected_pages.txt) are always skipped. Safe to run again.
-Topics that belong to neither doctor's field stay out until the clinic names a reviewer: see UNASSIGNED."""
+Which doctor read which topic comes from the clinic: do not add a topic without asking."""
 import json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, content_lang, slug_of
@@ -12,11 +12,11 @@ FIELD = {
  "mehmet-onur-merey": """all-on-4 all-on-6 dental-implants all-on-4-aftercare-after-treatment-in-antalya-turkey all-on-4-dental-implants-abroad
   bad-breath-after-tooth-extraction can-i-get-dental-implants-after-having-dentures can-you-have-dental-implants-with-gum-disease dental-implant-removal
   how-long-after-dental-implants-can-i-eat-normally how-long-do-all-on-4-dental-implants-last replace-missing-teeth-antalya-turkey
-  what-are-screwless-dental-implants-screw-implant-or-bonding what-are-the-problems-with-all-on-4-dental-implants will-all-on-4-dental-implants-look-natural-in-antalya""",
+  what-are-screwless-dental-implants-screw-implant-or-bonding what-are-the-problems-with-all-on-4-dental-implants will-all-on-4-dental-implants-look-natural-in-antalya
+  kill-tooth-pain-nerve-in-3-seconds-permanently pain-in-cheekbone-and-teeth will-a-sinus-infection-cause-a-toothache""",
  "mustafa-akca": """e-max hollywood-smile zirconium-crowns b1-tooth-shade does-vaping-stain-teeth emax-veneers-pros-and-cons how-long-do-emax-veneers-last
   how-long-do-veneers-last-antalya-turkey how-long-does-teeth-whitening-last how-many-times-can-a-crown-be-replaced how-to-stop-coffee-staining-teeth
-  hydrogen-peroxide-for-teeth-whitening inlay-onlay-vs-crown teeth-whitening-turkey-antalya veneers-vs-crowns why-are-my-teeth-yellow-when-i-brush-them-everyday"""}
-UNASSIGNED = {"gum-contouring", "kill-tooth-pain-nerve-in-3-seconds-permanently", "pain-in-cheekbone-and-teeth", "will-a-sinus-infection-cause-a-toothache"}
+  hydrogen-peroxide-for-teeth-whitening inlay-onlay-vs-crown teeth-whitening-turkey-antalya veneers-vs-crowns why-are-my-teeth-yellow-when-i-brush-them-everyday gum-contouring"""}
 DOCTOR = {s: d for d, v in FIELD.items() for s in v.split()}
 NAME = {"mehmet-onur-merey": "Dr. Mehmet Onur Merey", "mustafa-akca": "Dr. Mustafa Akça"}
 PERSON = {"mehmet-onur-merey": ("Dr Mehmet Onur Merey", "Oral & Maxillofacial Surgeon"), "mustafa-akca": ("Dr Mustafa Akça", "Aesthetic Dentist")}
