@@ -206,3 +206,14 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] 4 Ocak'tan sonra ve onayla: 1) 9 sayfaya H2 bölümleri; 2) de/index H1, 3 hafta sonra pl, ro, ru; 3) H2'den 3 hafta sonra DE/RU title'lar.
 - [x] de/all-on-6: ilk ziyaret 3 gece, ikinci 4 veya 5 gece olarak düzeltildi (29.12.2026, kullanıcı onayı).
 - [x] EN, RO ve PL all-on-6 sayfalarındaki gece sayıları da düzeltildi (29.12.2026, kullanıcı onayı).
+
+## Yapay zekâ görünürlüğü (GEO) planı (29.12.2026)
+
+- [x] "Klinik nasıl seçilir" sayfası taslağı, 5 dil + Türkçe: `seo-content/drafts/choose-clinic/`, okuma sayfası `seo-content/drafts/2027-01-klinik-secimi-taslagi.html`. Yayında değil.
+- [x] Titanyum bar bölümü taslağı: `seo-content/drafts/titanium-bar/`. Fiyat bekliyor.
+- [x] İngilizce fiyat rehberi taslağına İngiltere karşılaştırması (Whito, 4 Aralık 2026, 103 klinik; GDC soru listesi).
+- [x] Ölçüm listesi: `seo-content/ai_prompts_baseline.md`.
+- [ ] Titanyum bar fiyatı, tek ve iki çene (kullanıcı).
+- [ ] Dr. Merey: riskler, eve dönüş ve titanyum bar bölümleri (kullanıcı).
+- [ ] Yayın onayı: önce EN, DE, RO, RU. Lehçe beklesin, akdenizdental.pl `/jak-wybrac-klinike` aynı konuda.
+- [ ] NightWatch: hangi benzer taksit soruları çıkarılacak ya da paket büyüyecek mi (kullanıcı).
