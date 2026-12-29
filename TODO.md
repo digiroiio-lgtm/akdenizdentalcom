@@ -194,6 +194,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 5 konu x 5 dil = 25 sayfa: full-mouth-dental-implants, full-mouth-rehabilitation, dental-bridges, sedation-dentistry, bone-graft-sinus-lift. Metin: `seo-content/treatments/<dil>.txt`, kurucu: `tools/treatment_pages.py`
 - [x] Tedavi menüsüne 4 link eklendi (kemik ekleme sayfası menüde yok, yazıların içinden link alıyor)
 - [ ] Doktor okuması: Dr. Merey (implant, sedasyon, kemik), Dr. Akça (rehabilitasyon, köprü). Onay satırı ancak ondan sonra
-- [ ] Klinik teyidi: sedasyon 400 € ve kim uyguluyor, köprü = kron başına 150 €, kron paketleri 2.800/3.350/3.600 €
+- [x] Sedasyon 400 € karşılığında uygulanıyor (klinik teyidi 29.12.2026)
+- [ ] Klinik teyidi: köprü = kron başına 150 €, kron paketleri 2.800/3.350/3.600 €
 - [ ] Search Console'da yeni adresler için dizine ekleme isteği
 - Dental Crowns / Dental Veneers / Smile Makeover sayfası açılmadı: zirconium-crowns, e-max ve hollywood-smile ile çakışır
