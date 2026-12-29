@@ -102,6 +102,11 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Lehçe fiyat rehberi .com'da yayınlanmamalı, beklemede: .pl'de aynı konu var (/koszt, /dane/cennik-kliniki).
 - .pl'deki 30.09.2026 fiyat listesi RO/EN/DE rehberlerini doldurabilir: önce kullanıcı onayı.
 
+## WhatsApp hazır mesajları (29.12.2026)
+
+- DE/PL/RO/RU, 232 sayfa: hazır mesaj sayfanın dilinde (kullanıcı onaylı). Numaralar değişmedi.
+- [ ] Kullanıcıya soruldu: RO ana sayfa düğmesi 507 (genel hat 541), DE/PL/RU E-max yazısı düğmesi 541 (genel hat 507) bilerek mi?
+
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
