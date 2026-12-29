@@ -8,7 +8,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, content_lang, folder_lang, slug_of
 ROOT = pathlib.Path(__file__).resolve().parent.parent; SITE = ROOT / "site"; BASE = "https://akdenizdental.com"; TODAY = "2026-12-29"
 TPL = "can-you-have-dental-implants-with-gum-disease"; LANGS = ["en", "de", "pl", "ro", "ru"]
-SLUGS = ["full-mouth-dental-implants", "full-mouth-rehabilitation", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages"]
+SLUGS = ["full-mouth-dental-implants", "full-mouth-rehabilitation", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages", "how-to-choose-a-dental-clinic-in-turkey"]
 UI = {"en": ("Home", "Treatments", "Sources and further reading", "These sources are in English. They give general information and do not replace an examination.", "Read next", "en-GB"),
       "de": ("Startseite", "Behandlungen", "Quellen und weiterführende Literatur", "Die Quellen sind auf Englisch. Sie informieren allgemein über das Thema und ersetzen keine Untersuchung.", "Das könnte Sie auch interessieren", "de-DE"),
       "pl": ("Strona główna", "Leczenie", "Źródła i dalsza lektura", "Źródła są w języku angielskim. Zawierają ogólne informacje na ten temat i nie zastępują badania.", "Przeczytaj również", "pl-PL"),
@@ -22,13 +22,15 @@ SRC = {SLUGS[0]: [("Number of implants placed for complete-arch fixed prostheses
        SLUGS[3]: [("Effect of conscious sedation use on anxiety reduction, and patient and surgeon satisfaction in dental implant surgeries: A systematic review and meta-analysis", M(35403382)), ("Effectiveness and safety of oral sedation in adult patients undergoing dental procedures: a systematic review", P(7839856)), ("Current methods of sedation in dental patients - a systematic review of the literature", P(5005095))],
        SLUGS[4]: [("Effects of Maxillary Sinus Augmentation on Endosseous Dental Implant Survival: A Systematic Review and Meta-Analysis", M(41815628)), ("Survival rate of dental implant placed using various maxillary sinus floor elevation techniques: A systematic review and meta-analysis", P(9416960)), ("Maxillary Sinus Floor Augmentation: a Review of Selected Treatment Modalities", P(5676313)), ("Smoking and Dental Implants: A Systematic Review and Meta-Analysis", P(8780868))]}
 SRC[SLUGS[5]] = [("All-ceramic or metal-ceramic tooth-supported fixed dental prostheses? A systematic review of the survival and complication rates. Part I: Single crowns", M(25842099)), ("Onlays/partial crowns versus full crowns in restoring posterior teeth: a systematic review and meta-analysis", M(36411462))]
-SITES = {"pmc.ncbi": "PubMed Central", "pubmed.ncbi": "PubMed", "www.fda.gov": "U.S. Food and Drug Administration (FDA)"}
+SRC[SLUGS[6]] = [("Going abroad for dental treatment", "https://www.gdc-uk.org/standards-guidance/information-for-patients-public/going-abroad-for-dental-treatment"), FDA]
+SITES = {"www.gdc-uk.org": "General Dental Council (GDC), UK", "pmc.ncbi": "PubMed Central", "pubmed.ncbi": "PubMed", "www.fda.gov": "U.S. Food and Drug Administration (FDA)"}
 NEXT = {SLUGS[0]: ["will-all-on-4-dental-implants-look-natural-in-antalya", "how-long-do-all-on-4-dental-implants-last", "can-i-get-dental-implants-after-having-dentures"],
         SLUGS[1]: ["inlay-onlay-vs-crown", "how-many-times-can-a-crown-be-replaced", "veneers-vs-crowns"],
         SLUGS[2]: ["replace-missing-teeth-antalya-turkey", "how-many-times-can-a-crown-be-replaced", "dental-implant-removal"],
         SLUGS[3]: ["kill-tooth-pain-nerve-in-3-seconds-permanently", "all-on-4-aftercare-after-treatment-in-antalya-turkey", "how-long-after-dental-implants-can-i-eat-normally"],
         SLUGS[4]: ["can-you-have-dental-implants-with-gum-disease", "what-are-the-problems-with-all-on-4-dental-implants", "will-a-sinus-infection-cause-a-toothache"]}
 NEXT[SLUGS[5]] = ["inlay-onlay-vs-crown", "veneers-vs-crowns", "how-many-times-can-a-crown-be-replaced"]
+NEXT[SLUGS[6]] = ["replace-missing-teeth-antalya-turkey", "what-are-the-problems-with-all-on-4-dental-implants", "how-long-after-dental-implants-can-i-eat-normally"]
 MENU = SLUGS[:4]; prot = {x.strip() for x in (ROOT / "seo-content/gsc_protected_pages.txt").read_text("utf-8").splitlines()}
 esc = lambda s: html.escape(s, quote=True)
 def sub1(rx, rep, t, n=1):
@@ -100,7 +102,7 @@ for l in LANGS:                                                   # 1. pages
         image = {"@type": "ImageObject", "contentUrl": f"{BASE}/{img}.webp", "url": f"{BASE}/{img}.webp", "width": W, "height": H, "caption": d["alt"]}
         hb = BASE + ("/" if l == "en" else f"/{l}")
         LD = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "@id": url + "#webpage", "url": url, "name": d["title"], "description": d["desc"], "inLanguage": sl,
-               "isPartOf": {"@type": "WebSite", "@id": f"{BASE}/#website", "name": "Akdeniz Dental Clinic", "url": f"{BASE}/"}, "about": {"@type": "MedicalProcedure", "name": d["h1"]},
+               "isPartOf": {"@type": "WebSite", "@id": f"{BASE}/#website", "name": "Akdeniz Dental Clinic", "url": f"{BASE}/"}, "about": {"@type": "Thing" if slug == SLUGS[6] else "MedicalProcedure", "name": d["h1"]},
                "publisher": {"@type": "Dentist", "@id": f"{BASE}/#clinic", "name": "Akdeniz Dental Clinic", "url": f"{BASE}/"}, "primaryImageOfPage": image, "datePublished": TODAY, "dateModified": TODAY,
                "citation": [{"@type": "CreativeWork", "name": n, "url": u} for n, u in SRC[slug]]},
               {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": sl, "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d["faq"]]},
@@ -149,7 +151,9 @@ k = 0                                                             # 4. links fro
 FROM = {}
 for s, v in NEXT.items():
     for a in v: FROM.setdefault(a, [s])
-for a in NEXT[SLUGS[5]]: FROM[a].append(SLUGS[5])
+for s in SLUGS[5:]:
+    for a in NEXT[s]:
+        if s not in FROM.setdefault(a, []): FROM[a].append(s)
 for f in sorted(SITE.rglob("*.html")):
     rel = str(f.relative_to(SITE))[:-5]; l = content_lang(rel)
     if rel in prot or rel in HIDDEN or l != folder_lang(rel): continue
