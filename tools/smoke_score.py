@@ -268,6 +268,7 @@ if DRAFTS:
     for f in sorted((REPO / "seo-content/drafts").glob("*-implant-fiyat-rehberi.html")):
         l = f.name.split("-")[2]
         if l == "pl": continue                                    # not published on .com by decision
+        if (m := re.search(r"<th>Adres</th><td>[^<]*?\.com/([^<]+)<", f.read_text("utf-8"))) and m[1] in P: continue   # already published
         t = f.read_text("utf-8"); main = t.split("Sayfa metni burada başlıyor")[-1]; cell = lambda n: plain((re.search(rf"<th>{n}</th><td[^>]*>(.*?)</td>", t) or [0, ""])[1])
         ro = re.sub(r'<(p|div) class="(tr|mut)">.*?</\1>', "", main, flags=re.S); slug = cell("Adres").split(".com/")[-1]
         chk = [("Boş yer yok", 'class="wait"' not in main and "____" not in main), ("Başlık en çok 60", 0 < len(cell("Başlık")) <= 60), ("Açıklama 70–160", 70 <= len(cell("Açıklama")) <= 160),
