@@ -20,7 +20,7 @@ PACK = 'Pachetul include hotel cu mic dejun și transfer de la și la aeroport. 
 PAGES = {
     'dental-implants': ('Prețul unui implant dentar la Akdeniz Dental', 'un implant dentar',
         [('Implant Osstem', 'de la 300 €'), ('Coroană pe implant', '150 €')], FREE, PRICE),
-    'pret-implant-dentar-turcia': ('Aflați prețul exact pentru cazul dumneavoastră', 'prețul unui implant dentar',
+    'pret-implant-dentar-turcia': ('Aflați prețul exact pentru cazul dumneavoastră', 'implanturi dentare',
         [('Implant', 'de la 300 €'), ('All-on-4, pe arcadă', 'de la 3.500 €'), ('All-on-6, pe arcadă', 'de la 4.000 €')], FREE, CONTACT),
     'all-on-4': ('Prețul All-on-4 la Akdeniz Dental', 'All-on-4',
         [('O arcadă', 'de la 3.500 €'), ('Ambele arcade', '6.000 €')], PACK, PRICE),
