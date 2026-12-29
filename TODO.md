@@ -198,4 +198,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Klinik teyidi (29.12.2026): köprü = kron başına 150 €, kron paketleri 2.800/3.350/3.600 €
 - [ ] Search Console'da yeni adresler için dizine ekleme isteği
 - Dental Crowns / Dental Veneers / Smile Makeover sayfası açılmadı: zirconium-crowns, e-max ve hollywood-smile ile çakışır
-- [ ] Kron paketleri (16/20/24) sayfası: taslak hazır, `seo-content/drafts/crown-packages/`, adres zirconia-crown-packages. Yayın için onay bekliyor
+- [x] Kron paketleri (16/20/24) sayfası yayınlandı (29.12.2026), menüde yok. Taslak:, `seo-content/drafts/crown-packages/`, adres zirconia-crown-packages. Dr. Akça okuması bekliyor (diş dağılımı, 5 gece)

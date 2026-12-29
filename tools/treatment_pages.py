@@ -1,4 +1,4 @@
-"""Build the extra treatment pages (5 topics x 5 languages) from seo-content/treatments/<lang>.txt, add them to the
+"""Build the extra treatment pages (6 topics x 5 languages) from seo-content/treatments/<lang>.txt, add them to the
 sitemaps, to the "Treatments" menu of every page and to related blocks of articles WITHOUT Google traffic.
 Text format: "## " heading, "- " list, "|" table (first row = header), other lines = paragraph, "? " question after @faq.
 No reviewing doctor is shown: add the slug to tools/doctor_review.py only after a dentist has signed the text.
@@ -8,7 +8,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, content_lang, folder_lang, slug_of
 ROOT = pathlib.Path(__file__).resolve().parent.parent; SITE = ROOT / "site"; BASE = "https://akdenizdental.com"; TODAY = "2026-12-29"
 TPL = "can-you-have-dental-implants-with-gum-disease"; LANGS = ["en", "de", "pl", "ro", "ru"]
-SLUGS = ["full-mouth-dental-implants", "full-mouth-rehabilitation", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift"]
+SLUGS = ["full-mouth-dental-implants", "full-mouth-rehabilitation", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages"]
 UI = {"en": ("Home", "Treatments", "Sources and further reading", "These sources are in English. They give general information and do not replace an examination.", "Read next", "en-GB"),
       "de": ("Startseite", "Behandlungen", "Quellen und weiterführende Literatur", "Die Quellen sind auf Englisch. Sie informieren allgemein über das Thema und ersetzen keine Untersuchung.", "Das könnte Sie auch interessieren", "de-DE"),
       "pl": ("Strona główna", "Leczenie", "Źródła i dalsza lektura", "Źródła są w języku angielskim. Zawierają ogólne informacje na ten temat i nie zastępują badania.", "Przeczytaj również", "pl-PL"),
@@ -21,12 +21,14 @@ SRC = {SLUGS[0]: [("Number of implants placed for complete-arch fixed prostheses
        SLUGS[2]: [("Comparison of survival and complication rates of tooth-supported fixed dental prostheses (FDPs) and implant-supported FDPs and single crowns (SCs)", M(17594374)), ("A systematic review of the survival and complication rates of implant-supported fixed dental prostheses (FDPs) after a mean observation period of at least 5 years", M(23062125))],
        SLUGS[3]: [("Effect of conscious sedation use on anxiety reduction, and patient and surgeon satisfaction in dental implant surgeries: A systematic review and meta-analysis", M(35403382)), ("Effectiveness and safety of oral sedation in adult patients undergoing dental procedures: a systematic review", P(7839856)), ("Current methods of sedation in dental patients - a systematic review of the literature", P(5005095))],
        SLUGS[4]: [("Effects of Maxillary Sinus Augmentation on Endosseous Dental Implant Survival: A Systematic Review and Meta-Analysis", M(41815628)), ("Survival rate of dental implant placed using various maxillary sinus floor elevation techniques: A systematic review and meta-analysis", P(9416960)), ("Maxillary Sinus Floor Augmentation: a Review of Selected Treatment Modalities", P(5676313)), ("Smoking and Dental Implants: A Systematic Review and Meta-Analysis", P(8780868))]}
+SRC[SLUGS[5]] = [("All-ceramic or metal-ceramic tooth-supported fixed dental prostheses? A systematic review of the survival and complication rates. Part I: Single crowns", M(25842099)), ("Onlays/partial crowns versus full crowns in restoring posterior teeth: a systematic review and meta-analysis", M(36411462))]
 SITES = {"pmc.ncbi": "PubMed Central", "pubmed.ncbi": "PubMed", "www.fda.gov": "U.S. Food and Drug Administration (FDA)"}
 NEXT = {SLUGS[0]: ["will-all-on-4-dental-implants-look-natural-in-antalya", "how-long-do-all-on-4-dental-implants-last", "can-i-get-dental-implants-after-having-dentures"],
         SLUGS[1]: ["inlay-onlay-vs-crown", "how-many-times-can-a-crown-be-replaced", "veneers-vs-crowns"],
         SLUGS[2]: ["replace-missing-teeth-antalya-turkey", "how-many-times-can-a-crown-be-replaced", "dental-implant-removal"],
         SLUGS[3]: ["kill-tooth-pain-nerve-in-3-seconds-permanently", "all-on-4-aftercare-after-treatment-in-antalya-turkey", "how-long-after-dental-implants-can-i-eat-normally"],
         SLUGS[4]: ["can-you-have-dental-implants-with-gum-disease", "what-are-the-problems-with-all-on-4-dental-implants", "will-a-sinus-infection-cause-a-toothache"]}
+NEXT[SLUGS[5]] = ["inlay-onlay-vs-crown", "veneers-vs-crowns", "how-many-times-can-a-crown-be-replaced"]
 MENU = SLUGS[:4]; prot = {x.strip() for x in (ROOT / "seo-content/gsc_protected_pages.txt").read_text("utf-8").splitlines()}
 esc = lambda s: html.escape(s, quote=True)
 def sub1(rx, rep, t, n=1):
@@ -146,12 +148,14 @@ print("menu added", n, "not changed", bad)
 k = 0                                                             # 4. links from articles without Google traffic
 FROM = {}
 for s, v in NEXT.items():
-    for a in v: FROM.setdefault(a, s)
+    for a in v: FROM.setdefault(a, [s])
+for a in NEXT[SLUGS[5]]: FROM[a].append(SLUGS[5])
 for f in sorted(SITE.rglob("*.html")):
-    rel = str(f.relative_to(SITE))[:-5]; l = content_lang(rel); s = FROM.get(slug_of(rel))
-    if not s or rel in prot or rel in HIDDEN or l != folder_lang(rel): continue
-    b = f.read_bytes().decode("utf-8"); r = re.search(r"<!-- related:start -->.*?<!-- related:end -->", b, re.S)
-    if not r or f'href="{s}"' in r[0]: continue
-    x, c = re.subn(r"(<ul>(\r?\n))(\s*)(<li>)", lambda m: f'{m[1]}{m[3]}<li><a href="{s}">{esc(C[l][s]["h1"])}</a></li>{m[2]}{m[3]}{m[4]}', r[0], count=1)
-    if c: f.write_bytes((b[:r.start()] + x + b[r.end():]).encode("utf-8")); k += 1
+    rel = str(f.relative_to(SITE))[:-5]; l = content_lang(rel)
+    if rel in prot or rel in HIDDEN or l != folder_lang(rel): continue
+    for s in FROM.get(slug_of(rel), []):
+        b = f.read_bytes().decode("utf-8"); r = re.search(r"<!-- related:start -->.*?<!-- related:end -->", b, re.S)
+        if not r or f'href="{s}"' in r[0]: continue
+        x, c = re.subn(r"(<ul>(\r?\n))(\s*)(<li>)", lambda m: f'{m[1]}{m[3]}<li><a href="{s}">{esc(C[l][s]["h1"])}</a></li>{m[2]}{m[3]}{m[4]}', r[0], count=1)
+        if c: f.write_bytes((b[:r.start()] + x + b[r.end():]).encode("utf-8")); k += 1
 print("linked from articles", k)

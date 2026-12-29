@@ -86,7 +86,7 @@ Bei einer Komplettsanierung werden die Zähne beider Kiefer wieder aufgebaut, da
 | Wurzelbehandlung, Zahn mit einer Wurzel | 250 € | Der Nerv ist entzündet oder abgestorben |
 | Zahn ziehen | 75–100 € | Der Zahn ist nicht zu retten |
 | Knirscherschiene | 100 € | Schützt neue Zähne, wenn Sie knirschen |
-In den Kronenpaketen sind Hotel mit Frühstück und Flughafentransfer enthalten, der Flug nicht. Preise zuletzt geprüft am 29. Dezember 2026.
+In den Kronenpaketen sind Hotel mit Frühstück und Flughafentransfer enthalten, der Flug nicht. Preise zuletzt geprüft am 29. Dezember 2026. [Kronenpakete vergleichen](zirconia-crown-packages).
 ## Wie läuft eine Komplettsanierung ab?
 - **Untersuchung.** Der Zahnarzt prüft Zähne, Zahnfleisch, Kiefergelenke und Biss. Dazu gehören ein Röntgenbild und bei Bedarf eine 3D-Aufnahme.
 - **Plan.** Sie erfahren, welche Zähne bleiben können, was jeder Schritt kostet und welche Alternativen es gibt.
@@ -270,3 +270,65 @@ Der Eingriff erfolgt unter örtlicher Betäubung. Schwellung und Druckgefühl si
 Fliegen Sie nicht, ohne den Zahnarzt zu fragen. Druckveränderungen können die Heilung stören. Buchen Sie den Rückflug erst nach Absprache mit der Klinik.
 ? Was passiert, wenn der Aufbau nicht einheilt?
 Das Material wird entfernt, die Stelle heilt ab und der Zahnarzt prüft die Möglichkeiten neu. Oft kommt ein zweiter Aufbau oder eine andere Lösung wie eine Brücke infrage.
+=== zirconia-crown-packages
+title: 16, 20 oder 24 Zirkonkronen Türkei: Paketpreise
+desc: 24 Zirkonkronen kosten in Antalya 3.600 € mit Hotel und Transfer. Vergleichen Sie 16, 20 und 24 Kronen und sehen Sie, was im Preis enthalten ist.
+h1: 16, 20 oder 24 Zirkonkronen in Antalya: Paketpreise
+menu: Zirkonkronen-Pakete
+alt: Zahntechniker bei der Arbeit im Labor von Akdeniz Dental
+Bei Akdeniz Dental in Antalya kosten 24 Zirkonkronen 3.600 €, 20 Kronen 3.350 € und 16 Kronen 2.800 €. Hotel mit Frühstück und Flughafentransfer sind enthalten, Flüge nicht. Planen Sie einen Besuch mit 5 Nächten ein.
+## Die Pakete im Vergleich
+| Paket | Preis | Pro Krone | Was es oft abdeckt |
+| 16 Kronen | 2.800 € | 175 € | 8 oben und 8 unten: die Zähne, die man beim Lächeln sieht |
+| 20 Kronen | 3.350 € | 167,50 € | 10 oben und 10 unten: auch alle kleinen Backenzähne |
+| 24 Kronen | 3.600 € | 150 € | 12 oben und 12 unten: auch die ersten großen Backenzähne |
+Die Verteilung ist ein Beispiel. Welche Zähne eine Krone brauchen, entscheidet der Zahnarzt nach der Untersuchung.
+## Paket oder einzelne Kronen?
+Eine einzelne Zirkonkrone kostet 150 € ohne Hotel und Transfer. In den Paketen ist beides enthalten. Sie können deshalb mehr kosten als die Kronen allein.
+| Anzahl | Nur Kronen (× 150 €) | Paket mit Hotel und Transfer |
+| 16 | 2.400 € | 2.800 € |
+| 20 | 3.000 € | 3.350 € |
+| 24 | 3.600 € | 3.600 € |
+Wenn Sie nur wenige Kronen brauchen, brauchen Sie kein Paket. Beispiel: 3 Kronen kosten 450 €, Hotel und Transfer kommen dazu.
+## Was ist im Preis enthalten?
+| Leistung | Enthalten? |
+| Zirkonkronen auf den eigenen Zähnen | Ja |
+| Untersuchung, Röntgenbild und Behandlungsplan | Ja, kostenlos |
+| Hotel mit Frühstück, 5 Nächte | Ja |
+| Flughafentransfer, hin und zurück | Ja |
+| Flüge | Nein |
+| Wurzelbehandlung, Zahn mit einer Wurzel (250 €) | Nein, falls nötig |
+| Zahn ziehen (75–100 €) | Nein, falls nötig |
+| Knirscherschiene (100 €) | Nein, sinnvoll beim Knirschen |
+| [Implantate](dental-implants) | Nein, bei fehlenden Zähnen eigener Plan |
+Preise zuletzt geprüft am 29. Dezember 2026. Den Endpreis sehen Sie vor Beginn der Behandlung in Ihrem schriftlichen Plan.
+## Wie viele Kronen brauchen Sie wirklich?
+Richtig ist die kleinste Zahl, die Ihr Problem löst. Für eine Krone muss der Zahnarzt den Zahn beschleifen, und das lässt sich nicht rückgängig machen. Ein gesunder Zahn sollte nicht überkront werden, nur um ein Paket vollzumachen.
+- **Eine Krone kann sinnvoll sein,** wenn der Zahn gebrochen oder stark abgenutzt ist oder eine große Füllung hat.
+- **Weniger kann reichen,** wenn der Zahn weitgehend gesund ist. Fragen Sie nach Füllung, Onlay, [E-max](e-max) oder Aufhellung.
+- **Eine Krone reicht nicht,** wenn ein Zahn fehlt oder nicht zu retten ist. Dann brauchen Sie eine [Brücke](dental-bridges) oder ein Implantat.
+Lassen Sie sich für jeden Zahn kurz den Grund nennen. Ein guter Plan kann das beantworten.
+## Was passiert in den 5 Nächten?
+- **Ankunft und Untersuchung.** Der Zahnarzt prüft Zähne, Zahnfleisch und Biss. Sie besprechen Anzahl, Farbe und Form.
+- **Vorbereitung.** Die Zähne werden mit örtlicher Betäubung beschliffen und gescannt. Sie erhalten Provisorien.
+- **Labor.** Die Kronen entstehen in [unserem eigenen Zahnlabor](akdeniz-dental-lab).
+- **Anprobe und Einsetzen.** Farbe, Sitz und Biss werden geprüft, dann werden die Kronen befestigt.
+Eine Wurzel- oder Zahnfleischbehandlung kann mehr Zeit brauchen. Buchen Sie den Rückflug erst, wenn Sie Ihren Plan haben.
+## Risiken und Garantie
+Die Zähne können Tage oder Wochen empfindlich sein. Manchmal braucht ein Zahn später eine Wurzelbehandlung. Eine Krone kann abplatzen, und darunter kann Karies entstehen. Tägliche Reinigung und regelmäßige Kontrollen sind wichtig. Auf Zirkonkronen gilt eine Garantie von fünf Jahren.
+Mehr über das Material lesen Sie auf unserer Seite über [Zirkonkronen](zirconium-crowns).
+## Wie erhalten Sie Ihren Preis?
+Schicken Sie ein Panorama-Röntgenbild und Fotos Ihrer Zähne. Sie erhalten kostenlos einen schriftlichen Plan mit Kronenzahl und Gesamtpreis. [Behandlungsplan anfragen](contact-us).
+@faq
+? Was kosten 24 Zirkonkronen in der Türkei?
+Bei Akdeniz Dental in Antalya kosten sie 3.600 €. Enthalten sind 5 Nächte im Hotel mit Frühstück und der Flughafentransfer. Flüge sowie nötige Wurzelbehandlungen oder das Ziehen von Zähnen kommen dazu.
+? Was kosten 20 Zirkonkronen in der Türkei?
+Das Paket kostet 3.350 € mit Hotel, Frühstück und Transfer. Das Paket mit 16 Kronen kostet 2.800 €.
+? Wie viele Kronen brauche ich für alle Zähne?
+Das hängt von Ihren Zähnen ab. 24 Kronen decken meist 12 Zähne oben und 12 unten ab. Viele Menschen brauchen weniger.
+? Sind 24 Kronen bei einer Reise möglich?
+Meist ja, in etwa 5 Nächten. Mit Wurzel- oder Zahnfleischbehandlung kann es länger dauern.
+? Sollte man gesunde Zähne überkronen?
+Nicht ohne guten Grund, denn das Beschleifen ist endgültig. Fragen Sie zuerst, ob Aufhellung, Füllung oder Onlay reichen.
+? Sind 24 Kronen dasselbe wie 24 Implantate?
+Nein. Die Kronen in diesem Paket sitzen auf Ihren eigenen Zähnen. Fehlen Zähne, können oft vier oder sechs Implantate einen ganzen Kiefer tragen.

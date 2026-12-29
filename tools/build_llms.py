@@ -7,7 +7,7 @@ import re, sys, html, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, slug_of, content_lang
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
-TREAT = ["dental-implants", "all-on-4", "all-on-6", "full-mouth-dental-implants", "full-mouth-rehabilitation", "zirconium-crowns", "e-max", "hollywood-smile", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "dental-finance-turkey"]
+TREAT = ["dental-implants", "all-on-4", "all-on-6", "full-mouth-dental-implants", "full-mouth-rehabilitation", "zirconium-crowns", "e-max", "hollywood-smile", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages", "dental-finance-turkey"]
 CLINIC = ["index", "our-history", "our-team", "editorial-policy", "before-after", "clinic-gallery", "akdeniz-dental-lab", "faq", "contact-us", "blog"]
 DOCTORS = ["mustafa-akca", "mehmet-onur-merey", "selen-elif-merey", "ali-burak-bozkurt", "ali-burak-kacmaz", "ayse-boharali",
            "ayse-kuskacmaz", "duygu-kolay-toklu", "funda-ozen", "mehmet-buyuktarakci", "omer-isen", "ozer-ilhan"]
