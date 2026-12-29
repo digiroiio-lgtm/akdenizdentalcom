@@ -234,3 +234,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Eksik dişler yazısı: metin, Google açıklaması, kapak yazısı ve paylaşım resimlerinde "en iyi" kaldırıldı (29.12.2026, 5 dil).
 - [x] Alt bölümdeki "superior technology" (EN) ve "najwyższej technologii" (PL) "modern teknoloji" oldu (kullanıcı onayı, 29.12.2026).
 - [x] All-on-6: "en yeni teknoloji / en iyi tedavi" cümlesi EN, DE, PL, RO düzeltildi (kullanıcı onayı, 29.12.2026).
+
+## Yayın kuralı (29.12.2026)
+- Aynı dalda birden fazla oturum çalışıyor. Her yayından HEMEN önce `git pull --ff-only` yapılır, uzak dalın son SHA değeri okunur ve yalnızca o yayınlanır. Yarım kalmış bir işe dönünce de aynısı yapılır. Daha eski bir SHA yayınlanırsa diğer oturumun değişiklikleri canlıdan silinir (29.12.2026 15:55 UTC, 5 reklam sayfası yaklaşık 4 dakika kapalı kaldı).
