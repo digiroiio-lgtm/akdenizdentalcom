@@ -177,3 +177,15 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] Onayla: Yandex webvisor kapat. Formspark sağlık verisine izin vermiyor, form hizmeti kararı.
 - [ ] Klinik: hasta fotoğrafı/yorum onayları (Ek-1), öncesi-sonrası tarihleri. Reklam yöneticisi: Türkiye hedef dışı mı?
 - [ ] Sonra: künye, garanti, iptal-iade, tıbbi uyarı, şikâyet sayfaları. JivoChat ve Terapi Medya kalır.
+
+## ✅ Güven ve uzmanlık (E-E-A-T) güçlendirme (29.12.2026, yayınlandı)
+Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı 94,0 → 95,5.
+- [x] Dr. Merey yayınları (5 dil), doktor eğitim etiketleri (8 İngilizce sayfa), PL doktor sözleri (2), resmî kayıt linkleri (Hakkımızda, 5 dil).
+- [x] Yeni sayfa `/editorial-policy` (5 dil) ve alt bölüm linki: `tools/trust_pages.py`. Yapay zekâ kullanımı açıkça yazıldı.
+- [x] 94 yazıya "Kaynaklar" (14 → 108 / 146): `tools/add_sources.py`, liste `seo-content/sources.json`. Başlık ve özetler aramayla kontrol edildi, makalelerin tamamı okunmadı.
+- [ ] Doktorlar yeni "Kaynaklar" bölümlerine baksın (onaydan sonra eklendi).
+- [ ] Kaynaklarla uyuşmayan cümleler (düzeltme onay bekliyor): `how-long-do-all-on-4-…` "bisfosfonat 3 ay önce bırakılır"; `hydrogen-peroxide-…` evde %3–10 (AB sınırı %6, ilk kullanım hekimde); `does-vaping-…` "dolgular sigara kadar boyanır"; `how-long-does-teeth-whitening-last` 1–2 hafta beyaz diyet; `how-long-do-all-on-4-…` "%40 kemik desteği" ve "%70 kan akışı" kaynaksız.
+- [ ] Teyit: makaledeki "Merey S. E." Dr. Selen Elif Merey mi; Dr. Merey uzmanlık belgesi ve tarihi; EN "leading authority" ifadesi.
+- [ ] Kullanıcı: AVESİS (uzmanlık bitişi 2023, fotoğraf), doktorunubil.com, antalyadishekimleri.com, yereldoktorlar.com, LinkedIn.
+- [ ] akdenizdental.pl belge numarası yanlış (`lib/credentials.ts`): doğrusu 2026007015610080000435199.
+- [ ] 4 Ocak'tan sonra, onayla: trafik alan 38 yazıya kaynak.
