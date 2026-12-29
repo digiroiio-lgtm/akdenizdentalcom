@@ -151,3 +151,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] Doktor: kron ve licówki kaç yıl dayanır? (zirconium-crowns 5–10 yıl, hollywood-smile 10–15 ve 5–10 yıl diyor)
 - .pl sitesi "w Turcji – cena 2026" aramalarını hedefler, .com/pl başlıkları "Antalya" ile ayrışır.
 - [ ] Kullanıcı: reklamda Osstem 450 € (sitelerde 300 €); akdenizdental.pl/implanty "3 noce i 5 nocy" (onaylı bilgi 3 + 4 gece); Joanna Lehçe metinleri okusun.
+
+## İngilizce implant reklam sayfası (2026-12-29, taslak)
+- [x] Taslak: `seo-content/drafts/2026-12-en-implant-reklam-sayfasi.html`, Türkçesi `...-turkce.html`. Önerilen adres `/dental-implants-offer`, noindex, site haritası ve menü dışında, robots.txt ile engellenmez.
+- [ ] Yayından önce: gizlilik politikası sayfası (sitede hiç yok), form deneme gönderimi, form (`/thank-you`) ve WhatsApp dönüşümünün reklam hesabında sayılması.
+- [ ] Kullanıcı: reklamda Osstem 450 € → 300 €; All-on-4 ve All-on-6 reklamlarını kendi sayfalarına yönlendirmek; yayın onayı.
