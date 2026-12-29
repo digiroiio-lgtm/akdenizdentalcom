@@ -156,3 +156,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Taslak: `seo-content/drafts/2026-12-en-implant-reklam-sayfasi.html`, Türkçesi `...-turkce.html`. Önerilen adres `/dental-implants-offer`, noindex, site haritası ve menü dışında, robots.txt ile engellenmez.
 - [ ] Yayından önce: gizlilik politikası sayfası (sitede hiç yok), form deneme gönderimi, form (`/thank-you`) ve WhatsApp dönüşümünün reklam hesabında sayılması.
 - [ ] Kullanıcı: reklamda Osstem 450 € → 300 €; All-on-4 ve All-on-6 reklamlarını kendi sayfalarına yönlendirmek; yayın onayı.
+
+## Romence ana sayfa, yapay zekâ görünürlüğü (2026-12-29, taslak)
+- [x] Taslak: `seo-content/drafts/2026-12-ro-ana-sayfa-aeo-taslagi.html` (4 yeni bölüm, mevcut metinler aynı). Article etiketi eklenmez; "Dentist" klinik etiketi zaten var.
+- [ ] Dr. Merey okuyup onaylasın, isterse kendi sözünü versin. Kullanıcı üç araştırma linkini açıp rakamları doğrulasın.
+- [ ] 4 Ocak'tan sonra ve onayla yayın: `site/ro/index.html` (bölümler, `dateModified`, `reviewedBy`), sitemap-ro lastmod, llms.txt. Sonra context.dev aracını kullanıcı çalıştırır (önce 60/100).
