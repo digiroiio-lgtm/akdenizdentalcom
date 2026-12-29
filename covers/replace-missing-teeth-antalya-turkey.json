@@ -13,11 +13,11 @@
    "color": "#1b57a0",
    "weight": 800,
    "text": {
-    "en": "Best Option\nto Replace\nMissing Teeth",
-    "de": "Beste Lösung\nfür fehlende\nZähne",
-    "pl": "Jak najlepiej\nuzupełnić\nbraki zębowe",
-    "ro": "Cea mai bună\nsoluție pentru\ndinții lipsă",
-    "ru": "Как лучше\nвосполнить\nпотерю зубов"
+    "en": "Options\nto Replace\nMissing Teeth",
+    "de": "Lösungen\nfür fehlende\nZähne",
+    "pl": "Jak\nuzupełnić\nbraki zębowe",
+    "ro": "Soluții\npentru\ndinții lipsă",
+    "ru": "Как\nвосполнить\nпотерю зубов"
    }
   },
   {
@@ -34,7 +34,7 @@
     "de": "In Antalya,\nTürkei",
     "pl": "W Antalyi,\nTurcja",
     "ro": "În Antalya,\nTurcia",
-    "ru": "В Анталии,\nТурция"
+    "ru": "В Анталье,\nТурция"
    }
   }
  ]

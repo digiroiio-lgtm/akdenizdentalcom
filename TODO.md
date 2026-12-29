@@ -231,3 +231,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Takım sayfası H1: dört dilde "en iyi" ifadesi ve RU yazım hatası düzeltildi (kullanıcı onayı, 29.12.2026).
 - [x] Blog ana sayfası H1 (EN, DE, PL, RO) ve ana sayfa/hakkımızda doktor resmi yazıları (5 dil): "en iyi" kaldırıldı (kullanıcı onayı, 29.12.2026).
 - [x] Eksik dişler yazısı (5 dil): başlık, H1, resim yazısı, kart ve iç linklerde "en iyi" yerine "seçenekler" (kullanıcı onayı, 29.12.2026). İngilizce sayfanın 16 ayda 7 tıklaması var, 4 Ocak kontrolünde bakılacak.
+- [x] Eksik dişler yazısı: metin, Google açıklaması, kapak yazısı ve paylaşım resimlerinde "en iyi" kaldırıldı (29.12.2026, 5 dil).
+- [ ] "superior technology" ifadesi 68 sayfanın alt bölümünde duruyor (çoğu trafik koruma listesinde), onay gerekir.
