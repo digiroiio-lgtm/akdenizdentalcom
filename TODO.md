@@ -219,3 +219,10 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Klinik seçimi sayfası 5 dilde yayın: `/how-to-choose-a-dental-clinic-in-turkey` (kullanıcı onayı, 29.12.2026). Lehçe sayfayı 4 Ocak kontrolünde akdenizdental.pl `/jak-wybrac-klinike` ile karşılaştır.
 - [ ] Search Console: 5 yeni adres için dizin isteği (kullanıcı).
 - [ ] NightWatch: hangi benzer taksit soruları çıkarılacak ya da paket büyüyecek mi (kullanıcı).
+
+## Adresleri kendi diline çevirme (29.12.2026, kullanıcı istedi)
+
+- [x] 265 yabancı dil adresi listelendi: `seo-content/drafts/2026-12-adres-listesi.html`, eşleme `seo-content/url_slugs_native.json`.
+- [ ] Yeni sayfalar (32 adres): kalıcı yönlendirme (301) ile değiştir, onay bekliyor. Araçlar aynı slug varsayıyor (page_lang, lang_switch, hreflang, treatment_pages, build_llms, smoke_score, doctor_review): önce eşleme desteği ekle.
+- [ ] Çevrilmiş yazılar (96 adres): 4 Ocak trafik kontrolünden sonra, ayrı onayla.
+- Trafik alan 71 adres değişmez. Bundan sonra yeni sayfa adresi baştan kendi dilinde açılır.
