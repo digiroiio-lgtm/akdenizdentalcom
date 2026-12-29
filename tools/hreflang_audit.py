@@ -89,7 +89,7 @@ for rel, p in idx.items():
         sw_tot += 1
         target = href.replace("../", "").replace(".html", "").strip("/")
         target = target + "/index" if target in ("de", "pl", "ro", "ru", "") else target
-        sw_ok += target.split("/")[-1] == p["slug"]
+        sw_ok += slug_of(target).split("/")[-1] == p["slug"]
 
 out = dict(score=round(score / total * 100, 1), pages=len(idx),
            checks=[dict(label=l, weight=w, passed=res[k][0], total=res[k][1], pct=round(100 * res[k][0] / max(1, res[k][1]), 1), examples=ex[k]) for k, l, w in CHECKS],
