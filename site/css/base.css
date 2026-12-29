@@ -920,3 +920,7 @@ body .scroll-to-top:hover {
     -o-transform: translateY(0);
     transform: translateY(0);
 }
+
+/* Treatments menu has 11 items: tighter rows on short screens so the last one stays visible */
+@media (min-width:1200px) and (max-height:900px){ .main-menu .navigation > li > ul a{ padding:12px 20px; } }
+@media (min-width:1200px) and (max-height:700px){ .main-menu .navigation > li > ul a{ padding:9px 20px; } }
