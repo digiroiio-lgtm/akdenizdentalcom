@@ -12,8 +12,16 @@ HIDDEN = {f"de/{SCREW}"}                   # noindex: no hreflang, not in sitema
 
 def folder_lang(rel):
     return rel.split("/")[0] if "/" in rel and rel.split("/")[0] in LANGS[1:] else "en"
+# DE/PL/RO/RU pages can have an address in their own language. The English slug stays the common key of a page
+# in all languages: slug_of() returns that key, native(lang, key) returns the real address part.
+import json as _j, pathlib as _p
+_d = _j.loads((_p.Path(__file__).resolve().parent.parent / "seo-content/url_slugs_native.json").read_text("utf-8"))
+NATIVE = {(l, k): v for g in _d.values() for k, vs in g.items() for l, v in zip(LANGS[1:], vs)}
+_KEY = {(l, v): k for (l, k), v in NATIVE.items()}
+def native(lang, key): return NATIVE.get((lang, key), key)
 def slug_of(rel):
-    return rel.split("/", 1)[1] if folder_lang(rel) != "en" else rel
+    if folder_lang(rel) == "en": return rel
+    l, s = rel.split("/", 1); return _KEY.get((l, s), s)
 def content_lang(rel):
     return LANG_OVERRIDE.get(rel, folder_lang(rel))
 

@@ -62,7 +62,7 @@ for rel in sorted(pages):
     picks = (same + [r for r in near if r not in same])[:4]
     hub = f"{lang}/{HUB[tp]}"
     head, hub_label = LABEL[lang]
-    items = "".join(f'\n\t\t\t\t\t\t\t\t\t\t\t<li><a href="{slug_of(r)}">{html.escape(h1_of(r))}</a></li>' for r in picks)
+    items = "".join(f'\n\t\t\t\t\t\t\t\t\t\t\t<li><a href="{r.rsplit("/", 1)[-1]}">{html.escape(h1_of(r))}</a></li>' for r in picks)
     block = (f'<!-- related:start -->\n\t\t\t\t\t\t\t\t\t<div class="ad-related mt-5">\n\t\t\t\t\t\t\t\t\t\t<h3 class="pbmit-title h4">{head}</h3>'
              f'\n\t\t\t\t\t\t\t\t\t\t<ul>{items}\n\t\t\t\t\t\t\t\t\t\t</ul>'
              + (f'\n\t\t\t\t\t\t\t\t\t\t<p><strong>{hub_label}:</strong> <a href="{HUB[tp]}">{html.escape(h1_of(hub))}</a></p>' if hub in pages else "")

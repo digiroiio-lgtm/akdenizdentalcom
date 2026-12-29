@@ -5,7 +5,7 @@ No reviewing doctor is shown: add the slug to tools/doctor_review.py only after 
 Safe to run again. Then run tools/doctor_review.py site (this script removes the line) and tools/build_llms.py site. Usage: python3 tools/treatment_pages.py"""
 import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from page_lang import HIDDEN, content_lang, folder_lang, slug_of
+from page_lang import HIDDEN, content_lang, folder_lang, native, slug_of
 ROOT = pathlib.Path(__file__).resolve().parent.parent; SITE = ROOT / "site"; BASE = "https://akdenizdental.com"; TODAY = "2026-12-29"
 TPL = "can-you-have-dental-implants-with-gum-disease"; LANGS = ["en", "de", "pl", "ro", "ru"]
 SLUGS = ["full-mouth-dental-implants", "full-mouth-rehabilitation", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages", "how-to-choose-a-dental-clinic-in-turkey"]
@@ -35,7 +35,10 @@ MENU = SLUGS[:4]; prot = {x.strip() for x in (ROOT / "seo-content/gsc_protected_
 esc = lambda s: html.escape(s, quote=True)
 def sub1(rx, rep, t, n=1):
     t, k = re.subn(rx, lambda m: rep(m) if callable(rep) else rep, t, flags=re.S); assert k == n, (rx, k); return t
-def rel_of(l, s): return s if l == "en" else f"{l}/{s}"
+def rel_of(l, s): return s if l == "en" else f"{l}/{native(l, s)}"
+def swap(t, slug):                                                # template address -> page address in every language
+    for x in LANGS[1:]: t = t.replace(native(x, TPL), native(x, slug))
+    return t.replace(TPL, slug)
 def parse(l):
     out = {}
     for b in (ROOT / f"seo-content/treatments/{l}.txt").read_text("utf-8").split("=== ")[1:]:
@@ -51,7 +54,7 @@ def parse(l):
     assert list(out) == SLUGS, list(out); return out
 def inline(s, l):
     def a(m):
-        r = rel_of(l, m[2]); assert m[2] in SLUGS or (SITE / f"{r}.html").exists(), r; return f'<a href="{m[2]}">{m[1]}</a>'
+        r = rel_of(l, m[2]); assert m[2] in SLUGS or (SITE / f"{r}.html").exists(), r; return f'<a href="{native(l, m[2])}">{m[1]}</a>'
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", re.sub(r"\[([^\]]+)\]\(([^)]+)\)", a, html.escape(s, quote=False)))
 def body(lines, l):
     out = []; i = 0; T = "\t" * 9
@@ -92,7 +95,7 @@ for l in LANGS:                                                   # 1. pages
     home, treat, srch, srcn, nexth, sl = UI[l]; up = "" if l == "en" else "../"
     tpl = (SITE / f"{rel_of(l, TPL)}.html").read_bytes().decode("utf-8").replace("\r\n", "\n")
     for slug in SLUGS:
-        d = C[l][slug]; rel = rel_of(l, slug); url = f"{BASE}/{rel}"; img = f"images/treatments/{slug}"; t = tpl.replace(TPL, slug)
+        d = C[l][slug]; rel = rel_of(l, slug); url = f"{BASE}/{rel}"; img = f"images/treatments/{slug}"; t = swap(tpl, slug)
         t = sub1(r"<title>.*?</title>", f"<title>{esc(d['title'])}</title>", t)
         for rx, v in ((r'(<meta\s+name="description"\s+content=")[^"]*', d["desc"]), (r'(<meta\s+property="og:description"\s+content=")[^"]*', d["desc"]), (r'(<meta\s+name="twitter:description"\s+content=")[^"]*', d["desc"]),
                       (r'(<meta\s+property="og:title"\s+content=")[^"]*', d["title"]), (r'(<meta\s+name="twitter:title"\s+content=")[^"]*', d["title"]), (r'(<meta\s+property="og:image"\s+content=")[^"]*', f"{BASE}/{img}.jpg")):
@@ -115,10 +118,10 @@ for l in LANGS:                                                   # 1. pages
         t = sub1(r'<a title="[^"]*" href="blog" class="home"><span>[^<]*</span></a>', f'<a title="{treat}" href="services" class="home"><span>{treat}</span></a>', t)
         t = sub1(r'<figure class="ad-cover">.*?</figure>', f'<figure class="ad-cover"><img src="{up}{img}.webp" srcset="{up}{img}-480.webp 480w, {up}{img}.webp 800w" sizes="(max-width: 600px) 480px, 800px" width="{W}" height="{H}" fetchpriority="high" alt="{esc(d["alt"])}" decoding="async"></figure>', t)
         t = t.replace('<li class="post-active">', "<li>"); t = re.sub(r'<p class="ad-review".*?</p>\n', "", t)
-        side = "".join(f'<li{" class=\"post-active\"" if s == slug else ""}><a href="{s}">{C[l][s]["menu"]}</a></li>' for s in SLUGS)
+        side = "".join(f'<li{" class=\"post-active\"" if s == slug else ""}><a href="{native(l, s)}">{C[l][s]["menu"]}</a></li>' for s in SLUGS)
         t = sub1(r'(<div class="all-post-list">\s*<ul>.*?)(\s*</ul>)', lambda m: m[1] + side + m[2], t)
         li = "".join(f'<li><a href="{u}" target="_blank" rel="noopener"{"" if l == "en" else " lang=\"en\""}>{html.escape(n)}</a> ({next(v for k, v in SITES.items() if u.startswith("https://" + k))})</li>' for n, u in SRC[slug])
-        rl = "".join(f'<li><a href="{s}">{h1_of(l, s)}</a></li>' for s in NEXT[slug])
+        rl = "".join(f'<li><a href="{native(l, s)}">{h1_of(l, s)}</a></li>' for s in NEXT[slug])
         new = (body(d["body"], l) + f'\n\t\t\t\t\t\t\t\t<!-- sources:start -->\n\t\t\t\t\t\t\t\t<div class="ad-sources mt-5" style="font-size:15px;overflow-wrap:break-word"><h2 class="h4">{srch}</h2><ul>{li}</ul><p>{srcn}</p></div>\n\t\t\t\t\t\t\t\t<!-- sources:end -->'
                + f'\n\t\t\t\t\t\t\t\t<!-- related:start -->\n\t\t\t\t\t\t\t\t<div class="ad-related mt-5"><h3 class="pbmit-title h4">{nexth}</h3>\n\t\t\t\t\t\t\t\t<ul>{rl}</ul></div>\n\t\t\t\t\t\t\t\t<!-- related:end -->\n')
         i = t.index('<div class="pbmit-service-contant">'); j = close(t, i); t = t[:i] + '<div class="pbmit-service-contant">\n' + new + "\t\t\t\t\t\t\t\t" + t[j:]
@@ -128,21 +131,21 @@ for l in LANGS:                                                   # 1. pages
     sm = SITE / f"sitemap-{l}.xml"; s = sm.read_text("utf-8")      # 2. sitemap (same alternates as the template's entry)
     entry = re.search(r"  <url>\s*<loc>" + re.escape(f"{BASE}/{rel_of(l, TPL)}") + r"</loc>.*?</url>\n?", s, re.S)[0]
     for slug in SLUGS:
-        if f"/{slug}</loc>" in s: continue
-        e = re.sub(r"\s*<image:image>.*?</image:image>", "", entry.replace(TPL, slug), flags=re.S); e = re.sub(r"<lastmod>[^<]*", f"<lastmod>{TODAY}", e)
+        if f"/{rel_of(l, slug)}</loc>" in s: continue
+        e = re.sub(r"\s*<image:image>.*?</image:image>", "", swap(entry, slug), flags=re.S); e = re.sub(r"<lastmod>[^<]*", f"<lastmod>{TODAY}", e)
         e = e.replace("</url>", f"  <image:image><image:loc>{BASE}/images/treatments/{slug}.webp</image:loc></image:image>\n  </url>", 1); s = s.replace("</urlset>", e.rstrip("\n") + "\n</urlset>")
     sm.write_text(s, "utf-8")
 
 n = miss = 0; bad = []                                            # 3. menu on every page: two links before All-on-4, two before Blog (or at the end)
 for f in sorted(SITE.rglob("*.html")):
-    raw = f.read_bytes().decode("utf-8"); rel = str(f.relative_to(SITE))[:-5]; l = folder_lang(rel); nl = "\r\n" if "\r\n" in raw else "\n"
+    raw = f.read_bytes().decode("utf-8"); rel = str(f.relative_to(SITE))[:-5]; l = content_lang(rel); nl = "\r\n" if "\r\n" in raw else "\n"
     m = re.search(r'<a href="[^"]*services(?:\.html)?">[^<]*</a>\s*<ul>(.*?)</ul>', raw, re.S)
     if not m: bad.append(rel); continue
-    if "full-mouth-dental-implants" in m[1]: continue
+    if native(l, SLUGS[0]) in m[1]: continue
     items = list(re.finditer(r"[ \t]*<li>\s*<a href=\"([^\"]*)\">.*?</li>", m[1], re.S)); hr = [x[1].rsplit("/", 1)[-1] for x in items]
     if "all-on-4" not in hr or "e-max" not in hr: bad.append(rel); continue
     a = items[hr.index("all-on-4")]; pre = a[1][:-len("all-on-4")]; ind = re.match(r"[ \t]*", a[0])[0]; e = items[hr.index("e-max")]
-    mk = lambda ss: "".join(f'{ind}<li><a href="{pre}{s}">{C[l][s]["menu"]}</a></li>{nl}' for s in ss)
+    mk = lambda ss: "".join(f'{ind}<li><a href="{pre}{native(l, s)}">{C[l][s]["menu"]}</a></li>{nl}' for s in ss)
     sub = m[1]; tail = nl + mk(MENU[2:]).rstrip("\r\n"); sub = sub[:e.end()] + tail + sub[e.end():]; sub = sub[:a.start()] + mk(MENU[:2]) + sub[a.start():]
     raw = raw[:m.start(1)] + sub + raw[m.end(1):]; f.write_bytes(raw.encode("utf-8")); n += 1
 print("menu added", n, "not changed", bad)
@@ -159,7 +162,7 @@ for f in sorted(SITE.rglob("*.html")):
     if rel in prot or rel in HIDDEN or l != folder_lang(rel): continue
     for s in FROM.get(slug_of(rel), []):
         b = f.read_bytes().decode("utf-8"); r = re.search(r"<!-- related:start -->.*?<!-- related:end -->", b, re.S)
-        if not r or f'href="{s}"' in r[0]: continue
-        x, c = re.subn(r"(<ul>(\r?\n))(\s*)(<li>)", lambda m: f'{m[1]}{m[3]}<li><a href="{s}">{esc(C[l][s]["h1"])}</a></li>{m[2]}{m[3]}{m[4]}', r[0], count=1)
+        if not r or f'href="{native(l, s)}"' in r[0]: continue
+        x, c = re.subn(r"(<ul>(\r?\n))(\s*)(<li>)", lambda m: f'{m[1]}{m[3]}<li><a href="{native(l, s)}">{esc(C[l][s]["h1"])}</a></li>{m[2]}{m[3]}{m[4]}', r[0], count=1)
         if c: f.write_bytes((b[:r.start()] + x + b[r.end():]).encode("utf-8")); k += 1
 print("linked from articles", k)
