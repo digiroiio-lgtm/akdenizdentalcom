@@ -108,10 +108,12 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] 4 Ocak kontrolünde bu 24 sayfaya ayrı bak: fiyat değişikliği trafik karşılaştırmasını etkileyebilir.
 - [x] Kullanıcı onayladı (29.12.2026): All-on-6 fiyatına geçici protez dahil. DE/PL/RO cümleleri olduğu gibi kalıyor.
 
-## WhatsApp hazır mesajları (29.12.2026)
+## WhatsApp danışman hatları (29.12.2026)
 
-- DE/PL/RO/RU, 232 sayfa: hazır mesaj sayfanın dilinde (kullanıcı onaylı). Numaralar değişmedi.
-- [ ] BEKLİYOR (kullanıcı kararı, 29.12.2026: şimdilik çevirme; 2 Ocak 2027'de hatırlat): farklı hatta giden 4 düğme genel hatta çevrilsin mi? RO ana sayfa "tedavi planı" 507 → 541; DE/PL/RU how-long-do-emax-veneers-last 541 → 507. Onaysız değiştirme.
+- Her dilin WhatsApp düğmeleri kendi danışmanına gider, hazır mesaj isimle başlar (292 sayfa): EN Elif 905412483562, PL Joanna 905353998999, RU Aliman 905549874049, RO Sorina 905412483530, DE Dilek 905074524049. Kaynak: kullanıcının kart görüntüleri; Joanna'nın numarası akdenizdental.pl'den.
+- Normal telefon (tel:) linkleri ve görünen numaralar değişmedi.
+- [x] Farklı hatta giden 4 düğme sorusu bununla kapandı.
+- [ ] Yayın: kullanıcı onayı bekliyor.
 
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
