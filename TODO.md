@@ -214,7 +214,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] İngilizce fiyat rehberi taslağına İngiltere karşılaştırması (Whito, 4 Aralık 2026, 103 klinik; GDC soru listesi).
 - [x] Ölçüm listesi: `seo-content/ai_prompts_baseline.md`.
 - [ ] Titanyum bar fiyatı, tek ve iki çene (kullanıcı).
-- [x] Dr. Merey riskler ve eve dönüş bölümünü okudu, onayladı (kullanıcı bildirdi, 29.12.2026). Sayfaya onay satırı eklenmedi.
+- [x] Dr. Merey riskler ve eve dönüş bölümünü okudu, onayladı (kullanıcı bildirdi, 29.12.2026). Onay satırı DE, PL, RO, RU sayfalarına eklendi (kullanıcı istedi, 29.12.2026).
 - [ ] Dr. Merey: titanyum bar bölümü (kullanıcı).
 - [x] Klinik seçimi sayfası 5 dilde yayın: `/how-to-choose-a-dental-clinic-in-turkey` (kullanıcı onayı, 29.12.2026). Lehçe sayfayı 4 Ocak kontrolünde akdenizdental.pl `/jak-wybrac-klinike` ile karşılaştır.
 - [ ] Search Console: 5 yeni adres için dizin isteği (kullanıcı).

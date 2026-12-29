@@ -2,7 +2,7 @@
 sitemaps, to the "Treatments" menu of every page and to related blocks of articles WITHOUT Google traffic.
 Text format: "## " heading, "- " list, "|" table (first row = header), other lines = paragraph, "? " question after @faq.
 No reviewing doctor is shown: add the slug to tools/doctor_review.py only after a dentist has signed the text.
-Safe to run again. Then run tools/build_llms.py site. Usage: python3 tools/treatment_pages.py"""
+Safe to run again. Then run tools/doctor_review.py site (this script removes the line) and tools/build_llms.py site. Usage: python3 tools/treatment_pages.py"""
 import html, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, content_lang, folder_lang, slug_of
