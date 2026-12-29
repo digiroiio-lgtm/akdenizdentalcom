@@ -161,3 +161,9 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Taslak: `seo-content/drafts/2026-12-ro-ana-sayfa-aeo-taslagi.html` (4 yeni bölüm, mevcut metinler aynı). Article etiketi eklenmez; "Dentist" klinik etiketi zaten var.
 - [ ] Dr. Merey okuyup onaylasın, isterse kendi sözünü versin. Kullanıcı üç araştırma linkini açıp rakamları doğrulasın.
 - [ ] 4 Ocak'tan sonra ve onayla yayın: `site/ro/index.html` (bölümler, `dateModified`, `reviewedBy`), sitemap-ro lastmod, llms.txt. Sonra context.dev aracını kullanıcı çalıştırır (önce 60/100).
+
+## Ortak raporu (2026-12-29)
+- [x] `seo-content/reports/2026-12-ortaklar-seo-raporu.pdf` ve `.html`: yapı 94, yapay zekâ hazırlığı 92, E-E-A-T 56, 18 aya kadar tahmin.
+- [ ] Nisan 2027: 3. ay raporu, tahmin ile gerçek sonucu karşılaştır (beklenen 1.500/ay).
+- [ ] Semrush/OpenSEO kredisi gelince rakip ve yapay zekâ görünürlüğü ölçümünü ekle. Sayfa hızını PageSpeed ile ölç.
+- [ ] Küçük teknik: `site/css/base.css` olmayan `slider-typography.css` dosyasını istiyor (404).
