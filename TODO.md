@@ -138,7 +138,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] RO rehberi: Search Console'da dizine ekleme isteği (kullanıcı). 4 Ocak'tan sonra, onayla: ro/blog kartı, ro/dental-implants, ro/all-on-4, ro/all-on-6 sayfalarından link. ro/dental-implants ile birlikte izlenecek.
 - [x] RO rehberini Dr. Mehmet Onur Merey okuyup imzaladı (kullanıcı, 29.12.2026), onay satırı eklendi. İmza tarihi gelirse `lastReviewed` eklenir.
 - [ ] EN rehberi 2–3 hafta sonra (önce EN all-on-6 kalış süresi düzeltmesi onayı), ardından DE. PL .com'da yayınlanmaz.
-- [ ] İngilizce all-on-6 sayfasındaki kalış süresi ("about a week each") paketteki 3 + 4 geceyle uyumlu mu, kullanıcıya sorulacak
+- [x] İngilizce all-on-6 sayfasındaki kalış süresi 3 + 4/5 gece olarak düzeltildi (29.12.2026).
   - PL taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-pl-implant-fiyat-rehberi.html`. "Cena" aramalarında veri yok, en son yayınlanmalı; pl/dental-implants, pl/all-on-4, pl/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - DE taslağı hazır: `seo-content/drafts/2026-12-de-implant-fiyat-rehberi.html`. de/dental-implants, de/all-on-4, de/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - EN taslağı hazır: `seo-content/drafts/2026-12-en-implant-fiyat-rehberi.html`. Para birimi euro; dental-implants, all-on-4, all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
@@ -205,4 +205,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Doktor okusun (Dr. Merey: implant, All-on-4/6; Dr. Akça: zirkonyum, E-max).
 - [ ] 4 Ocak'tan sonra ve onayla: 1) 9 sayfaya H2 bölümleri; 2) de/index H1, 3 hafta sonra pl, ro, ru; 3) H2'den 3 hafta sonra DE/RU title'lar.
 - [x] de/all-on-6: ilk ziyaret 3 gece, ikinci 4 veya 5 gece olarak düzeltildi (29.12.2026, kullanıcı onayı).
-- [ ] Aynı hata EN, RO ve PL all-on-6 sayfalarında ("one week", "o săptămână", "około tygodnia"), onay bekliyor.
+- [x] EN, RO ve PL all-on-6 sayfalarındaki gece sayıları da düzeltildi (29.12.2026, kullanıcı onayı).
