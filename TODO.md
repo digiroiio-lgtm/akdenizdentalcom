@@ -102,6 +102,12 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Lehçe fiyat rehberi .com'da yayınlanmamalı, beklemede: .pl'de aynı konu var (/koszt, /dane/cennik-kliniki).
 - .pl'deki 30.09.2026 fiyat listesi RO/EN/DE rehberlerini doldurabilir: önce kullanıcı onayı.
 
+## Fiyat düzeltme (29.12.2026, taslak)
+
+- [ ] Onay ve yayın bekliyor: 24 sayfa, 77 metin. Taslak `seo-content/drafts/2026-12-fiyat-duzeltme-taslagi.html`, uygulama verisi aynı klasörde `2026-12-fiyat-duzeltme.json` (old/new/count; boşluklar satır sonu olabilir).
+- Öneri: 4 Ocak trafik kontrolünden sonra yayınla. Yayında yalnızca değişen sayfaların sitemap lastmod tarihi güncellenir.
+- Sorulacaklar: fiyatlar bütün ülkeler için geçerli mi; All-on-6 sayfalarındaki "geçici protez dahil" cümlesi doğru mu.
+
 ## WhatsApp hazır mesajları (29.12.2026)
 
 - DE/PL/RO/RU, 232 sayfa: hazır mesaj sayfanın dilinde (kullanıcı onaylı). Numaralar değişmedi.
