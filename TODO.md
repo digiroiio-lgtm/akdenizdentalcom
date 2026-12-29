@@ -116,6 +116,14 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Yayınlandı (29.12.2026, 9a145af), numaraları kullanıcı doğruladı. 292 sayfa canlıda kontrol edildi.
 - [ ] Her danışmana kendi dilindeki sayfadan bir deneme mesajı (kullanıcı).
 
+## Site sağlık testi ve puanı (29.12.2026)
+
+- [x] Araç: `python3 tools/smoke_score.py site --live --drafts` (yalnızca okur; rapor `seo-content/smoke/report.html`, geçmiş `history.json`). İlk ölçüm 92,3/100, sonuç KALDI (1 kritik hata).
+- [ ] KRİTİK: pl/what-are-screwless-… sayfası Almanca ama WhatsApp düğmesi Joanna'ya, Lehçe mesajla gidiyor. Dilek'e çevrilecek (kullanıcı onayı bekliyor; sayfa trafik alıyor, yalnızca WhatsApp düğmesi değişir).
+- [ ] En çok puan getirecek iki iş: doktor onayı (170 sayfa), dış tıbbi kaynak (131 yazı). Trafik almayan sayfalardan başlanır.
+- [ ] Trafik alan sayfalardaki küçük eksikler 4 Ocak karşılaştırmasından sonra, onayla.
+- [x] `tools/phone_name_fixes.py` artık danışman hatlarına dokunmuyor.
+
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki

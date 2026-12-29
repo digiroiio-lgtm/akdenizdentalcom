@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-29 07:23 UTC",
+  "commit": "02954f0",
+  "live": true,
+  "total": 92.3,
+  "verdict": "KALDI",
+  "critical": 1,
+  "sections": {
+   "seo": 99.4,
+   "link": 95.7,
+   "crumb": 94.7,
+   "robots": 100.0,
+   "ai": 82.9,
+   "faq": 98.0,
+   "guide": 81.2
+  },
+  "langs": {
+   "en": 90.5,
+   "de": 93.0,
+   "pl": 91.5,
+   "ro": 93.1,
+   "ru": 93.2
+  }
+ }
+]

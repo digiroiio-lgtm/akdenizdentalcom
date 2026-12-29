@@ -2,12 +2,11 @@
 Usage: python3 tools/phone_name_fixes.py site seo-content"""
 import re, sys, pathlib
 S = r"[\s()\-.]*"
+# Not listed on purpose: 541 248 35 30 (Sorina, RO), 507 452 40 49 (Dilek, DE), 554 987 40 49 (Aliman, RU).
+# They are the coordinators' own WhatsApp lines since 29.12.2026 and must never be rewritten to a general line.
 PHONES = {  # old groups -> new groups (after the 90 country code)
-    ("541", "248", "35", "30"): ("541", "248", "35", "62"),
     ("507", "705", "40", "49"): ("507", "785", "40", "49"),
     ("505", "926", "40", "49"): ("507", "785", "40", "49"),
-    ("507", "452", "40", "49"): ("507", "785", "40", "49"),
-    ("554", "987", "40", "49"): ("507", "785", "40", "49"),
 }
 NAMES = {"Büyüktarakcı": "Büyüktarakçı", "BÜYÜKTARAKCI": "BÜYÜKTARAKÇI"}
 counts = {}
