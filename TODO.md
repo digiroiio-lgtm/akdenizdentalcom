@@ -204,4 +204,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Skor: `python3 tools/heading_score.py`, rakip başlıkları `seo-content/competitor_headings_2026-12.json`. Taslak: `seo-content/drafts/2027-01-h1-h2-taslagi.html`, metinler `seo-content/drafts/h2-bolumleri/`.
 - [ ] Doktor okusun (Dr. Merey: implant, All-on-4/6; Dr. Akça: zirkonyum, E-max).
 - [ ] 4 Ocak'tan sonra ve onayla: 1) 9 sayfaya H2 bölümleri; 2) de/index H1, 3 hafta sonra pl, ro, ru; 3) H2'den 3 hafta sonra DE/RU title'lar.
-- [ ] Uyuşmazlık: de/all-on-6 ilk ziyarete "etwa eine Woche" diyor, paket 3 gece (EN all-on-6'da da aynı soru açık).
+- [x] de/all-on-6: ilk ziyaret 3 gece, ikinci 4 veya 5 gece olarak düzeltildi (29.12.2026, kullanıcı onayı).
+- [ ] Aynı hata EN, RO ve PL all-on-6 sayfalarında ("one week", "o săptămână", "około tygodnia"), onay bekliyor.
