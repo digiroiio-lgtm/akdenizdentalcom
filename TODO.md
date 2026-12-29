@@ -110,10 +110,11 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
 ## WhatsApp danışman hatları (29.12.2026)
 
-- Her dilin WhatsApp düğmeleri kendi danışmanına gider, hazır mesaj isimle başlar (292 sayfa): EN Elif 905412483562, PL Joanna 905353998999, RU Aliman 905549874049, RO Sorina 905412483530, DE Dilek 905074524049. Kaynak: kullanıcının kart görüntüleri; Joanna'nın numarası akdenizdental.pl'den.
+- Her dilin WhatsApp düğmeleri kendi danışmanına gider, hazır mesaj isimle başlar (292 sayfa): EN Elif 905412483562, PL Joanna 905353998999, RU Aliman 905549874049, RO Sorina 905412483530, DE Dilek 905074524049. Kaynak: kullanıcının kart görüntüleri; Joanna'nın numarası akdenizdental.pl'den, kullanıcı onayladı.
 - Normal telefon (tel:) linkleri ve görünen numaralar değişmedi.
 - [x] Farklı hatta giden 4 düğme sorusu bununla kapandı.
-- [ ] Yayın: kullanıcı onayı bekliyor.
+- [x] Yayınlandı (29.12.2026, 9a145af), numaraları kullanıcı doğruladı. 292 sayfa canlıda kontrol edildi.
+- [ ] Her danışmana kendi dilindeki sayfadan bir deneme mesajı (kullanıcı).
 
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
