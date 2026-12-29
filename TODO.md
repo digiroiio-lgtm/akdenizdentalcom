@@ -120,7 +120,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
 - [x] Yanlış dile veya kendine giden metin içi linkler düzeltildi (DE/PL/RO/RU), RU bir bozuk kaynak linki
 - [x] EN how-long-after-dental-implants-can-i-eat-normally: bozuk kaynak linki düzeltildi (kullanıcı onayladı)
-- [ ] Fiyat rehberleri: RO, EN, DE fiyatlarla dolduruldu (29.12.2026). Ara parça ve lokal anestezi dahil, kontroller ücretsiz (kullanıcı onayı 29.12.2026). Kalan 3 soru: tek implantta geçici diş, tek implantta gece sayısı, köprü garantisi. Öneri: 4 Ocak sonrası RO, 2–3 hafta arayla EN, DE. PL .com'da yayınlanmaz.
+- [ ] Fiyat rehberleri: RO, EN, DE fiyatlarla dolduruldu (29.12.2026). Ara parça ve lokal anestezi dahil, kontroller ücretsiz (kullanıcı onayı 29.12.2026). Bütün bilgiler tamam: tek implantta geçici diş duruma göre, 3 + 4 gece, köprü garantisi 5 yıl (kullanıcı, 29.12.2026). Yayın onayı bekliyor. Öneri: 4 Ocak sonrası RO, 2–3 hafta arayla EN, DE. PL .com'da yayınlanmaz.
 - [ ] İngilizce all-on-6 sayfasındaki kalış süresi ("about a week each") paketteki 3 + 4 geceyle uyumlu mu, kullanıcıya sorulacak
   - PL taslağı hazır (fiyatlar boş): `seo-content/drafts/2026-12-pl-implant-fiyat-rehberi.html`. "Cena" aramalarında veri yok, en son yayınlanmalı; pl/dental-implants, pl/all-on-4, pl/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - DE taslağı hazır: `seo-content/drafts/2026-12-de-implant-fiyat-rehberi.html`. de/dental-implants, de/all-on-4, de/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
