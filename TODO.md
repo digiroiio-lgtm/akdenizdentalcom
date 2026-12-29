@@ -237,4 +237,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## Yayın kuralı (29.12.2026)
 - Aynı dalda birden fazla oturum çalışıyor. Her yayından HEMEN önce `git pull --ff-only` yapılır, uzak dalın son SHA değeri okunur ve yalnızca o yayınlanır. Yarım kalmış bir işe dönünce de aynısı yapılır. Daha eski bir SHA yayınlanırsa diğer oturumun değişiklikleri canlıdan silinir (29.12.2026 15:55 UTC, 5 reklam sayfası yaklaşık 4 dakika kapalı kaldı).
-- [ ] Romence fiyat kutuları (`tools/ro_cta.py`, PR 2 yerine): bugünkü adreslere uyarlandı, 38 sayfa, 7si koruma listesinde (sayfada yalnızca ekleme var, H1 değişmez). Yayın için onay bekliyor. Onaydan sonra: `python3 tools/ro_cta.py`, kontrol, push, yayın.
+- [x] Romence fiyat ve WhatsApp kutuları (`tools/ro_cta.py`): 38 sayfada yayında (kullanıcı onayı, 29.12.2026). Kaldırmak için ro-cta işaretleri arasını silmek yeter. 4 Ocak kontrolünde 7 trafikli sayfaya bakılacak. PR 2 artık gereksiz.
