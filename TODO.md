@@ -106,7 +106,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
 - [x] 24 sayfa, 77 metin .pl fiyat listesiyle aynı (kullanıcı onayladı; fiyatlar bütün ülkeler için geçerli). Geri alma verisi: `seo-content/drafts/2026-12-fiyat-duzeltme.json` (old/new/count).
 - [ ] 4 Ocak kontrolünde bu 24 sayfaya ayrı bak: fiyat değişikliği trafik karşılaştırmasını etkileyebilir.
-- [ ] Kullanıcıya soruldu: DE/PL/RO all-on-6 sayfalarındaki "geçici protez fiyata dahil" cümlesi doğru mu?
+- [x] Kullanıcı onayladı (29.12.2026): All-on-6 fiyatına geçici protez dahil. DE/PL/RO cümleleri olduğu gibi kalıyor.
 - RO/EN/DE fiyat rehberi taslakları artık bu fiyatlarla doldurulabilir.
 
 ## WhatsApp hazır mesajları (29.12.2026)
