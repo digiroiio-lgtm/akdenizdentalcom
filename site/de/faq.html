@@ -907,7 +907,7 @@ aria-labelledby="headingThirteen1_1" data-bs-parent="#accordionExample2">
 		<!--Start of whatsapp Script-->
 		<script src="//code.jivosite.com/widget/4rX5NV9hTP" async></script>
 		<script>
-			window.onload = function () {
+			document.addEventListener('DOMContentLoaded', function () {
 				var whatsapp_se_btn_phone = '905074524049'; //Telefon Numaranız
 				var whatsapp_se_btn_msg = 'Hallo Dilek! Kann ich detaillierte Informationen über Behandlungen erhalten?'; //Mesajınızı Yazınız
 
@@ -921,7 +921,7 @@ aria-labelledby="headingThirteen1_1" data-bs-parent="#accordionExample2">
 					var url = 'https://wa.me/' + encodeURIComponent(whatsapp_se_btn_phone) + '?text=' + encodeURIComponent(whatsapp_se_btn_msg);
 					window.open(url, '_blank');
 				});
-			}
+			});
 		</script>
 	<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
 	<script src="../js/pop.js"></script>

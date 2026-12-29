@@ -1059,7 +1059,7 @@
 	<script src="js/scripts.js"></script>
 	<script src="//code.jivosite.com/widget/4rX5NV9hTP" async></script>
 	<script>
-		window.onload = function () {
+		document.addEventListener('DOMContentLoaded', function () {
 			var whatsapp_se_btn_phone = '905412483562'; //Telefon Numaranız
 			var whatsapp_se_btn_msg = 'Hello Elif! Can I get detailed information about treatments? '; //Mesajınızı Yazınız
 
@@ -1073,7 +1073,7 @@
 				var url = 'https://wa.me/' + encodeURIComponent(whatsapp_se_btn_phone) + '?text=' + encodeURIComponent(whatsapp_se_btn_msg);
 				window.open(url, '_blank');
 			});
-		}
+		});
 	</script>
 
 
