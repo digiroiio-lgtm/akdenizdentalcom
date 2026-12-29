@@ -1,0 +1,17 @@
+name: IndexNow production
+on:
+  push:
+    branches: ['claude/peaceful-curie-uwnz7e']
+    paths: ['site/**/*.html', 'site/sitemap*.xml', 'site/8bb098f01bba6a0d4276f3ecd624f718.txt']
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 scripts/indexnow.py "${{ github.event.before }}"
