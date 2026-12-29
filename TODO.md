@@ -147,5 +147,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## Lehçe tedavi sayfaları (2026-12-29, Google Ads verisine göre)
 - [x] 1. adım: pl/dental-implants ve pl/e-max (başlık, açıklama, H1, H2, fiyat ve ziyaret metni). Kullanıcı onayladı. 3–4 hafta sonra Search Console'da bak (önce: 12 tıklama sıra 17; 21 tıklama sıra 18, 16 ay).
 - [ ] 2. adım, 4 Ocak'tan sonra ve onayla. H1: all-on-4 "All-on-4 w Antalyi w Turcji: cała szczęka na 4 implantach" (şimdiki H1 all-on-4-dental-implants-abroad ile aynı); all-on-6 "All-on-6 w Antalyi w Turcji: cała szczęka na 6 implantach"; zirconium-crowns "Korony cyrkonowe w Antalyi w Turcji: cena i przebieg leczenia"; hollywood-smile "Hollywood Smile w Turcji: metamorfoza uśmiechu w Antalyi". İngiltere karşılaştırmaları ve "Скачать" kelimesi de.
+- [x] 2. adımın taslağı hazır: `seo-content/drafts/2026-12-pl-4-sayfa-taslagi.html`. Yayın sırası: hollywood-smile, zirconium-crowns, 2–3 hafta sonra all-on-4, all-on-6.
+- [ ] Doktor: kron ve licówki kaç yıl dayanır? (zirconium-crowns 5–10 yıl, hollywood-smile 10–15 ve 5–10 yıl diyor)
 - .pl sitesi "w Turcji – cena 2026" aramalarını hedefler, .com/pl başlıkları "Antalya" ile ayrışır.
 - [ ] Kullanıcı: reklamda Osstem 450 € (sitelerde 300 €); akdenizdental.pl/implanty "3 noce i 5 nocy" (onaylı bilgi 3 + 4 gece); Joanna Lehçe metinleri okusun.
