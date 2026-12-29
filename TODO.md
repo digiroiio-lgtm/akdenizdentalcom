@@ -233,4 +233,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Eksik dişler yazısı (5 dil): başlık, H1, resim yazısı, kart ve iç linklerde "en iyi" yerine "seçenekler" (kullanıcı onayı, 29.12.2026). İngilizce sayfanın 16 ayda 7 tıklaması var, 4 Ocak kontrolünde bakılacak.
 - [x] Eksik dişler yazısı: metin, Google açıklaması, kapak yazısı ve paylaşım resimlerinde "en iyi" kaldırıldı (29.12.2026, 5 dil).
 - [x] Alt bölümdeki "superior technology" (EN) ve "najwyższej technologii" (PL) "modern teknoloji" oldu (kullanıcı onayı, 29.12.2026).
-- [ ] EN all-on-6: "latest technology and corresponding materials for the best treatment" cümlesi duruyor (DE, PL, RO 29.12.2026 düzeltildi), onay gerekir.
+- [x] All-on-6: "en yeni teknoloji / en iyi tedavi" cümlesi EN, DE, PL, RO düzeltildi (kullanıcı onayı, 29.12.2026).
