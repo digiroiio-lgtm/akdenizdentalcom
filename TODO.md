@@ -143,3 +143,9 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
   - DE taslağı hazır: `seo-content/drafts/2026-12-de-implant-fiyat-rehberi.html`. de/dental-implants, de/all-on-4, de/all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - EN taslağı hazır: `seo-content/drafts/2026-12-en-implant-fiyat-rehberi.html`. Para birimi euro; dental-implants, all-on-4, all-on-6 ile aynı aramalara yakın, yayından sonra izlenmeli.
   - RO taslağı hazır: `seo-content/drafts/2026-12-ro-implant-fiyat-rehberi.html`. Yeni sayfa ro/dental-implants ile aynı aramayı hedefliyor ("implant dentar turcia preturi"); yayından sonra ikisi birlikte izlenmeli.
+
+## Lehçe tedavi sayfaları (2026-12-29, Google Ads verisine göre)
+- [x] 1. adım: pl/dental-implants ve pl/e-max (başlık, açıklama, H1, H2, fiyat ve ziyaret metni). Kullanıcı onayladı. 3–4 hafta sonra Search Console'da bak (önce: 12 tıklama sıra 17; 21 tıklama sıra 18, 16 ay).
+- [ ] 2. adım, 4 Ocak'tan sonra ve onayla. H1: all-on-4 "All-on-4 w Antalyi w Turcji: cała szczęka na 4 implantach" (şimdiki H1 all-on-4-dental-implants-abroad ile aynı); all-on-6 "All-on-6 w Antalyi w Turcji: cała szczęka na 6 implantach"; zirconium-crowns "Korony cyrkonowe w Antalyi w Turcji: cena i przebieg leczenia"; hollywood-smile "Hollywood Smile w Turcji: metamorfoza uśmiechu w Antalyi". İngiltere karşılaştırmaları ve "Скачать" kelimesi de.
+- .pl sitesi "w Turcji – cena 2026" aramalarını hedefler, .com/pl başlıkları "Antalya" ile ayrışır.
+- [ ] Kullanıcı: reklamda Osstem 450 € (sitelerde 300 €); akdenizdental.pl/implanty "3 noce i 5 nocy" (onaylı bilgi 3 + 4 gece); Joanna Lehçe metinleri okusun.
