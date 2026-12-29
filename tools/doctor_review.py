@@ -35,7 +35,7 @@ for f in sorted(ROOT.rglob("*.html")):
     if rel in PROT or 'class="ad-review"' in t: skipped += 1; continue
     assert t.count(ANCHOR) == 1, rel
     lead, job = TEXT[lang]
-    line = f'<p class="ad-review" style="font-size:15px;margin:0 0 16px">{lead} <a href="/{lang}/{doc}" style="text-decoration:underline">{NAME[doc]}</a>, {job[doc]}</p>'
+    line = f'<p class="ad-review" style="font-size:15px;margin:12px 0 16px">{lead} <a href="/{lang}/{doc}" style="text-decoration:underline">{NAME[doc]}</a>, {job[doc]}</p>'
     t = t.replace(ANCHOR, ANCHOR + "\n" + line, 1)
     hits = [m for m in LD.finditer(t) if json.loads(m[2]).get("@type") == "MedicalWebPage"]
     assert len(hits) == 1, (rel, len(hits))

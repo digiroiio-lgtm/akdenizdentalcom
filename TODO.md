@@ -121,7 +121,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] Araç: `python3 tools/smoke_score.py site --live --drafts` (yalnızca okur; rapor `seo-content/smoke/report.html`, geçmiş `history.json`). İlk ölçüm 92,3/100, sonuç KALDI (1 kritik hata).
 - [ ] KRİTİK: pl/what-are-screwless-… sayfası Almanca ama WhatsApp düğmesi Joanna'ya, Lehçe mesajla gidiyor. Dilek'e çevrilecek (kullanıcı onayı bekliyor; sayfa trafik alıyor, yalnızca WhatsApp düğmesi değişir).
 - [x] Doktor onayı, trafik almayan 86 sayfa (DE/PL/RO/RU): görünür satır + `reviewedBy`. Araç: `tools/doctor_review.py`. İmplant ve cerrahi Mehmet Onur Merey, estetik/zirkonyum/E-max/planlama Mustafa Akça. İmzalı onaylar klinikte kâğıt olarak saklanıyor (kullanıcı beyanı, 29.12.2026).
-- [ ] Doktor onayı, trafik alan 63 sayfa: 4 Ocak karşılaştırmasından sonra, onayla.
+- [ ] Doktor onayı, trafik alan 64 sayfa: 4 Ocak karşılaştırmasından sonra, onayla.
 - [ ] Doktoru belli olmayan 4 konu (16 trafik almayan sayfa + 4 İngilizce): gum-contouring, kill-tooth-pain, pain-in-cheekbone, sinus-infection. Kim okudu, kullanıcıya soruldu.
 - [ ] İmza tarihleri gelirse `lastReviewed` eklenir (tarih uydurulmaz).
 - [ ] Dış tıbbi kaynak: 131 yazı, trafik almayanlardan başlanır.
