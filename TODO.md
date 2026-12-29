@@ -124,7 +124,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] Doktor onayı, trafik alan 68 sayfa (4 konunun İngilizceleri dahil): 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] 4 konunun doktoru belli oldu (kullanıcı, 29.12.2026): gum-contouring Akça; kill-tooth-pain, pain-in-cheekbone, sinus-infection Merey. Trafik almayan 16 sayfaya eklendi.
 - [ ] İmza tarihleri gelirse `lastReviewed` eklenir (tarih uydurulmaz).
-- [ ] Telefonda yana taşma (eski sorun, 390 px, denenen 103 sayfanın 20'si; en çok de/will-a-sinus-infection 235 px, de/hydrogen-peroxide 162 px). Olası neden başlıktaki uzun kelimeler; bakılıp onayla düzeltilecek.
+- [x] Telefonda yana taşma: trafik almayan 32 sayfa düzeltildi (29.12.2026, kullanıcı onayladı). Yalnızca 480 px altı stil: `<style id="ad-mobile-fit">`. 360 ve 390 px'te taşma 0.
+- [ ] Aynı taşma trafik alan 27 sayfada da var (390 px'te 17; örn. pl/what-are-screwless 101 px, ru/before-after 100 px, dental-implants 32 px). 4 Ocak'tan sonra, onayla.
 - [ ] Dış tıbbi kaynak: 131 yazı, trafik almayanlardan başlanır.
 - [ ] Trafik alan sayfalardaki küçük eksikler 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] `tools/phone_name_fixes.py` artık danışman hatlarına dokunmuyor.
