@@ -105,7 +105,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## WhatsApp hazır mesajları (29.12.2026)
 
 - DE/PL/RO/RU, 232 sayfa: hazır mesaj sayfanın dilinde (kullanıcı onaylı). Numaralar değişmedi.
-- [ ] Kullanıcıya soruldu: RO ana sayfa düğmesi 507 (genel hat 541), DE/PL/RU E-max yazısı düğmesi 541 (genel hat 507) bilerek mi?
+- [ ] BEKLİYOR (kullanıcı kararı, 29.12.2026: şimdilik çevirme; 2 Ocak 2027'de hatırlat): farklı hatta giden 4 düğme genel hatta çevrilsin mi? RO ana sayfa "tedavi planı" 507 → 541; DE/PL/RU how-long-do-emax-veneers-last 541 → 507. Onaysız değiştirme.
 
 ## Sprint 2 (28.12.2026 başladı)
 - [x] Trafik almayan 28 yazıya (7 konu × 4 dil) cümle içi tedavi linki; 24'üne kısa bir cümle eklendi
