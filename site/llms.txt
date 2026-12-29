@@ -98,7 +98,7 @@
 ### Klinik
 - [Ihr Lächeln. Ihr Selbstvertrauen.](https://akdenizdental.com/de)
 - [Über uns: Akdeniz Dental Zahnklinik in Antalya](https://akdenizdental.com/de/our-history)
-- [Unser Team – Die besten Zahnärzte in Antalya](https://akdenizdental.com/de/our-team)
+- [Unser Team: Zahnärzte in Antalya](https://akdenizdental.com/de/our-team)
 - [Zahnklinik in der Türkei: So wählen Sie richtig aus](https://akdenizdental.com/de/zahnklinik-tuerkei-auswaehlen)
 - [So erstellen und prüfen wir unsere Inhalte](https://akdenizdental.com/de/redaktionelle-richtlinien)
 - [Vorher & Nachher Zahnbehandlungen in der Türkei bei Akdeniz Dental](https://akdenizdental.com/de/before-after)
@@ -168,7 +168,7 @@
 ### Klinika
 - [Twój uśmiech. Twoja pewność siebie.](https://akdenizdental.com/pl)
 - [Nasza historia – klinika w Antalyi w Turcji | Akdeniz Dental](https://akdenizdental.com/pl/our-history)
-- [Nasz Zespół: Najlepsi Dentyści w Antalya](https://akdenizdental.com/pl/our-team)
+- [Nasz zespół: dentyści w Antalyi](https://akdenizdental.com/pl/our-team)
 - [10 pytań do kliniki dentystycznej w Turcji przed wpłatą](https://akdenizdental.com/pl/pytania-do-kliniki-dentystycznej-w-turcji)
 - [Jak przygotowujemy i sprawdzamy nasze treści](https://akdenizdental.com/pl/zasady-redakcyjne)
 - [Przed i Po Leczeniu Stomatologicznym w Turcji w Akdeniz Dental](https://akdenizdental.com/pl/before-after)
@@ -237,7 +237,7 @@
 ### Clinica
 - [Zâmbetul tău. Încrederea ta.](https://akdenizdental.com/ro)
 - [Despre noi: clinica Akdeniz Dental din Antalya](https://akdenizdental.com/ro/our-history)
-- [Echipa noastră: Cei mai buni stomatologi din Antalya](https://akdenizdental.com/ro/our-team)
+- [Echipa noastră: stomatologi din Antalya](https://akdenizdental.com/ro/our-team)
 - [Cum alegeți o clinică dentară în Turcia](https://akdenizdental.com/ro/cum-alegi-clinica-dentara-turcia)
 - [Cum pregătim și verificăm conținutul](https://akdenizdental.com/ro/politica-editoriala)
 - [Înainte & După Tratamente Dentare în Turcia la Akdeniz Dental](https://akdenizdental.com/ro/before-after)
@@ -308,7 +308,7 @@
 ### Клиника
 - [Ваша улыбка. Ваша уверенность.](https://akdenizdental.com/ru)
 - [О нас: стоматологическая клиника Akdeniz Dental в Анталье](https://akdenizdental.com/ru/our-history)
-- [Наша команда: Лучшие стоматологи в Анталииa](https://akdenizdental.com/ru/our-team)
+- [Наша команда: стоматологи в Анталье](https://akdenizdental.com/ru/our-team)
 - [Как выбрать стоматологическую клинику в Турции](https://akdenizdental.com/ru/kak-vybrat-stomatologiyu-v-turtsii)
 - [Как мы готовим и проверяем материалы](https://akdenizdental.com/ru/redaktsionnaya-politika)
 - [До и после: стоматологические процедуры в Турции в Akdeniz Dental](https://akdenizdental.com/ru/before-after)
