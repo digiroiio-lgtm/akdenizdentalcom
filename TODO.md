@@ -243,3 +243,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 5 lp sayfasına: koordinatör (RU Aliman, RO Sorina), klinik fotoğrafları, Google puanı (5,0 / 1259, 29.12.2026), kendi dilinde Google yorum alıntıları; RU sayfalara ödeme bilgisi.
 - [ ] Sorina ve Aliman'ın orijinal fotoğrafları (Sorina'nınki PDF'ten, bulanık) ve fotoğraf kullanım onayları.
 - [ ] Google puanı elle yazıldı: ayda bir güncelle.
+- [x] Lead maddeleri (29.12.2026): "telefon fotoğrafı yeter", fiyat altında 3 hazır cevap düğmesi, RO İmplant başlığı 450 € (kaplamalı), hazır mesajda sayfa kodu (RU-IMP, RU-KOR, RU-VIN, RO-IMP, RO-CLI), sonuçların altında ek düğme.
+- [ ] Bekleyen bilgi: RU Lamine otelli paket fiyatı ve garanti; koordinatör cevap saatleri. "Beni arayın" formu gizlilik metninden sonra.
+- [ ] RO İmplant reklam metninde 300 € geçiyorsa "fără coroană" olduğu belli olsun veya 450 € yapılsın.
