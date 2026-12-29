@@ -46,5 +46,29 @@
    "ro": 94.9,
    "ru": 95.4
   }
+ },
+ {
+  "date": "2026-12-29 07:56 UTC",
+  "commit": "8f32752",
+  "live": true,
+  "total": 94.0,
+  "verdict": "GEÇTİ",
+  "critical": 0,
+  "sections": {
+   "seo": 99.4,
+   "link": 95.8,
+   "crumb": 94.7,
+   "robots": 100.0,
+   "ai": 91.6,
+   "faq": 98.0,
+   "guide": 81.3
+  },
+  "langs": {
+   "en": 90.5,
+   "de": 95.1,
+   "pl": 93.6,
+   "ro": 95.3,
+   "ru": 95.7
+  }
  }
 ]
