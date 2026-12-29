@@ -167,3 +167,11 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [ ] Nisan 2027: 3. ay raporu, tahmin ile gerçek sonucu karşılaştır (beklenen 1.500/ay).
 - [ ] Semrush/OpenSEO kredisi gelince rakip ve yapay zekâ görünürlüğü ölçümünü ekle. Sayfa hızını PageSpeed ile ölç.
 - [ ] Küçük teknik: `site/css/base.css` olmayan `slider-typography.css` dosyasını istiyor (404).
+
+## Yasal sayfalar (2026-12-29, taslak)
+- [x] `seo-content/drafts/2026-12-gizlilik-politikasi-taslagi.html` (EN + Türkçe özet) ve `2026-12-yasal-sayfalar-raporu.html`.
+- [ ] ACİL, onayla: yetki belgesi (ST-3227) ve ruhsattaki tam ad alt bölümde görünsün (RG 33075, m. 8/1-b ve f). Bugün belge yorum satırında gizli.
+- [ ] Avukat onayı + sarı yerler (unvan, MERSIS, süreler, temsilci). Politika, çerez kutusu ve form onayı AYNI GÜN yayınlanır.
+- [ ] Onayla: Yandex webvisor kapat. Formspark sağlık verisine izin vermiyor, form hizmeti kararı.
+- [ ] Klinik: hasta fotoğrafı/yorum onayları (Ek-1), öncesi-sonrası tarihleri. Reklam yöneticisi: Türkiye hedef dışı mı?
+- [ ] Sonra: künye, garanti, iptal-iade, tıbbi uyarı, şikâyet sayfaları. JivoChat ve Terapi Medya kalır.
