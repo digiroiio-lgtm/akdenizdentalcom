@@ -199,3 +199,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Search Console'da yeni adresler için dizine ekleme isteği
 - Dental Crowns / Dental Veneers / Smile Makeover sayfası açılmadı: zirconium-crowns, e-max ve hollywood-smile ile çakışır
 - [x] Kron paketleri (16/20/24) sayfası yayınlandı (29.12.2026), menüde yok. Taslak:, `seo-content/drafts/crown-packages/`, adres zirconia-crown-packages. Dr. Akça okuması bekliyor (diş dağılımı, 5 gece)
+
+## H1 / H2 iyileştirmesi (2026-12-29, taslak)
+- [x] Skor: `python3 tools/heading_score.py`, rakip başlıkları `seo-content/competitor_headings_2026-12.json`. Taslak: `seo-content/drafts/2027-01-h1-h2-taslagi.html`, metinler `seo-content/drafts/h2-bolumleri/`.
+- [ ] Doktor okusun (Dr. Merey: implant, All-on-4/6; Dr. Akça: zirkonyum, E-max).
+- [ ] 4 Ocak'tan sonra ve onayla: 1) 9 sayfaya H2 bölümleri; 2) de/index H1, 3 hafta sonra pl, ro, ru; 3) H2'den 3 hafta sonra DE/RU title'lar.
+- [ ] Uyuşmazlık: de/all-on-6 ilk ziyarete "etwa eine Woche" diyor, paket 3 gece (EN all-on-6'da da aynı soru açık).
