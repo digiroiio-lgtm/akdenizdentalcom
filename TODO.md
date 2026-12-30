@@ -92,6 +92,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - Not: `rebuild_links.py` site haritası tarihlerini git tarihinden alır; bir sonraki çalıştırmada Sprint 1'deki görünmez değişiklikler yüzünden tüm tarihler 28.12 olur. Yalnızca değişen sayfaların tarihini bırak.
 - [x] Görünen breadcrumb metni düzeltildi (kullanıcı onayladı, 28.12): de/services, de/zirconium-crowns, de|pl|ro/all-on-4-dental-implants-abroad, pl|ro/how-long-after-dental-implants-can-i-eat-normally
 - [x] JivoChat (iki kod) ve terapimedya.com izleme kodu: bilinen partnerler, kullanıcı kararıyla KALIYOR. Kaldırma, değiştirme.
+- [x] terapimedya.com izleme kodu 5 reklam sayfasına da eklendi (`tools/ads_landing.py`, kullanıcı istedi, 30.12.2026).
 
 ## akdenizdental.pl bağlantısı (28.12.2026)
 
