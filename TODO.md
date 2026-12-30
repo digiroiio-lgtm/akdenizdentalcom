@@ -319,3 +319,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 30.12.2026: Kullanıcı onayladı ("önerilerin tamamını uygula"): 6 RO/RU + 2 UK sayfası ortak kalıpla yayında (`tools/lp_unified.py --site`, `tools/lp_local.py site`). Alt çubuk ilk ekranda; WhatsApp dönüşümü bu 8 sayfada bir kez sayılır (tıklama hedefi iç span, GTM "All Elements" adresi görmez); G-5F4T38S98Z ilk dokunuşta ya da 3 sn sonra yüklenir; terapimedya 8 sayfada.
 - [ ] GTM'de "All Elements" tetikleyicisi yine kaldırılmalı (sitenin diğer sayfaları). DİKKAT: "Just Links" kalmalı, yoksa bu 8 sayfada hiç sayılmaz.
 - [ ] (All-on-4 iki çene £5,000, kullanıcı 30.12.2026, eklendi) Klinikten: RU lamine otelli paket + garanti, Elif fotoğrafı. 13 Ocak: form + WhatsApp toplamını öncekiyle karşılaştır.
+
+## Romence ana sayfaya Romence yorumlar (31.12.2026)
+- [x] `site/ro/index.html` yorum bölümünün başına 4 Romence Google yorum alıntısı (reklam sayfalarındakiyle aynı metin ve isimler); İngilizce yorumlar arkasında duruyor. Kullanıcı isteği. Geri alma: bu commit'i revert + yeni dağıtım. 4 Ocak karşılaştırmasında ro ana sayfada bu tarihi not et.
