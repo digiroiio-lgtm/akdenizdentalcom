@@ -274,3 +274,10 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Kullanıcı: taslak düzeltmeleri; Dr. Merey (All-on-4/6) ve Dr. Akça ("Turkey teeth") okuması; koordinatör soruları; Search Console'da "all on 4 vs all on 6" sorgusunun hangi sayfaya geldiği (ayrı sayfa mı bölüm mü).
 - [ ] Yayın 4 Ocak karşılaştırmasından sonra, grup grup onayla. Yayından önce: iki rehberin 4 dile çevirisi, kapak görselleri, planlanan satırların merkezden çıkarılması.
 - [ ] Çelişki: `all-on-6` (EN) köprü için "12–14 teeth" diyor, onaylı bilgi çene başına 12 kron. Trafik alan sayfa, onayla düzeltilecek.
+
+## llms.txt ve bilgi tutarlılığı (30.12.2026, taslak, YAYINLANMADI)
+- [x] Tarama ve taslak: `seo-content/drafts/2027-01-bilgi-tutarliligi.html`, `seo-content/drafts/llms-2027-01/` (yeni `llms_summaries.json` + `llms.txt`)
+- [ ] Dr. Onur Merey: iyileşme süreleri (All-on-4, All-on-6, tek implant, bakım yazısındaki 4–6 ay), All-on-6 diş sayısı
+- [ ] Klinik: garanti kapsamı ve istisnaları; tek implant üstü kron ömür boyu mu 5 yıl mı (`ro/pret-implant-dentar-turcia` farklı); Hollywood Smile fiyatı
+- [ ] Cevaplardan sonra, ayrı onayla: taslağı `seo-content/llms_summaries.json` üzerine al, `tools/build_llms.py site`; trafik sayfalarındaki süre cümleleri
+- [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
