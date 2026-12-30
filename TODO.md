@@ -262,6 +262,12 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] 25 Ocak 2027: gerçek ziyaretçi verisi (28 gün) tamamen yeni siteye geçer; kayma 0,28 düşmüş mü bak (eski slider kayması 0,267 idi). Yüksekse önce yorum kutusuna bak.
 - [ ] 4 Ocak'tan sonra, önizleme ve onayla: 12 CSS dosyasını azaltma, yazı rengi kontrastı, slider noktalarının dokunma alanı.
 
+## Ana sayfa AEO metinleri: taslak hazır, ONAY BEKLİYOR (30.12.2026)
+- [ ] Taslak: `seo-content/drafts/2027-01-ana-sayfa-aeo-taslagi.html`; metinler `seo-content/drafts/home-aeo/texts.py`; araç `tools/home_aeo.py <site> <yayın günü>` (şimdilik yalnızca kopyada çalıştırıldı, `site/` değişmedi).
+- [ ] Yayın: 4 Ocak karşılaştırmasından sonra, metin onayıyla. Tarih gerçek yayın günü olmalı. Sonra `tools/build_llms.py site` gerekmez (title aynı), site haritası tarihi güncellenir.
+- [ ] Dr. Merey ve Dr. Akça'dan birer gerçek cümle (hekim adına metin yazılmaz).
+- Bilerek yapılmayan: 2.000 kelime, 75–300 kelimelik bölümler (kullanıcı ana sayfada uzun metin istemiyor; derin içerik Bilgi Merkezi'ne).
+
 ## Bilgi Merkezi (Knowledge Hub): plan onaylı, taslaklar okunuyor
 - [x] 30.12.2026: 68 konu, 327 sayfa, 1.662 soru sınıflandırıldı (`seo-content/hub/topics.json`), plan: `seo-content/drafts/2027-01-bilgi-merkezi-plani.html`. Öneri: 1.725 değil 46 yeni sayfa (5 merkez + 41 rehber), eski adresler değişmez.
 - [x] 30.12.2026: kullanıcı planı onayladı ("Taslaklara başla"). Taslaklar: `seo-content/drafts/2027-01-bilgi-merkezi-taslaklari.html` (merkez sayfası, All-on-4/6, "Turkey teeth", koordinatör mesajı). Kaynak metinler `seo-content/drafts/hub/`; merkez önizlemesi `tools/guide_hub.py <klasör> en|tr` (site/ içine yazmaz).
