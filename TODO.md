@@ -301,6 +301,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] B1 yeşil düğme testi: mesaj Elif'e ulaşıyor (kullanıcı, 30.12.2026)
 - [ ] B1 PL/RO/DE yayına hazır (`drafts/lead-2027-01/pages_b1.json`). Dr. Akça, Joanna, Sorina ve Dilek okudu (kullanıcı, 30.12.2026). METİN DEĞİŞMEZ; değişirse hekim yeniden okur. Yayın 4 Ocak trafik kontrolünden sonra, AYRI ONAYLA: `python3 tools/lead_page.py site TARİH --only pl/b1-tooth-shade,ro/b1-tooth-shade,de/b1-tooth-shade --reviewed pl/b1-tooth-shade,ro/b1-tooth-shade,de/b1-tooth-shade`, sonra `build_llms.py site`, push, dağıtım.
 - [x] Yanlış dilde kalan yazılar düzeltildi (30.12.2026): 8 PL sayfa (indirme düğmesi, 4'ünde menü adları), 10 DE sayfa ("Не Gerne"). Başlık, metin, tarih aynı.
+- [x] İkinci dil taraması, beş dil (30.12.2026): düğmeler, menü ("Fly Ticket", "E max Veneers", "Home"), hekim sayfası "Klinik", FAQ "Dentiq", resim açıklamaları, bayrak adları. PL B1'deki 6 İngilizce paragraf bilerek kaldı: 4 Ocak sonrası yeni metinle silinir. Vidasız implantın PL adresindeki Almanca metin ayrı iş.
 - [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
