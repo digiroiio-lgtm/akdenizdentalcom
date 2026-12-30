@@ -256,8 +256,13 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 30.12.2026 Hız 3. adım (`tools/near_view.py`, kullanıcı onayı): Elfsight 261, reCAPTCHA 257 sayfadan kaldırıldı (o sayfalarda kutuları yoktu); kalan 11 sayfada `js/near-view.js` ziyaretçi yaklaşınca yüklüyor. PageSpeed mobil: 59 → 76 (2. adım sonrası). `js/near-view.js` değişirse 7 günlük önbelleği hesaba kat.
 - [x] 30.12.2026 `llms.txt` (kullanıcı onayı): temel bilgiler, 5 öncelikli tedavi, 8 hasta sorusu, tedavi/klinik sayfalarına beş dilde özet, 5 hekimin uzmanlığı, güncelleme tarihi. Metinler `seo-content/llms_summaries.json`, araç `tools/build_llms.py`: bir rakam bağlantılı sayfada yoksa dosyayı yazmaz. **Fiyat değişince JSON'u ve `updated` tarihini de güncelle, aracı çalıştır.** `llms-full.txt` bilerek yapılmadı.
 - [ ] 4 Ocak'tan sonra, onayla: All-on-4 / All-on-6 karşılaştırması (önce taslak; ayrı sayfa mı bölüm mü veriye göre).
+- [x] 30.12.2026 PageSpeed mobil 86 (önceki test 96), plan onaylı: 5 ana sayfada yorum kartlarındaki iç içe bağlantılar ayrıldı, 20 önce-sonra fotoğrafına 640 px boy ve gerçek `sizes`, bayrak/WhatsApp/logo dosyaları aynı adreste küçültüldü, 4 dilde sosyal medya bağlantılarına ad.
+- [ ] JivoChat: PageSpeed `rFQ5P23ADe` (67 İngilizce sayfa) için "permanently removed" diyor; ortak `4rX5NV9hTP` aynı testte zaman aşımı. Yükleyici `jivo_magic_var` ile yalnızca ilk gelen kodu çalıştırır, silinen kod çalışanı engelleyebilir. Kullanıcı panelden kontrol edecek; onaysız dokunma.
+- [ ] GA4 `G-5F4T38S98Z` hem sayfada hem GTM-KP2W6K3 üzerinden yükleniyor: çift sayım olabilir. Kullanıcı GTM etiket listesini gönderecek.
+- [ ] 25 Ocak 2027: gerçek ziyaretçi verisi (28 gün) tamamen yeni siteye geçer; kayma 0,28 düşmüş mü bak (eski slider kayması 0,267 idi). Yüksekse önce yorum kutusuna bak.
+- [ ] 4 Ocak'tan sonra, önizleme ve onayla: 12 CSS dosyasını azaltma, yazı rengi kontrastı, slider noktalarının dokunma alanı.
 
-## Bilgi Merkezi (Knowledge Hub): plan, ONAY BEKLİYOR
+## Bilgi Merkezi (Knowledge Hub): plan onaylı, taslaklar okunuyor
 - [x] 30.12.2026: 68 konu, 327 sayfa, 1.662 soru sınıflandırıldı (`seo-content/hub/topics.json`), plan: `seo-content/drafts/2027-01-bilgi-merkezi-plani.html`. Öneri: 1.725 değil 46 yeni sayfa (5 merkez + 41 rehber), eski adresler değişmez.
 - [x] 30.12.2026: kullanıcı planı onayladı ("Taslaklara başla"). Taslaklar: `seo-content/drafts/2027-01-bilgi-merkezi-taslaklari.html` (merkez sayfası, All-on-4/6, "Turkey teeth", koordinatör mesajı). Kaynak metinler `seo-content/drafts/hub/`; merkez önizlemesi `tools/guide_hub.py <klasör> en|tr` (site/ içine yazmaz).
 - [ ] Kullanıcı: taslak düzeltmeleri; Dr. Merey (All-on-4/6) ve Dr. Akça ("Turkey teeth") okuması; koordinatör soruları; Search Console'da "all on 4 vs all on 6" sorgusunun hangi sayfaya geldiği (ayrı sayfa mı bölüm mü).
