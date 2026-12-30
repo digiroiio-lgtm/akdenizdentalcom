@@ -285,3 +285,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Cevaplardan sonra, ayrı onayla: taslağı `seo-content/llms_summaries.json` üzerine al, `tools/build_llms.py site`; trafik sayfalarındaki süre cümleleri
 - [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
 - [ ] 4 Ocak trafik karşılaştırması: süre düzeltilen 36 sayfa ayrı tablo (commit `c16e995`, geri alma: revert). IndexNow 30.12'de yeniden çalıştırıldı, başarılı.
+
+## Eski yazılardan başvuru sayfası (30.12.2026, taslak, YAYINLANMADI)
+- [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
+- [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
+- [ ] 4 Ocak karşılaştırmasından sonra, ayrı onayla: önce B1 ve E-max'a yalnız kutular; 1–2 hafta sonra kaplama/kron ve inley/onley tam düzen; 3 hafta sonra B1 ve E-max tam içerik. Araç şimdi yalnız tam düzeni kurar, yalnız kutu seçeneği yayın öncesi eklenecek.
+- [ ] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları
