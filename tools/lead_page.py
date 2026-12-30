@@ -10,7 +10,10 @@ HERE = pathlib.Path(__file__).resolve().parent.parent; SRC = HERE / "seo-content
 ROOT = pathlib.Path(sys.argv[1]); DAY = sys.argv[2]; BASE = "https://akdenizdental.com/"
 opt = lambda n: set(sys.argv[sys.argv.index(n) + 1].split(",")) if n in sys.argv else set()
 ONLY, REVIEWED, BOXES = opt("--only"), opt("--reviewed"), opt("--boxes")
-P = json.loads((SRC / "pages.json").read_text("utf-8")); S = json.loads((HERE / "seo-content/sources.json").read_text("utf-8"))
+load = lambda n: json.loads((SRC / n).read_text("utf-8"))
+P = {**load("pages.json"), **load("pages2.json")}  # full text
+B = load("boxes.json"); P.update({k: v for k, v in B.items() if k in BOXES or k not in P})  # boxes only, all languages
+S = json.loads((HERE / "seo-content/sources.json").read_text("utf-8"))
 MON = "January February March April May June July August September October November December".split()
 NICE = f"{int(DAY[8:])} {MON[int(DAY[5:7]) - 1]} {DAY[:4]}"
 DOC = {"mustafa-akca": ("Dr Mustafa Akça", "Aesthetic Dentist"), "mehmet-onur-merey": ("Dr Mehmet Onur Merey", "Oral & Maxillofacial Surgeon")}
@@ -22,20 +25,24 @@ def box(b, code):
     msg = quote_plus(f"{b['msg']} ({code})")
     li = "".join(f"<li>{l}: <b>{p}</b></li>" for l, p in b["prices"])
     return (f'<div class="ad-lead"><p class="ad-lead-t">{b["title"]}</p><ul>{li}</ul><p class="ad-lead-n">{b["note"]}</p><p class="ad-lead-b">'
-            f'<a class="ad-lead-wa" href="https://api.whatsapp.com/send/?phone=%2B905412483562&amp;text={msg}&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">{b["button"]}</a>'
+            f'<a class="ad-lead-wa" href="https://api.whatsapp.com/send/?phone=%2B{b.get("phone", "905412483562")}&amp;text={msg}&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">{b["button"]}</a>'
             f'<a class="ad-lead-l" href="{b["link"][0]}">{b["link"][1]}</a></p></div>')
 out = {}; dated = []
 CSS = '<link rel="stylesheet" href="css/lead-page.css">\n</head>'
 for slug, d in P.items():
     if ONLY and slug not in ONLY: continue
-    f = ROOT / f"{slug}.html"; raw = f.read_bytes().decode("utf-8"); t = raw.replace("\r\n", "\n"); assert "ad-lead" not in t, slug
-    if slug in BOXES:
+    f = ROOT / f"{slug}.html"; raw = f.read_bytes().decode("utf-8"); t = raw.replace("\r\n", "\n")
+    if slug not in BOXES:  # full text replaces earlier boxes
+        t = re.sub(r"<!-- (lead2?):start -->.*?<!-- \1:end -->\n?", "", t, flags=re.S).replace(CSS, "</head>")
+    assert "ad-lead" not in t, slug
+    if slug in BOXES or "answer" not in d:
+        assert slug in BOXES, (slug, "has boxes only: use --boxes"); assert (ROOT / (d["box"]["link"][0].strip("/") + ".html")).exists(), slug
         a = t.index("<h2", t.index('<div class="pbmit-service-contant">', t.index('<div class="service-details">')))
         t = t[:a] + "<!-- lead:start -->" + box(d["box"], d["code"]) + "<!-- lead:end -->\n" + t[a:]
         e = t.rindex("</section>", 0, t.index("<!-- service Details End -->"))
         for _ in range(5): e = t.rindex("</div>", 0, e)
         t = t[:e] + "<!-- lead2:start -->" + box({**d["box"], "title": d["box2_title"]}, d["code"] + "2") + "<!-- lead2:end -->\n" + t[e:]
-        t = t.replace("</head>", CSS, 1); out[f] = t.replace("\n", "\r\n") if "\r\n" in raw else t; continue
+        t = t.replace("</head>", CSS.replace("css/", "../css/") if "/" in slug else CSS, 1); out[f] = t.replace("\n", "\r\n") if "\r\n" in raw else t; continue
     if d.get("title"):
         old = html.unescape(re.search(r"<title>(.*?)</title>", t, re.S)[1].strip())
         t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{html.escape(d['title'], quote=False)}</title>", t, count=1, flags=re.S)
@@ -48,16 +55,23 @@ for slug, d in P.items():
     tb = '<div class="ad-scroll"><table><thead><tr>' + "".join(f"<th>{c}</th>" for c in head) + "</tr></thead><tbody>" + "".join(f"<tr><th>{r[0]}</th>" + "".join(f"<td>{c}</td>" for c in r[1:]) + "</tr>" for r in rows) + "</tbody></table></div>"
     dn, dj = DOC[d["doctor"]]; by = f"Last updated: {NICE}"
     if slug in REVIEWED: by += f' | Medically reviewed by <a href="/{d["doctor"]}">{dn}</a>, {dj}'
-    b1 = box(d["box"], d["code"])
+    b1, b2 = (box(d["box"], d["code"]), box({**d["box"], "title": d["box2_title"]}, d["code"] + "2")) if "box" in d else ("", "")
     top = (f'<!-- lead:start --><p class="ad-by">{by}</p><p>{d["answer"]}</p><h2>{d["table_h2"]}</h2>{tb}{b1}<div class="ad-guide"><h2>{d["guide_h2"]}</h2><ul>'
            + "".join(f"<li>{x}</li>" for x in d["guide"]) + f'</ul><p>{d["evidence"]}</p></div><!-- lead:end -->')
-    end = (f'<!-- lead2:start --><div class="ad-guide"><h2>{d["trip_h2"]}</h2>' + "".join(f"<p>{x}</p>" for x in d["trip"]) + "</div>" + box({**d["box"], "title": d["box2_title"]}, d["code"] + "2")
+    end = (f'<!-- lead2:start --><div class="ad-guide"><h2>{d["trip_h2"]}</h2>' + "".join(f"<p>{x}</p>" for x in d["trip"]) + "</div>" + b2
            + '<div class="ad-guide" style="font-size:15px;overflow-wrap:break-word"><h2 class="h4">Sources and further reading</h2><ul>'
-           + "".join(f'<li><a href="{S["sources"][k]["url"]}" target="_blank" rel="noopener">{html.escape(S["sources"][k]["title"])}</a></li>' for k in S["topics"][slug]) + "</ul></div><!-- lead2:end -->")
+           + "".join(f'<li><a href="{S["sources"][k]["url"]}" target="_blank" rel="noopener">{html.escape(S["sources"][k]["title"])}</a></li>' for k in d.get("sources", S["topics"][slug])) + "</ul></div><!-- lead2:end -->")
     a = t.index('<div class="service-details">'); s0 = t.index('<div class="pbmit-service-contant">', a) + len('<div class="pbmit-service-contant">')
     i0 = t.index("<h2", s0); intro = t[s0:i0]
     keep = "".join(re.findall(r"<!-- keep:start -->(.*?)<!-- keep:end -->", intro, re.S))
     t = t[:s0] + "\n" + top + "\n" + keep + t[i0:]
+    if "body" in d or "cut_from" in d:  # replace the old text, or drop its end
+        e = t.rindex("</section>", 0, t.index("<!-- service Details End -->"))
+        for _ in range(5): e = t.rindex("</div>", 0, e)
+        i = t.index("<!-- lead:end -->") + 17 if "body" in d else t.index(d["cut_from"]); t = t[:i] + "\n" + d.get("body", "") + t[e:]
+    for q, x in d.get("faq", {}).items():  # visible answer and FAQPage must stay equal
+        t, n = re.subn(rf'(>\s*{re.escape(q)}</button>.*?<div class="accordion-body">).*?(</div>)', lambda m: m[1] + x + m[2], t, count=1, flags=re.S); assert n == 1, (slug, q)
+        t, n = re.subn(rf'("name": {re.escape(json.dumps(q, ensure_ascii=False))},.*?"text": )"(?:[^"\\]|\\.)*"', lambda m: m[1] + json.dumps(x, ensure_ascii=False), t, count=1, flags=re.S); assert n == 1, (slug, q)
     e = t.index("<!-- service Details End -->"); e = t.rindex("</section>", 0, e)
     for _ in range(5): e = t.rindex("</div>", 0, e)  # section > container > row > col > details > content
     assert t.index("<!-- lead:end -->") < e; t = t[:e] + end + "\n" + t[e:]
@@ -68,7 +82,7 @@ for slug, d in P.items():
         if ty == "BlogPosting":
             hit["b"] += 1; o["headline"] = html.unescape(d["h1"]); o["dateModified"] = DAY
             o["author"] = {"@type": "Organization", "name": "Akdeniz Dental Clinic", "url": BASE}
-            o["citation"] = [{"@type": "CreativeWork", "name": S["sources"][k]["title"], "url": S["sources"][k]["url"]} for k in S["topics"][slug]]
+            o["citation"] = [{"@type": "CreativeWork", "name": S["sources"][k]["title"], "url": S["sources"][k]["url"]} for k in d.get("sources", S["topics"][slug])]
         elif ty == "WebPage" and o.get("@id", "").endswith("#webpage"):
             hit["w"] += 1; o["dateModified"] = DAY
             if slug in REVIEWED: o["lastReviewed"] = DAY; o["reviewedBy"] = {"@type": "Person", "@id": f"{BASE}{d['doctor']}#person", "name": dn, "jobTitle": dj, "url": BASE + d["doctor"]}

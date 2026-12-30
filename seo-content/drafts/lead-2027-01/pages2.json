@@ -1,0 +1,159 @@
+{
+ "what-are-screwless-dental-implants-screw-implant-or-bonding": {
+  "code": "EN-SCR",
+  "box2_title": "Ask for your implant plan",
+  "box": {
+   "title": "Thinking about a dental implant?",
+   "prices": [
+    [
+     "Dental implant, without the crown",
+     "from €300"
+    ],
+    [
+     "Crown on the implant",
+     "€150"
+    ]
+   ],
+   "note": "Consultation and X-ray are free at the clinic in Antalya. Your price is confirmed after the examination.",
+   "button": "Send your X-ray on WhatsApp",
+   "msg": "Hello Elif! I would like to ask about a dental implant.",
+   "link": [
+    "/dental-implants",
+    "See dental implants"
+   ]
+  },
+  "doctor": "mehmet-onur-merey",
+  "title": "Screwless Dental Implants: How They Work, Pros and Cons",
+  "desc": "What screwless dental implants are, how cemented and screw-retained crowns differ, and the pros and cons of each. With a simple comparison table.",
+  "h1": "What Are Screwless Dental Implants?",
+  "answer": "<strong>“Screwless” usually describes how the crown is attached, not how the implant is held in the bone.</strong> The crown is cemented, so you see no screw hole. In most of these systems a small screw still holds the connecting part, called the abutment, inside the implant. A smaller group of implants uses a tight friction fit there instead of a screw.",
+  "table_h2": "Screw-retained or cemented crown: side by side",
+  "table": [
+   [
+    "",
+    "Screw-retained crown",
+    "Cemented (“screwless”) crown"
+   ],
+   [
+    "What holds the crown",
+    "A small screw",
+    "Dental cement"
+   ],
+   [
+    "Visible screw hole",
+    "Yes, closed with tooth-coloured filling",
+    "No"
+   ],
+   [
+    "Removing it for repair",
+    "Usually easier",
+    "Harder; the crown may have to be cut"
+   ],
+   [
+    "Main point to watch",
+    "The screw can loosen, or the filling can chip",
+    "Leftover cement can irritate the gum"
+   ],
+   [
+    "Often considered for",
+    "Back teeth and larger bridges",
+    "Places where a screw hole would show"
+   ]
+  ],
+  "guide_h2": "Which one may suit you?",
+  "guide": [
+   "<strong>The screw hole would be on the front of the tooth:</strong> a cemented crown may be considered.",
+   "<strong>Easy removal for cleaning or repair matters most:</strong> a screw-retained crown has an advantage.",
+   "<strong>You have had gum disease or inflammation around an implant:</strong> tell the dentist, because leftover cement can be a problem.",
+   "<strong>There is little room between the upper and lower teeth:</strong> a screw may hold better than cement.",
+   "<strong>You are replacing several teeth or a full arch:</strong> compare <a href=\"dental-implants\">single implants</a> with <a href=\"all-on-4\">All-on-4</a>."
+  ],
+  "evidence": "A 2012 review of 59 clinical studies found that neither method was clearly better. Cemented crowns had more serious problems in the bone and gum. Screw-retained crowns had more technical problems, but were easier to remove and repair. The examination, the position of the implant and your bite decide which one fits.",
+  "body": "<div class=\"ad-guide\"><h2>What does “screwless dental implant” mean?</h2>\n<p>An implant tooth has three parts: the <strong>implant</strong> in the jawbone, the <strong>abutment</strong> (the connecting part) and the <strong>crown</strong> you see. The word “screwless” is used for two different things:</p>\n<ul><li><strong>Cemented crown:</strong> the crown is glued to the abutment. The abutment itself is usually still fixed with a screw inside the implant.</li><li><strong>Friction-fit abutment:</strong> the abutment is pressed into the implant and held by a very close fit, without a screw.</li></ul>\n<p>In both cases, the implant itself is placed in the bone. Most implants have a thread on the outside, like a screw. So ask your dentist which part is “screwless” in your plan.</p>\n<h2>Screw implant vs bonding: how is each crown fixed?</h2>\n<h3>Screw-retained crown</h3>\n<p>The crown is held by a small screw that passes through it. The opening is closed with a tooth-coloured filling.</p>\n<ul><li><strong>Pros:</strong> it can usually be removed for cleaning or repair, and no cement can stay under the gum.</li><li><strong>Cons:</strong> the screw can loosen, the filling over it can chip, and the opening may show if the implant is tilted forward.</li></ul>\n<h3>Bonded or cemented crown</h3>\n<p>The crown is cemented onto the abutment, much like a crown on a natural tooth.</p>\n<ul><li><strong>Pros:</strong> there is no screw hole, which can help on front teeth.</li><li><strong>Cons:</strong> it is harder to remove, and leftover cement can cause inflammation in the gum and bone around the implant.</li></ul>\n<h2>How is a screwless implant tooth made?</h2>\n<ol><li><strong>Examination and 3D scan:</strong> the dentist checks the bone, the gum and your bite.</li><li><strong>Implant surgery:</strong> the implant is placed in the bone under local anaesthetic. Stitches may be needed.</li><li><strong>Healing:</strong> the bone grows onto the implant. At our clinic this usually takes 3 to 4 months. If a bone graft is needed first, plan for around 6 months.</li><li><strong>Abutment and crown:</strong> the final crown is made and fixed with a screw or with cement. Any extra cement is removed.</li></ol>\n<h2>How do you look after it?</h2>\n<p>Clean around the implant every day with a soft brush and floss or small interdental brushes. Go to your check-ups. Contact a dentist if the crown moves, or if the gum bleeds, swells or hurts.</p>\n<h2>What should you ask before treatment?</h2>\n<ul><li>Will my crown be screwed or cemented, and why?</li><li>Can it be removed if it needs repair?</li><li>Which implant brand will be used?</li><li>What is included in the price, and what is not?</li></ul></div>\n",
+  "fix": [],
+  "trip_h2": "Having a dental implant in Antalya",
+  "trip": [
+   "A <a href=\"dental-implants\">dental implant</a> normally needs two visits: one to place the implant, and one to fit the crown after healing. The <a href=\"zirconium-crowns\">crown</a> is made in <a href=\"akdeniz-dental-lab\">the clinic’s own dental laboratory</a>.",
+   "If the bone is too thin, a <a href=\"bone-graft-sinus-lift\">bone graft</a> may be needed first. You can send an X-ray before you travel. The final plan is made after the examination."
+  ],
+  "faq": {
+   "What are screwless dental implants?": "The name usually means an implant tooth whose crown is cemented instead of screwed, so no screw hole can be seen. In most systems, a screw still holds the connecting part inside the implant. A smaller group of implants uses a tight friction fit instead of that screw.",
+   "Do screwless implants really have no screws?": "Often they do have one. In most cemented systems, a screw holds the abutment inside the implant, but you cannot see it because the crown covers it. Friction-fit systems do not use a screw at that point. Ask your dentist which system is planned for you.",
+   "What is the difference between screw-retained and bonded implants?": "The difference is how the crown is attached. A screw-retained crown is held by a small screw and is usually easier to remove for repair. A bonded, or cemented, crown has no screw hole, but it is harder to remove, and all extra cement must be cleaned away.",
+   "Which type of implant is better for front teeth?": "It depends on the position of the implant. If a screw hole would show on the front of the tooth, a cemented crown may be considered. If the hole can be placed at the back of the tooth, a screw-retained crown is also possible. Your dentist decides after an examination and a scan.",
+   "What are the advantages of screw implants?": "A screw-retained crown can usually be removed for cleaning or repair, and there is no cement that could stay under the gum. The main drawbacks are that the screw can loosen and that the opening needs a tooth-coloured filling. Neither method is clearly better for everyone."
+  }
+ },
+ "bad-breath-after-tooth-extraction": {
+  "code": "EN-EXT",
+  "doctor": "mehmet-onur-merey",
+  "h1": "Bad Breath After Tooth Extraction: Causes &amp; Care Tips",
+  "answer": "<strong>Some bad breath in the first days after a tooth extraction is common.</strong> Blood, food and bacteria collect around the wound, and brushing there is difficult. It should get better as the socket heals. Contact a dentist if the smell comes with pain that gets worse, pus, fever or more swelling.",
+  "table_h2": "When is it normal, and when should you call a dentist?",
+  "table": [
+   [
+    "What you notice",
+    "What it may mean",
+    "What to do"
+   ],
+   [
+    "Mild smell or taste, pain slowly getting better",
+    "Normal healing",
+    "Gentle cleaning; salt water after 24 hours"
+   ],
+   [
+    "Pain gets stronger 1 to 5 days after the extraction, with a bad smell",
+    "Possible dry socket",
+    "Call your dentist the same day"
+   ],
+   [
+    "Pus, fever or swelling that gets worse after the third day",
+    "Possible infection",
+    "Call your dentist straight away"
+   ],
+   [
+    "Bleeding that does not stop after an hour of firm pressure",
+    "The clot is not holding",
+    "Get dental help straight away"
+   ],
+   [
+    "Trouble breathing or swallowing, or swelling that spreads quickly",
+    "An emergency",
+    "Go to emergency care now"
+   ]
+  ],
+  "guide_h2": "What can you do today?",
+  "guide": [
+   "<strong>In the first 24 hours:</strong> do not rinse, spit or touch the socket. This protects the blood clot.",
+   "<strong>After 24 hours:</strong> rinse gently with warm salt water at least four times a day, especially after eating.",
+   "<strong>Brush the other teeth and your tongue</strong> with a soft brush. Do not brush the socket itself.",
+   "<strong>Do not smoke.</strong> Smoking slows healing and raises the risk of dry socket.",
+   "<strong>Drink water</strong> and choose soft food for the first few days."
+  ],
+  "evidence": "This page gives general information and does not replace an examination. If you were treated at our clinic and are not sure about a symptom, you can <a href=\"https://api.whatsapp.com/send/?phone=%2B905412483562&amp;text=Hello+Elif%21+I+have+a+question+after+a+tooth+extraction.+%28EN-EXT%29&amp;type=phone_number&amp;app_absent=0\" target=\"_blank\" rel=\"noopener\">ask our team on WhatsApp</a>. Do not wait for a message if you have a warning sign from the table.",
+  "sources": [
+   "dry",
+   "uclh"
+  ],
+  "cut_from": "<h2>F.A.Q:</h2>",
+  "fix": [
+   [
+    "You may have a fever for 24 to 48 hours after surgery with a temperature above 38°C. You may also experience nausea or vomiting. This may be due to the surgery, sedatives (medicines used to numb your mouth and help you relax), or painkillers used during surgery. This will get better with time. An elevated body temperature can also be caused by insufficient fluid intake; make sure you drink enough fluids.",
+    "Your temperature may be slightly raised after surgery. A temperature above 38°C, or a fever that comes later, can be a sign of infection, so contact your dentist. Some people feel sick after sedation or painkillers. Drink enough water."
+   ],
+   [
+    "Usually bad breath goes away within a day or two after regular brushing and rinsing with salt water (after 24 hours).",
+    "It often gets better within a few days, once you can brush normally and rinse with salt water. The socket itself can take a few weeks to close, and food can collect there until then. If the smell gets worse, or does not improve, ask your dentist to check it."
+   ],
+   [
+    "You can rinse more vigorously as the cut in the gum heals.",
+    "Keep rinsing gently until the socket has closed."
+   ]
+  ],
+  "trip_h2": "After the socket has healed",
+  "trip": [
+   "If the missing tooth will be replaced, ask your dentist about the options, such as a <a href=\"dental-implants\">dental implant</a> or a <a href=\"dental-bridges\">dental bridge</a>. There is no need to decide while the wound is healing."
+  ],
+  "faq": {}
+ }
+}

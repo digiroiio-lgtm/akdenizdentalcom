@@ -288,6 +288,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## Eski yazılardan başvuru sayfası (30.12.2026)
 - [x] YAYINLANDI (30.12.2026, commit `0d83889`, geri alma: revert + yeni dağıtım): inlay-onlay-vs-crown ve veneers-vs-crowns tam düzen; b1-tooth-shade ve emax-veneers-pros-and-cons yalnız kutular. Hekim satırı YOK.
+- [ ] Başvuru kutusu, plan onaylı (yalnız kutu; metin, başlık, tarih aynı): vidasız implant EN-SCR, B1 PL-B1 / RO-B1 / DE-B1. Kayıt `boxes.json`. Yayından sonra canlı kontrol + 4 Ocak hatırlatmasına ekle
+- [ ] TASLAK, yayında değil: vidasız implant ve çekim sonrası ağız kokusu tam metni (`pages2.json`, okuma dosyası `merey-okumasi.html`). Dr. Merey okusun; yayın 4 Ocak'tan sonra ayrı onayla
+- [ ] Kırık kaynak linki: 111.wales.nhs.uk "problemsafteratoothextraction" sayfası kaldırılmış; canlı 4 sayfada duruyor (PL, RO, DE, RU ağız kokusu yazıları). Düzeltme onay bekliyor
 - [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
