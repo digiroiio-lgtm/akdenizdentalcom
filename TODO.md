@@ -289,7 +289,8 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## Eski yazılardan başvuru sayfası (30.12.2026)
 - [x] YAYINLANDI (30.12.2026, commit `0d83889`, geri alma: revert + yeni dağıtım): inlay-onlay-vs-crown ve veneers-vs-crowns tam düzen; b1-tooth-shade ve emax-veneers-pros-and-cons yalnız kutular. Hekim satırı YOK.
 - [x] YAYINLANDI (30.12.2026, `25cfbde`, yalnız kutu; metin, başlık, tarih aynı): vidasız implant EN-SCR, B1 PL-B1 / RO-B1 / DE-B1. Kayıt `boxes.json`
-- [ ] TASLAK, yayında değil: vidasız implant ve çekim sonrası ağız kokusu tam metni (`pages2.json`, okuma dosyası `merey-okumasi.html`). Dr. Merey okusun; yayın 4 Ocak'tan sonra ayrı onayla
+- [x] Vidasız implant ve çekim sonrası ağız kokusu: yeni tam metin + Dr. Merey hekim satırı yayına alındı (30.12.2026; kullanıcı "Dr. Merey bugün okudu" diye onayladı). Metin `pages2.json`
+- [ ] Kaplama/kron ve inley/onley/kron sayfalarında hekim satırı: metni hangi hekimin okuduğu kullanıcıya soruldu
 - [x] Kırık NHS 111 Wales kaynağı 4 ağız kokusu yazısından (PL, RO, DE, RU) ve `sources.json` içinden çıktı (30.12.2026)
 - [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
