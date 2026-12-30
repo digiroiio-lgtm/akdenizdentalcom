@@ -256,3 +256,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 30.12.2026 Hız 3. adım (`tools/near_view.py`, kullanıcı onayı): Elfsight 261, reCAPTCHA 257 sayfadan kaldırıldı (o sayfalarda kutuları yoktu); kalan 11 sayfada `js/near-view.js` ziyaretçi yaklaşınca yüklüyor. PageSpeed mobil: 59 → 76 (2. adım sonrası). `js/near-view.js` değişirse 7 günlük önbelleği hesaba kat.
 - [x] 30.12.2026 `llms.txt` (kullanıcı onayı): temel bilgiler, 5 öncelikli tedavi, 8 hasta sorusu, tedavi/klinik sayfalarına beş dilde özet, 5 hekimin uzmanlığı, güncelleme tarihi. Metinler `seo-content/llms_summaries.json`, araç `tools/build_llms.py`: bir rakam bağlantılı sayfada yoksa dosyayı yazmaz. **Fiyat değişince JSON'u ve `updated` tarihini de güncelle, aracı çalıştır.** `llms-full.txt` bilerek yapılmadı.
 - [ ] 4 Ocak'tan sonra, onayla: All-on-4 / All-on-6 karşılaştırması (önce taslak; ayrı sayfa mı bölüm mü veriye göre).
+
+## Bilgi Merkezi (Knowledge Hub): plan, ONAY BEKLİYOR
+- [x] 30.12.2026: 68 konu, 327 sayfa, 1.662 soru sınıflandırıldı (`seo-content/hub/topics.json`), plan: `seo-content/drafts/2027-01-bilgi-merkezi-plani.html`. Öneri: 1.725 değil 46 yeni sayfa (5 merkez + 41 rehber), eski adresler değişmez.
+- [ ] Kullanıcı planı onaylasın. Onaydan sonra 4 Ocak'a kadar yalnızca taslak; yayın 4 Ocak karşılaştırmasından sonra, grup grup onayla.
