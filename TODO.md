@@ -290,11 +290,11 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] YAYINLANDI (30.12.2026, commit `0d83889`, geri alma: revert + yeni dağıtım): inlay-onlay-vs-crown ve veneers-vs-crowns tam düzen; b1-tooth-shade ve emax-veneers-pros-and-cons yalnız kutular. Hekim satırı YOK.
 - [x] YAYINLANDI (30.12.2026, `25cfbde`, yalnız kutu; metin, başlık, tarih aynı): vidasız implant EN-SCR, B1 PL-B1 / RO-B1 / DE-B1. Kayıt `boxes.json`
 - [x] Vidasız implant ve çekim sonrası ağız kokusu: yeni tam metin + Dr. Merey hekim satırı yayına alındı (30.12.2026; kullanıcı "Dr. Merey bugün okudu" diye onayladı). Metin `pages2.json`
-- [ ] Kaplama/kron ve inley/onley/kron sayfalarında hekim satırı: metni hangi hekimin okuduğu kullanıcıya soruldu
+- [x] Kaplama/kron ve inley/onley/kron: Dr. Merey hekim satırı eklendi (30.12.2026; kullanıcı: "İkisini Dr. Merey okudu")
 - [x] Kırık NHS 111 Wales kaynağı 4 ağız kokusu yazısından (PL, RO, DE, RU) ve `sources.json` içinden çıktı (30.12.2026)
 - [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
-- [ ] Dr. Akça son metni (SSS dahil) okuyunca: canlı inley ve kaplama/kron sayfalarına hekim satırı + `reviewedBy` küçük ekleme olarak (araç yayınlanmış sayfada yeniden çalışmaz). B1 ve E-max'ta satır yeni metinle gelir.
+- [ ] B1 ve E-max'ta hekim satırı yeni metinle, metni okuyan hekimin adıyla gelir.
 - [ ] 4 Ocak karşılaştırması: 4 sayfa ayrı tablo; EN-INL, EN-VVC, EN-B1, EN-EMX kodlu mesaj sayısı. Tıklama 2 hafta %20'den fazla düşerse kullanıcıya bildir.
 - [ ] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları
