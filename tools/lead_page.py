@@ -1,6 +1,7 @@
 """Turn old English articles into enquiry pages: short answer, comparison table, contact boxes, links to
 treatments, wording fixes, real update date. Content: seo-content/drafts/lead-2027-01/pages.json
-Usage: python3 tools/lead_page.py ROOT YYYY-MM-DD [--only slug,slug] [--reviewed slug,slug]
+Usage: python3 tools/lead_page.py ROOT YYYY-MM-DD [--only slug,slug] [--reviewed slug,slug] [--boxes slug,slug]
+--boxes adds only the two contact boxes: text, title, date and sitemap stay as they are.
 --reviewed adds the dentist line. Use it ONLY after that dentist has read the final text of that page.
 Nothing is written if any expected text is missing. Traffic pages: publish only with the user's approval."""
 import html, json, pathlib, re, shutil, sys
@@ -8,7 +9,7 @@ from urllib.parse import quote_plus
 HERE = pathlib.Path(__file__).resolve().parent.parent; SRC = HERE / "seo-content/drafts/lead-2027-01"
 ROOT = pathlib.Path(sys.argv[1]); DAY = sys.argv[2]; BASE = "https://akdenizdental.com/"
 opt = lambda n: set(sys.argv[sys.argv.index(n) + 1].split(",")) if n in sys.argv else set()
-ONLY, REVIEWED = opt("--only"), opt("--reviewed")
+ONLY, REVIEWED, BOXES = opt("--only"), opt("--reviewed"), opt("--boxes")
 P = json.loads((SRC / "pages.json").read_text("utf-8")); S = json.loads((HERE / "seo-content/sources.json").read_text("utf-8"))
 MON = "January February March April May June July August September October November December".split()
 NICE = f"{int(DAY[8:])} {MON[int(DAY[5:7]) - 1]} {DAY[:4]}"
@@ -23,10 +24,18 @@ def box(b, code):
     return (f'<div class="ad-lead"><p class="ad-lead-t">{b["title"]}</p><ul>{li}</ul><p class="ad-lead-n">{b["note"]}</p><p class="ad-lead-b">'
             f'<a class="ad-lead-wa" href="https://api.whatsapp.com/send/?phone=%2B905412483562&amp;text={msg}&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">{b["button"]}</a>'
             f'<a class="ad-lead-l" href="{b["link"][0]}">{b["link"][1]}</a></p></div>')
-out = {}
+out = {}; dated = []
+CSS = '<link rel="stylesheet" href="css/lead-page.css">\n</head>'
 for slug, d in P.items():
     if ONLY and slug not in ONLY: continue
     f = ROOT / f"{slug}.html"; raw = f.read_bytes().decode("utf-8"); t = raw.replace("\r\n", "\n"); assert "ad-lead" not in t, slug
+    if slug in BOXES:
+        a = t.index("<h2", t.index('<div class="pbmit-service-contant">', t.index('<div class="service-details">')))
+        t = t[:a] + "<!-- lead:start -->" + box(d["box"], d["code"]) + "<!-- lead:end -->\n" + t[a:]
+        e = t.rindex("</section>", 0, t.index("<!-- service Details End -->"))
+        for _ in range(5): e = t.rindex("</div>", 0, e)
+        t = t[:e] + "<!-- lead2:start -->" + box({**d["box"], "title": d["box2_title"]}, d["code"] + "2") + "<!-- lead2:end -->\n" + t[e:]
+        t = t.replace("</head>", CSS, 1); out[f] = t.replace("\n", "\r\n") if "\r\n" in raw else t; continue
     if d.get("title"):
         old = html.unescape(re.search(r"<title>(.*?)</title>", t, re.S)[1].strip())
         t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{html.escape(d['title'], quote=False)}</title>", t, count=1, flags=re.S)
@@ -52,7 +61,7 @@ for slug, d in P.items():
     e = t.index("<!-- service Details End -->"); e = t.rindex("</section>", 0, e)
     for _ in range(5): e = t.rindex("</div>", 0, e)  # section > container > row > col > details > content
     assert t.index("<!-- lead:end -->") < e; t = t[:e] + end + "\n" + t[e:]
-    t = t.replace("</head>", '<link rel="stylesheet" href="css/lead-page.css">\n</head>', 1)
+    t = t.replace("</head>", CSS, 1)
     hit = {"b": 0, "w": 0}
     def ld(m):
         o = json.loads(m[2]); ty = o.get("@type")
@@ -68,9 +77,9 @@ for slug, d in P.items():
     t = LD.sub(ld, t); assert hit == {"b": 1, "w": 1}, (slug, hit)
     for h in re.findall(r'href="([^"]+)"', top + end):
         if not h.startswith("http"): assert (ROOT / (h.strip("/") + ".html")).exists(), (slug, h)
-    out[f] = t.replace("\n", "\r\n") if "\r\n" in raw else t
+    out[f] = t.replace("\n", "\r\n") if "\r\n" in raw else t; dated.append(f)
 for f, t in out.items(): f.write_bytes(t.encode("utf-8"))
 shutil.copy(SRC / "lead-page.css", ROOT / "css/lead-page.css")
 sm = ROOT / "sitemap-en.xml"; s = sm.read_text("utf-8")
-for f in out: s, n = re.subn(rf"(<loc>{BASE}{re.escape(f.stem)}</loc>\s*<lastmod>)[^<]*", rf"\g<1>{DAY}", s); assert n == 1, f
+for f in dated: s, n = re.subn(rf"(<loc>{BASE}{re.escape(f.stem)}</loc>\s*<lastmod>)[^<]*", rf"\g<1>{DAY}", s); assert n == 1, f
 sm.write_text(s, "utf-8"); print("pages updated:", len(out), "with dentist line:", sorted(REVIEWED & set(P)))
