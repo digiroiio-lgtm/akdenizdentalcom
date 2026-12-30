@@ -221,7 +221,6 @@
 	<!-- /Yandex.Metrika counter -->
 
 
-	<link rel="preload" as="image" href="revolution/images/slider1-01.webp" fetchpriority="high">
 
 	<!-- Favicon -->
 	<link rel="shortcut icon" type="image/x-icon" href="images/fevicon.png">
@@ -250,7 +249,6 @@
 	<!-- Responsive CSS -->
 	<link rel="stylesheet" href="css/responsive.css">
 	<!-- REVOLUTION STYLE SHEETS -->
-	<link rel="stylesheet" type="text/css" href="revolution/rs6.css">
 	<!-- Slider Scoped Typography -->
 	<link rel="stylesheet" href="css/slider-typography.css?v=20261230">
 
@@ -746,30 +744,15 @@
 
 			<div class="pbmit-slider-area">
 
-				<!-- START Slider 01 REVOLUTION SLIDER 6.5.21 -->
-
-				<p class="rs-p-wp-fix"></p>
-				<style>/* reserve slider height (same ratios as revolution/rslider.js) to avoid layout shift */#rev_slider_1_1_wrapper{display:block;width:100%;aspect-ratio:480/360;max-height:550px}@media(min-width:480px){#rev_slider_1_1_wrapper{aspect-ratio:778/420}}@media(min-width:768px){#rev_slider_1_1_wrapper{aspect-ratio:1230/550}}</style><rs-module-wrap id="rev_slider_1_1_wrapper" data-alias="slider-01" data-source="gallery"
-					style="visibility:hidden;background:transparent;padding:0;margin:0px auto;margin-top:0;margin-bottom:0;">
-					<rs-module id="rev_slider_1_1" data-version="6.5.21">
-						<rs-slides>
-							<rs-slide style="position: absolute;" data-key="rs-13" data-title="Slide"
-								data-thumb="revolution/images/slider1-01.webp" data-anim="ms:600;r:0;" data-in="o:0;"
-								data-out="a:false;">
-								<img width="1900" height="850" src="revolution/images/slider1-01.webp"
-									alt="Akdeniz Dental Clinic welcomes patients seeking dental care in Turkey"
-									title="Quality dental treatment in Antalya, Turkey"
-									class="rev-slidebg tp-rs-img rs-lazyload"
-									data-lazyload="revolution/images/slider1-01.webp" data-no-retina
-									data-bg="p:left center;f:cover;">
-								<!--
-								--><rs-layer id="slider-7-slide-13-layer-content" class="slider-unified-content-layer" data-type="text"
-									data-rsp_ch="on" data-xy="xo:45px,40px,30px,18px;yo:110px,100px,65px,30px;"
-									data-dim="w:auto;h:auto;" data-text="a:inherit;" data-frame_0="x:-40px;o:0;tp:600;"
-									data-frame_1="tp:600;st:400;sp:1000;sR:400;"
-									data-frame_999="o:0;tp:600;st:w;sR:7000;"
-									style="z-index:7;overflow:visible;white-space:normal;">
-									<div class="slider-content-flow">
+				<!-- START hero -->
+				<style>#rev_slider_1_1_wrapper{position:relative;overflow:hidden;width:100%;aspect-ratio:480/360;max-height:550px}#rev_slider_1_1_wrapper .hero-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:left center}#rev_slider_1_1_wrapper .slider-unified-content-layer{position:absolute;z-index:7;left:3.75%;top:8.334%}#rev_slider_1_1_wrapper .slider-content-flow{width:min-content!important}#rev_slider_1_1_wrapper .slider-title-italic{letter-spacing:normal}#rev_slider_1_1_wrapper .slider-btn-primary{-webkit-font-smoothing:antialiased}@media(min-width:480px){#rev_slider_1_1_wrapper{aspect-ratio:778/420}#rev_slider_1_1_wrapper .slider-unified-content-layer{left:3.856%;top:15.476%}}@media(min-width:768px){#rev_slider_1_1_wrapper{aspect-ratio:1230/550}#rev_slider_1_1_wrapper .slider-unified-content-layer{left:3.252%;top:18.182%}}@media(min-width:1240px){#rev_slider_1_1_wrapper .slider-unified-content-layer{left:calc(50% - 570px);top:110px}}</style>
+				<div id="rev_slider_1_1_wrapper">
+					<picture>
+						<source media="(max-width: 479px)" srcset="revolution/images/slider1-01-mobile.webp" width="1000" height="744">
+						<img class="hero-img" width="1900" height="850" src="revolution/images/slider1-01.webp" alt="Akdeniz Dental Clinic welcomes patients seeking dental care in Turkey" title="Quality dental treatment in Antalya, Turkey" fetchpriority="high">
+					</picture>
+					<div class="slider-unified-content-layer">
+					<div class="slider-content-flow">
 										<div class="slider-hero-eyebrow">DENTAL CARE IN ANTALYA</div>
 										<div class="slider-hero-title">
 											<span class="slider-title-line1">Your smile.</span>
@@ -790,12 +773,9 @@
 											</a>
 										</div>
 									</div>
-								</rs-layer><!--
-						--> </rs-slide>
-						</rs-slides>
-					</rs-module>
-				</rs-module-wrap>
-				<!-- END REVOLUTION SLIDER -->
+					</div>
+				</div>
+				<!-- END hero -->
 			</div>
 		</header>
 		<!-- Header Main Area End Here -->
@@ -2119,9 +2099,6 @@
 	<!-- Scripts JS -->
 	<script src="js/scripts.js"></script>
 	<!-- Revolution JS -->
-	<script src="revolution/rslider.js"></script>
-	<script src="revolution/rbtools.min.js"></script>
-	<script src="revolution/rs6.min.js"></script>
 	<!--Start of whatsapp Script-->
 	<script src="//code.jivosite.com/widget/4rX5NV9hTP" async></script>
 	<script>
