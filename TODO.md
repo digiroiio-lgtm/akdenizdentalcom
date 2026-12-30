@@ -277,7 +277,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## llms.txt ve bilgi tutarlılığı (30.12.2026, taslak, YAYINLANMADI)
 - [x] Tarama ve taslak: `seo-content/drafts/2027-01-bilgi-tutarliligi.html`, `seo-content/drafts/llms-2027-01/` (yeni `llms_summaries.json` + `llms.txt`)
-- [ ] Dr. Onur Merey: iyileşme süreleri (All-on-4, All-on-6, tek implant, bakım yazısındaki 4–6 ay), All-on-6 diş sayısı
+- [x] İyileşme süresi (kullanıcı, 30.12): implant genelde 3–4 ay (genç ~3, ileri yaş ~4), önce büyük kemik eklemesi varsa ~6 ay
+- [ ] ONAY BEKLİYOR, yayında değil: `python3 tools/healing_time.py site` (36 sayfa, 16 trafik) + `llms-2027-01` taslağı; tablo `seo-content/drafts/2027-01-iyilesme-suresi.html`
+- [ ] Dr. Onur Merey: "ilk 6 ay yumuşak gıda" (how-long-do-all-on-4…, 5 dil), All-on-6 diş sayısı
 - [ ] Klinik: garanti kapsamı ve istisnaları; tek implant üstü kron ömür boyu mu 5 yıl mı (`ro/pret-implant-dentar-turcia` farklı); Hollywood Smile fiyatı
 - [ ] Cevaplardan sonra, ayrı onayla: taslağı `seo-content/llms_summaries.json` üzerine al, `tools/build_llms.py site`; trafik sayfalarındaki süre cümleleri
 - [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
