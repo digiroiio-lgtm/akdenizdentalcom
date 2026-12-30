@@ -313,6 +313,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## Reklam sayfaları tek kalıp (30.12.2026, taslak, yayınlanmadı)
 - [x] 8 reklam sayfası ölçüldü ve puanlandı: `seo-content/drafts/lp-2027-01/rapor.html`. Tek kalıp aracı `tools/lp_unified.py` (yalnız önizleme yazar), örnek `seo-content/drafts/lp-2027-01/uk-all-on-6.html`.
 - [ ] GTM-KP2W6K3: WhatsApp dönüşümü (xO4ZCMmclMIYEOihx9Ao) hem gtm.click hem gtm.linkClick ile çalışıyor, tek dokunuş 2 dönüşüm gönderiyor. "Tüm Öğeler" tetikleyicisi çıkarılacak (reklam yöneticisi).
-- [ ] `site/uk/*`: GTM yok, wa.me bağlantısı GTM kuralına uymuyor, teşekkür sayfası yok, gclid forma yazılmıyor. Hiçbir dönüşüm sayılmıyor.
-- [ ] Klinik: £2.920 / £3.350 / £5.600 onayı, All-on-4 iki çene £ fiyatı, video ve fotoğraf izinleri, Elif fotoğrafı.
-- [ ] Onayla: önce 2 UK sayfası yeni kalıba, sonra RO/RU 6 sayfada form yukarı, RU lamine sayfasına form.
+- [x] 30.12.2026: iki UK sayfası yeni kalıpla yazıldı, sayım açık (`python3 tools/lp_unified.py --site`, kullanıcı onayı, £ fiyatlar onaylı). GTM çift sayımı düzelene kadar WhatsApp burada da 2 kez bildirilir.
+- [ ] Klinik: All-on-4 iki çene £ fiyatı (sayfada "Ask Elif"), video ve fotoğraf izinleri, Elif fotoğrafı.
+- [ ] Onayla: RO/RU 6 sayfada form yukarı, RU lamine sayfasına form.

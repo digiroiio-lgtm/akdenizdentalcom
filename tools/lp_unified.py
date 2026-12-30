@@ -1,4 +1,4 @@
-"""One landing page pattern for every ad (search and Performance Max). DRAFT: writes previews, never site/.
+"""One landing page pattern for every ad (search and Performance Max). --site writes the live pages in PAGES.
 Design = the RO/RU ad pages (colours, type, price block, coordinator); taken over from the UK pages: short form at the
 top, patient films, inline send with error message, order reference. New: films open in place, one thank-you page as the
 single conversion, click ids and campaign fields sent with the form, two-button phone bar, self-hosted font.
@@ -22,7 +22,7 @@ PAGES = [dict(
    note="We use your details only to answer this enquiry. Please do not send medical records here.", alt="WhatsApp Elif",
    err="Please check your name and your number with the country code.", cap="Please tick “I'm not a robot”, then send again.", fail="Your request may not have reached us. Please try again or message Elif on WhatsApp."),
  trust=["5.0 on Google, 1,259 reviews", "Turkish Ministry of Health authorisation for international patients", "Our own dental laboratory"],
- price_h="All-on-6 cost in Turkey", cols=["One jaw", "Both jaws"], rows=[("All-on-6", "6 implants per jaw", "£3,350", "£5,600"), ("All-on-4", "4 implants per jaw", "£2,920", "Ask Elif")],
+ price_h="All-on-6 cost in Turkey", cols=["One jaw", "Both jaws"], rows=[("All-on-6", "6 implants per jaw", "£3,350", "£5,600"), ("All-on-4", "4 implants per jaw, from", "£2,920", "Ask Elif")],
  price_note="You see the exact price in your written plan before treatment starts.",
  inc_h="Included in the package", inc=["Osstem implants and local anaesthetic", "Temporary bridge", "Fixed bridge with 12 zirconia crowns per jaw", "Consultation, X-ray and 3D scan", "Hotel with breakfast", "Airport transfers"],
  exc_h="Paid separately", exc="Flights. If you need them: extractions, bone graft or sinus lift. Elif lists these in your quote.",
@@ -41,6 +41,18 @@ PAGES = [dict(
  end_h="Find out the price for your teeth", end="One short form. No obligation.",
  cert="International health tourism authorisation, Turkish Ministry of Health", site="Clinic website", home="/",
  bar=("Get my quote", "WhatsApp"))]
+
+A6 = PAGES[0]
+PAGES.append(A6 | dict(
+ file="uk/full-mouth-dental-implants", code="UK-FM",
+ title="Full Mouth Dental Implants in Turkey from £2,920 per Jaw | Akdeniz Dental",
+ desc="Full mouth dental implants in Antalya, Turkey: All-on-4 from £2,920 per jaw, All-on-6 £3,350 per jaw or £5,600 for both. Hotel and transfers included.",
+ h1="Full mouth dental implants in Turkey, from £2,920 per jaw",
+ lead="All-on-4 from £2,920 per jaw. All-on-6: £3,350 per jaw, £5,600 for both. Fixed zirconia bridge, hotel with breakfast and transfers included. Flights are separate.",
+ wa_msg="Hello Elif! Please could you send me a quote for full mouth dental implants.",
+ price_h="Full mouth dental implants cost in Turkey", rows=[A6["rows"][1], A6["rows"][0]],
+ films=A6["films"][::-1],
+ faq=[("All-on-4 or All-on-6: which one do I need?", "All-on-4 holds the teeth of one jaw on four implants, All-on-6 on six. The dentist recommends one after the 3D scan, depending on your bone.")] + A6["faq"]))
 
 CSS = """@font-face{font-family:Mulish;font-weight:200 1000;font-display:swap;src:url(%FONT%) format('woff2')}
 :root{--b:#1860ae;--n:#130947;--l:#eef4fa;--t:#3b4256;--g:#0b7a3b}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;font:17px/1.55 Mulish,system-ui,sans-serif;color:var(--t);background:#fff;padding-bottom:84px}img{max-width:100%;height:auto;display:block}h1,h2,h3{color:var(--n);line-height:1.15;margin:0;text-wrap:balance}h1{font-size:clamp(29px,4.4vw,50px);font-weight:900;letter-spacing:-.02em}h2{font-size:clamp(25px,3.4vw,36px);font-weight:900;letter-spacing:-.01em;margin-bottom:22px}p{margin:0}a{color:var(--b)}.w{max-width:1100px;margin:auto;padding:0 20px}section{padding:50px 0}.top{padding-top:12px;padding-bottom:10px}.top img{width:150px}
@@ -67,9 +79,9 @@ f.addEventListener('focusin',function(){rc();if(!f.dataset.s){f.dataset.s=1;ev('
 f.addEventListener('submit',function(x){x.preventDefault();if(busy)return;er.hidden=true;var n=f.elements.namedItem('name').value.trim(),p=f.phone.value.trim(),d=p.replace(/\\D/g,'');
 if(!n||d.length<9||d.length>15||!/^[+\\d().\\s-]+$/.test(p))return say(C.err);
 if(C.preview)return say('Preview: the form is not sent.');var t=w!==undefined&&grecaptcha.getResponse(w);if(!t){rc();return say(C.cap)}
-var b={name:n,phone:p,teeth:f.teeth.value,page:C.page,code:C.code,'g-recaptcha-response':t};['utm_source','utm_medium','utm_campaign','utm_term','utm_content','campaignid','gclid','gbraid','wbraid'].forEach(function(i){if(q.get(i))b[i]=q.get(i).slice(0,200)});
+var b={name:n,phone:p,teeth:f.teeth.value,page:C.page,code:C.code,'g-recaptcha-response':t};['utm_source','utm_medium','utm_campaign','utm_term','utm_content','campaignid','group','gclid','gbraid','wbraid'].forEach(function(i){if(q.get(i))b[i]=q.get(i).slice(0,200)});
 busy=1;bt.disabled=true;fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw 0;location.href=C.thanks+'?lp='+encodeURIComponent(C.code)}).catch(function(){busy=0;bt.disabled=false;if(w!==undefined)grecaptcha.reset(w);say(C.fail)})});
-document.querySelectorAll('a[data-wa]').forEach(function(a){a.addEventListener('click',function(){ev('lp_whatsapp_click',{place:a.dataset.wa})})});
+var sx=q.get('utm_medium')==='pmax'?'-MAX':{cost:'-C',package:'-P',packages:'-P',antalya:'-A'}[q.get('group')]||'';document.querySelectorAll('a[data-wa]').forEach(function(a){if(sx)a.href=a.href.replace('%5D',sx+'%5D');a.addEventListener('click',function(){ev('lp_whatsapp_click',{place:a.dataset.wa})})});
 document.querySelectorAll('.film').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&rel=0';i.allow='autoplay; encrypted-media; picture-in-picture';i.allowFullscreen=true;i.title=b.innerText;b.appendChild(i);ev('lp_film',{film:b.dataset.v})})});
 var bar=document.querySelector('.bar');if('IntersectionObserver' in window)new IntersectionObserver(function(z){bar.classList.toggle('off',z[0].isIntersecting)}).observe(f)})();"""
 
@@ -109,8 +121,11 @@ def build(p, preview=True):
     return s
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--site"]:
+        for p in PAGES: (SITE / (p["file"] + ".html")).write_text(build(p, False), encoding="utf-8"); print(p["file"])
+        sys.exit()
     out = pathlib.Path(sys.argv[1])
-    if out.resolve() == SITE or SITE in out.resolve().parents: sys.exit("draft tool: does not write into site/")
+    if out.resolve() == SITE or SITE in out.resolve().parents: sys.exit("previews do not go into site/; use --site")
     out.mkdir(parents=True, exist_ok=True)
     for p in PAGES:
         n = p["file"].replace("/", "-"); (out / f"{n}.html").write_text(build(p), encoding="utf-8"); print(n, len(build(p, False)))
