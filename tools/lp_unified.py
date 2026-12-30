@@ -22,7 +22,7 @@ PAGES = [dict(
    note="We use your details only to answer this enquiry. Please do not send medical records here.", alt="WhatsApp Elif",
    err="Please check your name and your number with the country code.", cap="Please tick “I'm not a robot”, then send again.", fail="Your request may not have reached us. Please try again or message Elif on WhatsApp."),
  trust=["5.0 on Google, 1,259 reviews", "Turkish Ministry of Health authorisation for international patients", "Our own dental laboratory"],
- price_h="All-on-6 cost in Turkey", cols=["One jaw", "Both jaws"], rows=[("All-on-6", "6 implants per jaw", "£3,350", "£5,600"), ("All-on-4", "4 implants per jaw, from", "£2,920", "Ask Elif")],
+ price_h="All-on-6 cost in Turkey", cols=["One jaw", "Both jaws"], rows=[("All-on-6", "6 implants per jaw", "£3,350", "£5,600"), ("All-on-4", "4 implants per jaw, from", "£2,920", "£5,000")],
  price_note="You see the exact price in your written plan before treatment starts.",
  inc_h="Included in the package", inc=["Osstem implants and local anaesthetic", "Temporary bridge", "Fixed bridge with 12 zirconia crowns per jaw", "Consultation, X-ray and 3D scan", "Hotel with breakfast", "Airport transfers"],
  exc_h="Paid separately", exc="Flights. If you need them: extraction €75–100, bone graft €250, sinus lift €300. Elif lists these in your quote.",
