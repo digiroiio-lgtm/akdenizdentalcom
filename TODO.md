@@ -286,8 +286,11 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
 - [ ] 4 Ocak trafik karşılaştırması: süre düzeltilen 36 sayfa ayrı tablo (commit `c16e995`, geri alma: revert). IndexNow 30.12'de yeniden çalıştırıldı, başarılı.
 
-## Eski yazılardan başvuru sayfası (30.12.2026, taslak, YAYINLANMADI)
+## Eski yazılardan başvuru sayfası (30.12.2026)
+- [x] YAYINLANDI (30.12.2026, commit `0d83889`, geri alma: revert + yeni dağıtım): inlay-onlay-vs-crown ve veneers-vs-crowns tam düzen; b1-tooth-shade ve emax-veneers-pros-and-cons yalnız kutular. Hekim satırı YOK.
+- [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
-- [ ] 4 Ocak karşılaştırmasından sonra, ayrı onayla: önce B1 ve E-max'a yalnız kutular; 1–2 hafta sonra kaplama/kron ve inley/onley tam düzen; 3 hafta sonra B1 ve E-max tam içerik. Yalnız kutu: `--boxes b1-tooth-shade,emax-veneers-pros-and-cons` (hazır). 30.12: kullanıcı 4 Ocak beklenmeden ilerlemek istiyor; önce rapor, sonra birlikte onay. Hekim satırı için Dr. Akça'nın son metni (SSS dahil) okuduğu ayrıca teyit edilecek.
+- [ ] Dr. Akça son metni (SSS dahil) okuyunca: canlı inley ve kaplama/kron sayfalarına hekim satırı + `reviewedBy` küçük ekleme olarak (araç yayınlanmış sayfada yeniden çalışmaz). B1 ve E-max'ta satır yeni metinle gelir.
+- [ ] 4 Ocak karşılaştırması: 4 sayfa ayrı tablo; EN-INL, EN-VVC, EN-B1, EN-EMX kodlu mesaj sayısı. Tıklama 2 hafta %20'den fazla düşerse kullanıcıya bildir.
 - [ ] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları
