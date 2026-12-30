@@ -106,14 +106,6 @@
    [
     "udowodniono, że ten odcień pasuje do prawie każdego kobiecego typu skóry, jeśli zostanie prawidłowo dobrany",
     "może on pasować do wielu karnacji"
-   ],
-   [
-    "> Голливудская улыбка <",
-    "> Hollywood Smile <"
-   ],
-   [
-    "> Циркониевые Коронки <",
-    "> Korony cyrkonowe <"
    ]
   ],
   "drop": [
@@ -123,20 +115,6 @@
    "<strong>C (Grey)",
    "<strong>D (Reddish-Grey)",
    "The B1 tooth shade is acknowledged"
-  ],
-  "all": [
-   [
-    "Скачать",
-    "Pobierz:"
-   ],
-   [
-    "Pobierz katalog naszej Kliniki",
-    "katalog naszej kliniki"
-   ],
-   [
-    "Pobierz nasz katalog atrakcji w Antalyi",
-    "katalog atrakcji w Antalyi"
-   ]
   ]
  },
  "ro/b1-tooth-shade": {
@@ -333,10 +311,6 @@
    [
     "doch es hat sich erwiesen, dass dieser Farbton fast jedem Hauttyp bei Frauen gut steht, wenn er richtig ausgewählt wird",
     "doch er kann zu vielen Hauttönen passen"
-   ],
-   [
-    "Не Gerne können Sie",
-    "Gerne können Sie"
    ]
   ]
  }

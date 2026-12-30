@@ -300,7 +300,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Kırık NHS 111 Wales kaynağı 4 ağız kokusu yazısından (PL, RO, DE, RU) ve `sources.json` içinden çıktı (30.12.2026)
 - [x] B1 yeşil düğme testi: mesaj Elif'e ulaşıyor (kullanıcı, 30.12.2026)
 - [ ] B1 PL/RO/DE tam metin taslağı hazır: `drafts/lead-2027-01/pages_b1.json`, okuma dosyası `b1-pl-ro-de-taslak.html`. Dr. Akça + Joanna/Sorina/Dilek okuyacak; yayın 4 Ocak verisinden sonra, onayla: `python3 tools/lead_page.py site TARİH --only pl/b1-tooth-shade,ro/b1-tooth-shade,de/b1-tooth-shade` (hekim satırı yalnız okuduktan sonra `--reviewed`)
-- [ ] Yanlış dilde kalan yazılar (onay bekliyor): "Скачать" 8 PL sayfa, Rusça menü adı 4 PL sayfa, "Не Gerne" 10 DE sayfa
+- [x] Yanlış dilde kalan yazılar düzeltildi (30.12.2026): 8 PL sayfa (indirme düğmesi, 4'ünde menü adları), 10 DE sayfa ("Не Gerne"). Başlık, metin, tarih aynı.
 - [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
