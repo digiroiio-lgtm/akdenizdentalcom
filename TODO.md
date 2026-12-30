@@ -28,7 +28,7 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 - [ ] Search Console: 5 dil haritasını ayrıca göndermek (`sitemap-en.xml` … `sitemap-ru.xml`; isteğe bağlı, dil bazında takip için).
 - [ ] Search Console: ilk 20 sayfa için URL denetimi → "Dizine eklenmesini iste" (günde ~10). Ek: /pl/what-are-screwless-… ve /can-enamel-regrow.
 - [ ] 1 gün sonra: DNS yayılması bitti mi, tekrar canlı kontrol (scratchpad'deki live_check betiği / tools/preview_check.py mantığı).
-- [ ] Form gönderimi ve reCAPTCHA canlı alan adında test (5 dilde teşekkür sayfası).
+- [ ] Form gönderimi ve reCAPTCHA canlı alan adında test (5 dilde teşekkür sayfası). Test101 kaydının e-postaya gelip gelmediği cevabı bekleniyor (30.12.2026: kullanıcı henüz bakmadı).
 - [ ] JivoChat, WhatsApp, GA4/GTM, Meta Pixel, Yandex Metrika canlıda çalışıyor mu.
 - [ ] E-posta: Google Workspace yönetim panelinden DKIM anahtarı kontrol edilecek; Squarespace'teki 2 DKIM kaydından fazlası silinecek. DMARC isteğe bağlı eklenebilir.
 - [ ] **04.01.2027** (zamanlanmış hatırlatma): GSC son 7 gün ve 28 gün sayfa verisi → geçiş öncesiyle sayfa sayfa karşılaştırma.
@@ -260,7 +260,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] 4 Ocak'tan sonra, onayla: All-on-4 / All-on-6 karşılaştırması (önce taslak; ayrı sayfa mı bölüm mü veriye göre).
 - [x] 30.12.2026 PageSpeed mobil 86 (önceki test 96), plan onaylı: 5 ana sayfada yorum kartlarındaki iç içe bağlantılar ayrıldı, 20 önce-sonra fotoğrafına 640 px boy ve gerçek `sizes`, bayrak/WhatsApp/logo dosyaları aynı adreste küçültüldü, 4 dilde sosyal medya bağlantılarına ad.
 - [x] 30.12.2026 14:55 PageSpeed mobil (EN ana sayfa): hız 90, erişilebilirlik 93, SEO 100. Gerçek ziyaretçi CLS 0,28 (28 günlük, çoğu eski site); 25 Ocak'ta tekrar bak.
-- [ ] ÖNEMLİ JivoChat (30.12, JivoChat sunucusundan kontrol): beş dil kodu da silinmiş (`isDeleted:true`: EN rFQ5P23ADe, DE ou4qmgALgh, PL 4qTTIlcVKj, RO dNpOc9pQiG, RU DZXXbPCdBf; 332 sayfa). Ortak `4rX5NV9hTP` (333 sayfa) her denemede 504 zaman aşımı. Sohbet kutusu büyük olasılıkla hiçbir sayfada çıkmıyor. Tarayıcı testi (canlı 6 sayfa, telefon görünümü): kutu hiçbirinde yok. Deney: silinmiş kod önce çalışınca ikinci kod hiç başlamıyor (`jivo_magic_var`); yani ortak kod düzelse bile dil kodları kaldırılmalı. Kullanıcı panelden/destekten çalışan kodu gönderecek; onaysız dokunma.
+- [ ] ÖNEMLİ JivoChat (30.12, JivoChat sunucusundan kontrol): beş dil kodu da silinmiş (`isDeleted:true`: EN rFQ5P23ADe, DE ou4qmgALgh, PL 4qTTIlcVKj, RO dNpOc9pQiG, RU DZXXbPCdBf; 332 sayfa). Ortak `4rX5NV9hTP` (333 sayfa) her denemede 504 zaman aşımı. Sohbet kutusu büyük olasılıkla hiçbir sayfada çıkmıyor. Tarayıcı testi (canlı 6 sayfa, telefon görünümü): kutu hiçbirinde yok. Deney: silinmiş kod önce çalışınca ikinci kod hiç başlamıyor (`jivo_magic_var`); yani ortak kod düzelse bile dil kodları kaldırılmalı. Kullanıcı panelden/destekten çalışan kodu gönderecek; onaysız dokunma. **Karar (kullanıcı, 30.12.2026): şimdilik kalsın; kullanıcı istemeden yeniden sorma.**
 - [ ] GA4 `G-5F4T38S98Z` hem sayfada hem GTM-KP2W6K3 üzerinden yükleniyor: çift sayım olabilir. Kullanıcı GTM etiket listesini gönderecek.
 - [ ] 25 Ocak 2027: gerçek ziyaretçi verisi (28 gün) tamamen yeni siteye geçer; kayma 0,28 düşmüş mü bak (eski slider kayması 0,267 idi). Yüksekse önce yorum kutusuna bak.
 - [ ] 4 Ocak'tan sonra, önizleme ve onayla: 12 CSS dosyasını azaltma, yazı rengi kontrastı, slider noktalarının dokunma alanı.
