@@ -19,8 +19,8 @@ S = json.loads((HERE / "seo-content/sources.json").read_text("utf-8"))
 MON = "January February March April May June July August September October November December".split()
 NICE = f"{int(DAY[8:])} {MON[int(DAY[5:7]) - 1]} {DAY[:4]}"
 DOC = {"mustafa-akca": ("Dr Mustafa Akça", "Aesthetic Dentist"), "mehmet-onur-merey": ("Dr Mehmet Onur Merey", "Oral & Maxillofacial Surgeon")}
-T = {"en": ("Last updated: ", "Medically reviewed by", "Sources and further reading"), "pl": ("Aktualizacja: ", "Sprawdził pod względem medycznym", "Źródła (w języku angielskim)"),
-     "ro": ("Actualizat: ", "Verificat medical de", "Surse (în limba engleză)"), "de": ("Aktualisiert: ", "Medizinisch geprüft von", "Quellen (auf Englisch)")}
+T = {"en": ("Last updated: ", "Medically reviewed by", "Sources and further reading"), "pl": ("Aktualizacja: ", "Weryfikacja medyczna:", "Źródła (w języku angielskim)"),
+     "ro": ("Actualizat: ", "Verificare medicală:", "Surse (în limba engleză)"), "de": ("Aktualisiert: ", "Medizinische Prüfung:", "Quellen (auf Englisch)")}
 TITLE = {"pl": ("Dr", "lekarz dentysta"), "ro": ("Dr.", "medic dentist"), "de": ("Dr.", "Zahnarzt")}
 LD = re.compile(r'(<script[^>]*ld\+json[^>]*>)(.*?)(</script>)', re.S)
 rx = lambda s: r"\s+".join(map(re.escape, s.split()))
@@ -95,7 +95,7 @@ for slug, d in P.items():
             o["citation"] = [{"@type": "CreativeWork", "name": S["sources"][k]["title"], "url": S["sources"][k]["url"]} for k in (d.get("sources") or S["topics"][slug])]
         elif ty == "WebPage" and o.get("@id", "").endswith("#webpage"):
             hit["w"] += 1; o["dateModified"] = DAY
-            if slug in REVIEWED: o["lastReviewed"] = DAY; o["reviewedBy"] = {"@type": "Person", "@id": f"{BASE}{d['doctor']}#person", "name": dn, "jobTitle": dj, "url": BASE + loc[1:]}
+            if slug in REVIEWED: o["lastReviewed"] = d.get("reviewed_on", DAY); o["reviewedBy"] = {"@type": "Person", "@id": f"{BASE}{d['doctor']}#person", "name": dn, "jobTitle": dj, "url": BASE + loc[1:]}
         else: return m[0]
         return m[1] + "\n" + json.dumps(o, ensure_ascii=False, indent=1) + "\n" + m[3]
     t = LD.sub(ld, t); assert hit == {"b": int(lang == "en"), "w": 1}, (slug, hit)

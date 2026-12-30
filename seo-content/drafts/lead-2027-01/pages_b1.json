@@ -115,7 +115,8 @@
    "<strong>C (Grey)",
    "<strong>D (Reddish-Grey)",
    "The B1 tooth shade is acknowledged"
-  ]
+  ],
+  "reviewed_on": "2026-12-30"
  },
  "ro/b1-tooth-shade": {
   "doctor": "mustafa-akca",
@@ -217,7 +218,8 @@
     "menită să confere un aspect și un aspect alb natural",
     "menită să ofere un aspect alb natural"
    ]
-  ]
+  ],
+  "reviewed_on": "2026-12-30"
  },
  "de/b1-tooth-shade": {
   "doctor": "mustafa-akca",
@@ -312,6 +314,7 @@
     "doch es hat sich erwiesen, dass dieser Farbton fast jedem Hauttyp bei Frauen gut steht, wenn er richtig ausgewählt wird",
     "doch er kann zu vielen Hauttönen passen"
    ]
-  ]
+  ],
+  "reviewed_on": "2026-12-30"
  }
 }
