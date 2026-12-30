@@ -250,3 +250,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Bekleyen bilgi: RU Lamine otelli paket fiyatı ve garanti; koordinatör cevap saatleri. "Beni arayın" formu gizlilik metninden sonra.
 - [ ] RO İmplant reklam metninde 300 € geçiyorsa "fără coroană" olduğu belli olsun veya 450 € yapılsın.
 - [x] 30.12.2026: 36 İngilizce sayfada iki kez yazılmış hreflang etiketleri temizlendi (`tools/dedupe_hreflang.py`, 40 etiket, Screaming Frog uyarısı). 4 Ocak sonrası: `pl/our-history` sayfasına H1.
+- [x] 30.12.2026: `vercel.json` içine X-Content-Type-Options, Referrer-Policy ve iki PDF için canonical başlığı eklendi (kullanıcı onayı). CSP ve X-Frame-Options bilerek eklenmedi (JivoChat, reklam ölçümü, Yandex kayıtları).
