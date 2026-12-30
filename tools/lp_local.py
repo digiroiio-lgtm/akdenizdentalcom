@@ -1,8 +1,8 @@
-"""Romanian and Russian ad pages in the shared pattern of lp_unified.py. DRAFT until approved.
+"""Romanian and Russian ad pages in the shared pattern of lp_unified.py..
 python3 tools/lp_local.py extract         live pages -> seo-content/lp_ro_ru.json (texts taken over word for word; once only)
 python3 tools/lp_local.py preview OUT_DIR previews with embedded pictures (form does not send)
 python3 tools/lp_local.py plain OUT_DIR   real pages, outside site/, for tests
-python3 tools/lp_local.py site            writes the six pages (only after approval)"""
+python3 tools/lp_local.py site            writes the six pages"""
 import html, json, pathlib, re, sys
 from urllib.parse import quote
 import lp_unified as U
@@ -45,7 +45,7 @@ CSS = """.hero .co img{width:54px;height:54px;border-radius:50%;object-fit:cover
 def build(d, preview):
     f = d["file"]; l = f[:2]; t = T[l]; code = d["code"]
     abs_ = lambda x: x.replace("../images/", "/images/")
-    wa = lambda place, txt: f'<a class="btn wa" data-wa="{place}" href="{d["wa"]}" target="_blank" rel="noopener">{U.WA}{e(txt)}</a>'
+    wa = lambda place, txt: f'<a class="btn wa" data-wa="{place}" href="{d["wa"]}" target="_blank" rel="noopener"><span>{U.WA}{e(txt)}</span></a>'
     opts = [t["unsure"]] + [o for o in d["opts"] if o != t["unsure"]]  # nobody sends a wrong answer by not choosing
     form = (f'<div class="card" id="quote"><h2>{e(t["h"])}</h2><p>{e(t["sub"])}</p><form id="lp" action="https://submit-form.com/RmAzQtoT" method="post" novalidate>'
       f'<label>{e(t["name"])}<input name="name" autocomplete="given-name" maxlength="60" required></label><label>{e(t["tel"])}<input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="24" placeholder="{t["ph"]}" required></label>'
@@ -65,17 +65,13 @@ def build(d, preview):
     b = (f'<header class="w top"><img src="/images/logo.png" width="363" height="91" alt="Akdeniz Dental Clinic"></header><main>\n<section class="hero"><div class="w"><div><h1>{d["h1"]}</h1><p class="lead">{d["lead"]}</p>'
       f'<div class="co"><img src="/images/{t["photo"]}" width="54" height="54" alt=""><div><b>{d["co"]}</b><span>{d["role"]}</span></div></div><figure>{fig}</figure></div>{form}</div></section>\n'
       f'<div class="trust"><div class="w"><ul>{"".join(f"<li>{e(x)}</li>" for x in t["trust"])}</ul></div></div>\n' + "\n".join(body) + f'\n</main>\n<footer>{d["foot"]}</footer>\n<div class="bar off"><a class="btn" href="#quote">{e(t["bar"])}</a>{wa("bar", "WhatsApp")}</div>')
-    js = U.JS.replace("say('Preview: the form is not sent.')", "say(C.pv)")
-    js = js.replace("var bar=document", "var base=[];document.querySelectorAll('a[data-wa]').forEach(function(a){base.push([a,a.href])});f.teeth.addEventListener('change',function(){base.forEach(function(x){x[0].href=x[1].replace(/%5B(?!.*%5B)/,encodeURIComponent(f.teeth.value+'. ')+'%5B')})});var bar=document")
-    old = "new IntersectionObserver(function(z){bar.classList.toggle('off',z[0].isIntersecting)}).observe(f)"
-    assert old in js  # bar on the first screen too; away while the send button is visible or the form is being filled in
-    js = js.replace(old, "new IntersectionObserver(function(z){seen=z[0].isIntersecting;tg()}).observe(bt);var seen=true,typ=false;function tg(){bar.classList.toggle('off',seen||typ)}f.addEventListener('focusin',function(){typ=true;tg()});new IntersectionObserver(function(z){if(!z[0].isIntersecting){typ=false;tg()}}).observe(f)")
+    js = U.JS
     cfg = dict(page=f, code=code, lang=l, thanks=f"/{l}/thank-you", err=t["err"], cap=t["cap"], fail=t["fail"], preview=preview, **({"pv": t["pv"]} if preview else {}))
     face = lambda n, r: "@font-face{font-family:Mulish;font-weight:200 1000;font-display:swap;src:url(/fonts/google/mulish-normal-%s.woff2) format('woff2');unicode-range:%s}\n" % (n, r)
     latin = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     two = ("cyrillic", "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116") if l == "ru" else ("latin-ext", "U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0")
     css = face("latin", latin) + face(*two) + ("" if l != "ru" else face("latin-ext", "U+0100-02BA")) + U.CSS.split("\n", 1)[1] + CSS
-    tags = U.HEAD_TAGS + """\n<script async src="https://www.googletagmanager.com/gtag/js?id=G-5F4T38S98Z"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5F4T38S98Z');</script>\n<script async src="https://www.terapimedya.com/izle/t.js"></script>\n"""
+    tags = U.HEAD_TAGS + '\n'
     pre = "".join(f'<link rel="preload" as="font" type="font/woff2" href="/fonts/google/mulish-normal-{n}.woff2" crossorigin>\n' for n in ("latin", two[0]))
     s = abs_(f'<!DOCTYPE html>\n<html lang="{l}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex, follow">\n<title>{d["title"]}</title>\n<meta name="description" content="{d["desc"]}">\n<link rel="icon" href="/images/fevicon.png">\n{pre}{"" if preview else tags}<style>{css}</style>\n</head>\n<body>\n{b}\n<script>{js.replace("%CFG%", json.dumps(cfg, ensure_ascii=False))}</script>\n</body>\n</html>\n')
     if preview: s = U.embed(s)
