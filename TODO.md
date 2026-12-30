@@ -286,6 +286,11 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
 - [ ] 4 Ocak trafik karşılaştırması: süre düzeltilen 36 sayfa ayrı tablo (commit `c16e995`, geri alma: revert). IndexNow 30.12'de yeniden çalıştırıldı, başarılı.
 
+## Sıralama çalışması: 5 arama (30.12.2026)
+- [x] YAYINLANDI (`4a410b5`): EN ana sayfa (ifade geri geldi, H2 "Our dental clinic in Antalya"), PL ana sayfa ("Zęby w Turcji, Antalya" bölümü), ro/pret-implant-dentar-turcia (title, H1), ro/dental-implants (H1, açıklama, %95 iddiası çıktı).
+- [ ] Başlangıç (28 gün, 9.12.2026): zęby w turcji antalya 16,96; implant dentar turcia preturi 7,94; dental clinic in antalya 20,88; implant dentar turcia 8,86; antalya dental 26,42. 4 Ocak ilk bakış, asıl karşılaştırma Ocak sonu.
+- [ ] Kullanıcının tablosunun "..." sonrası satırları bekleniyor.
+
 ## Eski yazılardan başvuru sayfası (30.12.2026)
 - [x] YAYINLANDI (30.12.2026, commit `0d83889`, geri alma: revert + yeni dağıtım): inlay-onlay-vs-crown ve veneers-vs-crowns tam düzen; b1-tooth-shade ve emax-veneers-pros-and-cons yalnız kutular. Hekim satırı YOK.
 - [x] YAYINLANDI (30.12.2026, `25cfbde`, yalnız kutu; metin, başlık, tarih aynı): vidasız implant EN-SCR, B1 PL-B1 / RO-B1 / DE-B1. Kayıt `boxes.json`
