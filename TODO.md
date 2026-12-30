@@ -309,3 +309,10 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] B1 ve E-max'ta hekim satırı yeni metinle, metni okuyan hekimin adıyla gelir.
 - [ ] 4 Ocak karşılaştırması: 4 sayfa ayrı tablo; EN-INL, EN-VVC, EN-B1, EN-EMX kodlu mesaj sayısı. Tıklama 2 hafta %20'den fazla düşerse kullanıcıya bildir.
 - [ ] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları
+
+## Reklam sayfaları tek kalıp (30.12.2026, taslak, yayınlanmadı)
+- [x] 8 reklam sayfası ölçüldü ve puanlandı: `seo-content/drafts/lp-2027-01/rapor.html`. Tek kalıp aracı `tools/lp_unified.py` (yalnız önizleme yazar), örnek `seo-content/drafts/lp-2027-01/uk-all-on-6.html`.
+- [ ] GTM-KP2W6K3: WhatsApp dönüşümü (xO4ZCMmclMIYEOihx9Ao) hem gtm.click hem gtm.linkClick ile çalışıyor, tek dokunuş 2 dönüşüm gönderiyor. "Tüm Öğeler" tetikleyicisi çıkarılacak (reklam yöneticisi).
+- [ ] `site/uk/*`: GTM yok, wa.me bağlantısı GTM kuralına uymuyor, teşekkür sayfası yok, gclid forma yazılmıyor. Hiçbir dönüşüm sayılmıyor.
+- [ ] Klinik: £2.920 / £3.350 / £5.600 onayı, All-on-4 iki çene £ fiyatı, video ve fotoğraf izinleri, Elif fotoğrafı.
+- [ ] Onayla: önce 2 UK sayfası yeni kalıba, sonra RO/RU 6 sayfada form yukarı, RU lamine sayfasına form.
