@@ -249,3 +249,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Lead maddeleri (29.12.2026): "telefon fotoğrafı yeter", fiyat altında 3 hazır cevap düğmesi, RO İmplant başlığı 450 € (kaplamalı), hazır mesajda sayfa kodu (RU-IMP, RU-KOR, RU-VIN, RO-IMP, RO-CLI), sonuçların altında ek düğme.
 - [ ] Bekleyen bilgi: RU Lamine otelli paket fiyatı ve garanti; koordinatör cevap saatleri. "Beni arayın" formu gizlilik metninden sonra.
 - [ ] RO İmplant reklam metninde 300 € geçiyorsa "fără coroană" olduğu belli olsun veya 450 € yapılsın.
+- [x] 30.12.2026: 36 İngilizce sayfada iki kez yazılmış hreflang etiketleri temizlendi (`tools/dedupe_hreflang.py`, 40 etiket, Screaming Frog uyarısı). 4 Ocak sonrası: `pl/our-history` sayfasına H1.
