@@ -3,8 +3,8 @@
 
     python3 tools/home_aeo.py <site dir> YYYY-MM-DD
 
-DRAFT, waiting for approval: run it on a copy of site/ for the preview, never on
-site/ itself before the owner has approved the texts. The date must be the day the
+Approved and applied to site/ on 2026-12-30. It refuses to run twice on the same
+pages; for a preview, run it on a copy of site/. The date must be the day the
 texts really go live. Texts: seo-content/drafts/home-aeo/texts.py
 """
 import html

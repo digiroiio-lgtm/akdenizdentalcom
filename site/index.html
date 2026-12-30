@@ -71,122 +71,123 @@
 
 	<script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Dentist",
+   "@id": "https://akdenizdental.com/#clinic",
+   "name": "Antalya Akdeniz Dental Clinic",
+   "alternateName": "Akdeniz Dental Clinic",
+   "url": "https://akdenizdental.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://akdenizdental.com/#logo",
+    "url": "https://akdenizdental.com/images/logo.png",
+    "contentUrl": "https://akdenizdental.com/images/logo.png",
+    "caption": "Akdeniz Dental Clinic"
+   },
+   "image": {
+    "@type": "ImageObject",
+    "@id": "https://akdenizdental.com/#primaryimage",
+    "url": "https://akdenizdental.com/images/gallery/before-after3.webp",
+    "contentUrl": "https://akdenizdental.com/images/gallery/before-after3.webp",
+    "caption": "Dental treatment at Akdeniz Dental Clinic in Antalya"
+   },
+   "description": "Akdeniz Dental is a dental clinic in Antalya, Turkey, providing dental implants, cosmetic dentistry and restorative treatments for international patients.",
+   "telephone": "+90 541 248 35 62",
+   "email": "info@akdenizdental.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok",
+    "addressLocality": "Muratpaşa",
+    "addressRegion": "Antalya",
+    "postalCode": "07100",
+    "addressCountry": "TR"
+   },
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 36.889666919959765,
+    "longitude": 30.722741645473576
+   },
+   "openingHoursSpecification": [
     {
-      "@type": "Dentist",
-      "@id": "https://akdenizdental.com/#clinic",
-      "name": "Antalya Akdeniz Dental Clinic",
-      "alternateName": "Akdeniz Dental Clinic",
-      "url": "https://akdenizdental.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "https://akdenizdental.com/#logo",
-        "url": "https://akdenizdental.com/images/logo.png",
-        "contentUrl": "https://akdenizdental.com/images/logo.png",
-        "caption": "Akdeniz Dental Clinic"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "@id": "https://akdenizdental.com/#primaryimage",
-        "url": "https://akdenizdental.com/images/gallery/before-after3.webp",
-        "contentUrl": "https://akdenizdental.com/images/gallery/before-after3.webp",
-        "caption": "Dental treatment at Akdeniz Dental Clinic in Antalya"
-      },
-      "description": "Akdeniz Dental is a dental clinic in Antalya, Turkey, providing dental implants, cosmetic dentistry and restorative treatments for international patients.",
-      "telephone": "+90 541 248 35 62",
-      "email": "info@akdenizdental.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok",
-        "addressLocality": "Muratpaşa",
-        "addressRegion": "Antalya",
-        "postalCode": "07100",
-        "addressCountry": "TR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 36.889666919959765,
-        "longitude": 30.722741645473576
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "https://schema.org/Monday",
-            "https://schema.org/Tuesday",
-            "https://schema.org/Wednesday",
-            "https://schema.org/Thursday",
-            "https://schema.org/Friday",
-            "https://schema.org/Saturday"
-          ],
-          "opens": "09:00",
-          "closes": "19:00"
-        }
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+90 541 248 35 62",
-        "email": "info@akdenizdental.com",
-        "contactType": "customer service",
-        "availableLanguage": [
-          "English",
-          "Turkish"
-        ]
-      },
-      "sameAs": [
-        "https://www.instagram.com/akdenizdentalclinic/",
-        "https://www.facebook.com/akdenizdentalclinic",
-        "https://www.youtube.com/@AntalyaAkdenizDentalClinic",
-        "https://www.trustpilot.com/review/akdenizdental.com",
-        "https://www.google.com/maps?cid=17203087416811821981"
-      ],
-      "employee": {
-        "@id": "https://akdenizdental.com/mustafa-akca#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://akdenizdental.com/mustafa-akca#person",
-      "name": "Mustafa Akca",
-      "url": "https://akdenizdental.com/mustafa-akca",
-      "jobTitle": [
-        "Aesthetic Dentist",
-        "Clinic Owner"
-      ],
-      "worksFor": {
-        "@id": "https://akdenizdental.com/#clinic"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://akdenizdental.com/#website",
-      "url": "https://akdenizdental.com/",
-      "name": "Akdeniz Dental Clinic",
-      "alternateName": "Antalya Akdeniz Dental Clinic",
-      "publisher": {
-        "@id": "https://akdenizdental.com/#clinic"
-      },
-      "inLanguage": "en-GB"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://akdenizdental.com/#webpage",
-      "url": "https://akdenizdental.com/",
-      "name": "Dental Clinic in Turkey, Dentist in Antalya, Akdeniz Dental",
-      "description": "Akdeniz Dental is a dental clinic in Antalya, Turkey, providing dental implants, cosmetic dentistry and restorative treatments for international patients.",
-      "isPartOf": {
-        "@id": "https://akdenizdental.com/#website"
-      },
-      "about": {
-        "@id": "https://akdenizdental.com/#clinic"
-      },
-      "primaryImageOfPage": {
-        "@id": "https://akdenizdental.com/#primaryimage"
-      },
-      "inLanguage": "en-GB"
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "https://schema.org/Monday",
+      "https://schema.org/Tuesday",
+      "https://schema.org/Wednesday",
+      "https://schema.org/Thursday",
+      "https://schema.org/Friday",
+      "https://schema.org/Saturday"
+     ],
+     "opens": "09:00",
+     "closes": "19:00"
     }
-  ]
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+90 541 248 35 62",
+    "email": "info@akdenizdental.com",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "English",
+     "Turkish"
+    ]
+   },
+   "sameAs": [
+    "https://www.instagram.com/akdenizdentalclinic/",
+    "https://www.facebook.com/akdenizdentalclinic",
+    "https://www.youtube.com/@AntalyaAkdenizDentalClinic",
+    "https://www.trustpilot.com/review/akdenizdental.com",
+    "https://www.google.com/maps?cid=17203087416811821981"
+   ],
+   "employee": {
+    "@id": "https://akdenizdental.com/mustafa-akca#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://akdenizdental.com/mustafa-akca#person",
+   "name": "Mustafa Akca",
+   "url": "https://akdenizdental.com/mustafa-akca",
+   "jobTitle": [
+    "Aesthetic Dentist",
+    "Clinic Owner"
+   ],
+   "worksFor": {
+    "@id": "https://akdenizdental.com/#clinic"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://akdenizdental.com/#website",
+   "url": "https://akdenizdental.com/",
+   "name": "Akdeniz Dental Clinic",
+   "alternateName": "Antalya Akdeniz Dental Clinic",
+   "publisher": {
+    "@id": "https://akdenizdental.com/#clinic"
+   },
+   "inLanguage": "en-GB"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://akdenizdental.com/#webpage",
+   "url": "https://akdenizdental.com/",
+   "name": "Dental Clinic in Turkey, Dentist in Antalya, Akdeniz Dental",
+   "description": "Akdeniz Dental is a dental clinic in Antalya, Turkey, providing dental implants, cosmetic dentistry and restorative treatments for international patients.",
+   "isPartOf": {
+    "@id": "https://akdenizdental.com/#website"
+   },
+   "about": {
+    "@id": "https://akdenizdental.com/#clinic"
+   },
+   "primaryImageOfPage": {
+    "@id": "https://akdenizdental.com/#primaryimage"
+   },
+   "inLanguage": "en-GB",
+   "dateModified": "2026-12-30"
+  }
+ ]
 }
 </script>
 
@@ -298,7 +299,7 @@
    "name": "How do I start dental treatment at Akdeniz Dental in Antalya?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The first step is to send us your photos or X-rays. After that, the process at Akdeniz Dental Clinic in Antalya follows four stages: contact, consultation, travel arrangements and finalising your treatment. Our team guides you through each stage, from your first message to your visit to Turkey."
+    "text": "Send us photos or an X-ray by WhatsApp, email or the contact form. A dentist reviews them and you receive a free written treatment plan with the price. Then we arrange your visit to Antalya. For full-arch implants, plan 3 nights for the first visit and 4 or 5 nights for the second."
    }
   },
   {
@@ -306,7 +307,7 @@
    "name": "What dental treatments does Akdeniz Dental Clinic offer?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Akdeniz Dental Clinic in Antalya, Turkey offers dental implants, All-on-4 and All-on-6 full-arch implants, Hollywood smile design, zirconium crowns and E-max restorations such as veneers and crowns. Each treatment is planned after a correct diagnosis of your oral and dental health."
+    "text": "Akdeniz Dental offers dental implants from €300, All-on-4 from €3,500 and All-on-6 from €4,000 per jaw, zirconia crowns for €150 per tooth and E-max veneers from €225. Smile design, bridges, bone grafts and gum treatment are also available. A dentist recommends a treatment after seeing your X-ray."
    }
   },
   {
@@ -314,7 +315,7 @@
    "name": "Is the consultation at Akdeniz Dental free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, Akdeniz Dental offers a free consultation. You can start by sending your photos or X-rays through the contact form, and our team in Antalya will review them and get back to you about your options."
+    "text": "Yes. The consultation, the X-ray and the 3D scan are free, and so is the written treatment plan. You can send your photos or X-ray before you travel. The final plan is confirmed after the examination in Antalya, because only a 3D scan shows how much bone there is."
    }
   },
   {
@@ -322,7 +323,7 @@
    "name": "Does Akdeniz Dental help with travel arrangements?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, travel arrangements are one of the steps in the Akdeniz Dental treatment process. Patient reviews describe being met at the airport and picked up from and dropped off at their hotel during each visit to Antalya, which helps patients travelling from the UK and Ireland."
+    "text": "Yes. The All-on-4 and All-on-6 packages include airport transfers and a hotel with breakfast. The crown packages include 5 hotel nights and transfers. Flights are not included. Our team arranges the dates with you after you have received your treatment plan."
    }
   },
   {
@@ -330,12 +331,12 @@
    "name": "Does Akdeniz Dental Clinic treat children as well as adults?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes, services at Akdeniz Dental Clinic in Antalya are available for both children and adults. The clinic is an oral and dental health polyclinic with an expert team, modern equipment and strict sterilisation standards, offering patient-centred care for the whole family."
+    "text": "Yes. We treat adults and children at our clinic in Muratpaşa, Antalya, from Monday to Saturday, 9:00 to 19:00. The team of 12 dentists includes an orthodontist, who can check whether a child or an adult needs their teeth straightened."
    }
   }
  ]
 }
-	</script>
+</script>
 	<script type="application/ld+json" id="ad-images">
 {
  "@context": "https://schema.org",
@@ -569,6 +570,22 @@
  ]
 }
 	</script>
+<style>
+.home-step{margin:10px 0 0;font-size:16px;line-height:1.5;text-align:center}
+.home-name{margin:0;font:800 20px/26px Mulish,sans-serif;color:#130947}
+.home-rev{font:700 20px/24px Mulish,sans-serif;color:#130947}
+.home-upd{margin:18px 0 0;font-size:14px}
+.about-section-one .list-group-item{display:flex;align-items:baseline}
+.about-section-one p.h3{color:#130947}
+#guides{padding-bottom:60px}
+.home-guides{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.home-guides a{display:block;height:100%;padding:22px;border:1px solid #d9e2ee;border-radius:12px;background:#fff;color:inherit}
+.home-guides a:hover,.home-guides a:focus-visible{border-color:#1759b0}
+.home-guides h3{font-size:19px;line-height:1.3;margin:0 0 8px}
+.home-guides p{margin:0;font-size:16px;line-height:1.5}
+@media(max-width:1199px){.home-guides{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:575px){.home-guides{grid-template-columns:1fr;gap:12px}.home-guides a{padding:16px 18px}}
+</style>
 </head>
 
 <body>
@@ -866,7 +883,7 @@
 			<section class="section-lgt service-section-one">
 				<div class="container">
 					<div class="pbmit-heading-subheading text-center">
-						<h1 class="pbmit-subtitle">Dental Clinic in Antalya,Turkey</h1>
+						<h1 class="pbmit-subtitle">Dental Clinic in Antalya, Turkey</h1>
 						<p class="h4 pbmit-subtitle">Testimonials</p>
 						<h2 class="pbmit-title">Happy Patients</h2>
 						<div class="pbmit-heading-content">
@@ -1051,7 +1068,7 @@
 						<p class="h4 pbmit-subtitle">SIMPLE PROCESS</p>
 						<h2 class="pbmit-title">How to get a treatment at Akdeniz Dental Clinic</h2>
 						<div class="pbmit-heading-content">
-							<p>Send Your Pictures (or X-Ray)as a First Step of Your Bright New Smile!</p>
+							<p>Send photos or an X-ray. The consultation and your written treatment plan are free.</p>
 						</div>
 					</div>
 					<div class="simple-process-box">
@@ -1067,8 +1084,9 @@
 									</div>
 									<div class="pbmit-ihbox-contents">
 										<div class="pbmit-ihbox-heading">
-											<h2 class="vc_custom_heading">Contact</h2>
+											<h3 class="vc_custom_heading home-name">Contact</h3>
 										</div>
+<p class="home-step">Send your photos or X-ray by WhatsApp, email or the form.</p>
 									</div>
 								</div>
 							</div>
@@ -1083,8 +1101,9 @@
 									</div>
 									<div class="pbmit-ihbox-contents">
 										<div class="pbmit-ihbox-heading">
-											<h2 class="vc_custom_heading">Consultation</h2>
+											<h3 class="vc_custom_heading home-name">Consultation</h3>
 										</div>
+<p class="home-step">A dentist looks at your images. You get a free written plan with the price.</p>
 									</div>
 								</div>
 							</div>
@@ -1099,8 +1118,9 @@
 									</div>
 									<div class="pbmit-ihbox-contents">
 										<div class="pbmit-ihbox-heading">
-											<h2 class="vc_custom_heading">Travel Arrangements </h2>
+											<h3 class="vc_custom_heading home-name">Travel Arrangements</h3>
 										</div>
+<p class="home-step">Full-arch implants need 2 visits: 3 nights, then 4 or 5 nights about 3–4 months later.</p>
 									</div>
 								</div>
 							</div>
@@ -1115,8 +1135,9 @@
 									</div>
 									<div class="pbmit-ihbox-contents">
 										<div class="pbmit-ihbox-heading">
-											<h2 class="vc_custom_heading">Finalizing the Process</h2>
+											<h3 class="vc_custom_heading home-name">Finalizing the Process</h3>
 										</div>
+<p class="home-step">Crowns on natural teeth usually take 1 visit of about 5 nights. Implant teeth are completed on the second visit.</p>
 									</div>
 								</div>
 							</div>
@@ -1265,9 +1286,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														Joanne Hathaway
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															First part of treatment is complete. As someone so
@@ -1294,9 +1315,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														Lajos Jerovszky
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															⭐⭐⭐⭐⭐ Outstanding Experience at Akdeniz Clinic – Highly
@@ -1322,9 +1343,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														Maggie Korniychuk
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															I highly recommend AKdeniz Dental Clinic. From my very first
@@ -1350,9 +1371,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														steve evs
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															Cant recommend this clinic highly enough. 5 star service and
@@ -1378,9 +1399,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														MargaretAllis
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															I honestly couldn’t be happier with my experience getting my
@@ -1409,9 +1430,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														Stephen Frank
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															Very detailed process from the start to…
@@ -1442,9 +1463,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														paulcunliffe
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															My wife Shirley has just completed her treatment and now has
@@ -1472,9 +1493,9 @@
 										<div class="pbminfotech-box-content">
 											<div class="pbminfotech-box-content-inner">
 												<a href="all-on-6">
-													<h3 class="pbmit-service-title">
+													<p class="pbmit-service-title home-rev">
 														Maggie Korniychuk
-													</h3>
+													</p>
 													<div class="pbmit-service-content">
 														<p>
 															I highly recommend AKdeniz Dental…
@@ -1529,46 +1550,41 @@
 					<div class="row align-items-center">
 						<div class="col-md-12 col-lg-6 ">
 							<div class="pbmit-heading-subheading">
-								<h4 class="pbmit-subtitle">Who we are</h4>
+								<p class="h4 pbmit-subtitle">Who we are</p>
 								<h2 class="pbmit-title">AKDENIZ DENTAL CLINIC</h2>
 								<div class="pbmit-heading-content">
-									<p>Oral and Dental Health Polyclinic provides meticulous, safe and quality service
-										with its expert staff and modern technology. Services at the clinic are
-										available for both children and adults.
-
-										With our belief in the importance of correct diagnosis, planning and treatment
-										of oral and dental health, in our clinics, we continue our work with the
-										happiness and pleasure we get from our profession and our dear patients. </p>
+									<p>Akdeniz Dental is a dental clinic in Muratpaşa, Antalya, with 12 dentists and its own dental laboratory. The Turkish Ministry of Health authorised the clinic for international health tourism on 24 February 2026. We treat adults and children from Monday to Saturday, 9:00 to 19:00.</p>
 								</div>
 							</div>
 							<div class="row">
 								<div class="col-md-6">
 									<ul class="list-group list-group-borderless">
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> High-quality service.
+											<i class="fa fa-check"></i> <span><a href="/our-team">12 dentists</a>, including 2 oral and maxillofacial surgeons</span>
 										</li>
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> Experienced staff.
+											<i class="fa fa-check"></i> <span><a href="/akdeniz-dental-lab">Own dental laboratory</a> for crowns and bridges</span>
 										</li>
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> Modern equipment.
+											<i class="fa fa-check"></i> <span><a href="/our-history#authorization">Health tourism authorisation</a> of 24 February 2026</span>
 										</li>
 									</ul>
 								</div>
 								<div class="col-md-6">
 									<ul class="list-group list-group-borderless">
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> Sterilization standards.
+											<i class="fa fa-check"></i> <span>Consultation, X-ray and 3D scan: free</span>
 										</li>
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> Patient-centered care.
+											<i class="fa fa-check"></i> <span>Lifetime guarantee on implants, with a yearly check-up in Antalya</span>
 										</li>
 										<li class="list-group-item">
-											<i class="fa fa-check"></i> Comprehensive treatment.
+											<i class="fa fa-check"></i> <span>Support in 5 languages: English, German, Polish, Romanian, Russian</span>
 										</li>
 									</ul>
 								</div>
 							</div>
+<p class="home-upd">Last updated: <time datetime="2026-12-30">30 December 2026</time> · <a href="/editorial-policy">How we prepare our content</a></p>
 						</div>
 						<div class="col-md-12 col-lg-6">
 							<div class="about-one-img">
@@ -1589,9 +1605,7 @@
 						<p class="h4 pbmit-subtitle">OUR SERVICES</p>
 						<h2 class="pbmit-title">What We Offer for You</h2>
 						<div class="pbmit-heading-content">
-							<p>With our belief in the importance of correct diagnosis, planning and treatment of oral
-								and dental health, we continue our work with the happiness and pleasure we get from our
-								profession and our dear patients in our clinic. </p>
+							<p>Prices are starting prices in euros. You get your exact price in a free written plan after a dentist has seen your X-ray.</p>
 						</div>
 					</div>
 					<div class="swiper-slider" data-arrows-class="team3-arrow" data-autoplay="false" data-dots="true"
@@ -1612,11 +1626,7 @@
 													<a href="dental-implants">DENTAL IMPLANTS</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p>Dental implants are titanium posts surgically placed into the
-														jawbone, serving as artificial tooth roots to support
-														replacement teeth, restoring functionality, aesthetics, and
-														preserving bone health for long-term oral well-being.
-													</p>
+													<p>A titanium post replaces the root of a missing tooth. From €300 per implant; the crown on it costs €150 more. Healing usually takes 3–6 months.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1644,11 +1654,7 @@
 													<a href="all-on-4">ALL ON 4</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p>The All-on-4 treatment is a comprehensive solution for replacing
-														a full arch of missing teeth using four strategically placed
-														implants, providing stability, function, and aesthetics for a
-														confident smile.
-													</p>
+													<p>Four implants carry a fixed bridge for one jaw. From €3,500 for one jaw or €6,000 for both. Treatment takes 2 visits.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1676,11 +1682,7 @@
 													<a href="all-on-6">ALL ON 6</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p>The All-on-6 treatment involves the placement of six implants to
-														support a full arch of teeth, providing enhanced stability,
-														durability, and a natural-looking smile for improved chewing and
-														confidence.
-													</p>
+													<p>Six implants carry a fixed bridge for one jaw. From €4,000 for one jaw or €6,700 for both. Treatment takes 2 visits.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1708,13 +1710,7 @@
 													<a href="hollywood-smile">HOLLYWOOD SMILE DESIGN</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p>A Hollywood smile makeover is a comprehensive cosmetic dental
-														treatment that aims to enhance the appearance of a person's
-														smile. It typically involves procedures like teeth whitening,
-														dental veneers, crowns, orthodontic treatments, gum contouring,
-														and dental implants. The goal is to create a flawless and
-														radiant smile.
-													</p>
+													<p>A plan for the teeth that show when you smile, usually with veneers or crowns. Whitening or gum contouring is added if needed. The number of teeth sets the price.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1742,11 +1738,7 @@
 													<a href="zirconium-crowns">ZIRCONIUM CROWNS</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p> Zirconium crowns are dental restorations made from zirconium
-														oxide ceramic, known for their exceptional strength, durability,
-														and lifelike aesthetics. They offer natural-looking and highly
-														resistant solutions for restoring damaged or discolored teeth.
-													</p>
+													<p>Metal-free crowns for damaged or discoloured teeth. €150 per tooth. Packages of 16, 20 or 24 crowns with 5 hotel nights start at €2,800.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1774,10 +1766,7 @@
 													<a href="e-max">E-Max</a>
 												</h3>
 												<div class="pbmit-service-content">
-													<p>E-Max is a high-quality, all-ceramic dental material known for
-														its exceptional aesthetics, strength, and durability. It is
-														commonly used for veneers, crowns, and other restorations to
-														achieve natural-looking and long-lasting results.</p>
+													<p>A glass-ceramic for thin veneers and crowns on front teeth. From €225 per tooth. Treatment usually takes 5–7 days.</p>
 												</div>
 												<div class="pbmit-service-btn">
 													<div class="vc_btn3-container vc_btn3-inline">
@@ -1803,7 +1792,7 @@
 						<div class="col-md-12 col-lg-6">
 							<div class="appoinment-one-bg">
 								<div class="pbmit-heading-subheading">
-									<h4 class="pbmit-subtitle">GET APPOINTMENT</h4>
+									<p class="h4 pbmit-subtitle">GET APPOINTMENT</p>
 									<h2 class="pbmit-title">Unlock Your Perfect Smile <br> with Expert Dental Care</h2>
 								</div>
 								<form id="contact_form" name="contact_form" class=""
@@ -1908,6 +1897,7 @@
 
 		<!-- footer -->
 				<!-- FAQ (SEO) -->
+		<section class="section-lgt" id="guides"><div class="container"><div class="pbmit-heading-subheading text-center"><h2 class="pbmit-title">Guides Before You Decide</h2><div class="pbmit-heading-content"><p>Prices, visits and questions to ask, explained in detail.</p></div></div><div class="home-guides"><a href="/full-mouth-dental-implants"><h3>Full mouth implants: 4 or 6?</h3><p>Prices from €3,500, what is included and how the 2 visits work.</p></a><a href="/zirconia-crown-packages"><h3>16, 20 or 24 crowns</h3><p>Package prices of €2,800, €3,350 and €3,600 compared.</p></a><a href="/bone-graft-sinus-lift"><h3>Implants with bone loss</h3><p>When a bone graft (€250) or sinus lift (€300) is needed.</p></a><a href="/how-to-choose-a-dental-clinic-in-turkey"><h3>How to choose a clinic</h3><p>10 questions to ask any clinic, with our own answers.</p></a></div></div></section>
 		<section class="section-lgt ad-faq" id="faq">
 			<div class="container">
 				<div class="row"><div class="col-md-12"><div class="pbmit-heading-subheading text-center">
@@ -1920,7 +1910,7 @@
 										<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#adfaq-c0" aria-expanded="true" aria-controls="adfaq-c0">How do I start dental treatment at Akdeniz Dental in Antalya?</button>
 									</h3>
 									<div id="adfaq-c0" class="accordion-collapse collapse show" aria-labelledby="adfaq-h0" data-bs-parent="#adfaq">
-										<div class="accordion-body">The first step is to send us your photos or X-rays. After that, the process at Akdeniz Dental Clinic in Antalya follows four stages: contact, consultation, travel arrangements and finalising your treatment. Our team guides you through each stage, from your first message to your visit to Turkey.</div>
+										<div class="accordion-body">Send us photos or an X-ray by WhatsApp, email or the contact form. A dentist reviews them and you receive a free written treatment plan with the price. Then we arrange your visit to Antalya. For full-arch implants, plan 3 nights for the first visit and 4 or 5 nights for the second.</div>
 									</div>
 								</div>
 								<div class="accordion-item">
@@ -1928,7 +1918,7 @@
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#adfaq-c1" aria-expanded="false" aria-controls="adfaq-c1">What dental treatments does Akdeniz Dental Clinic offer?</button>
 									</h3>
 									<div id="adfaq-c1" class="accordion-collapse collapse" aria-labelledby="adfaq-h1" data-bs-parent="#adfaq">
-										<div class="accordion-body">Akdeniz Dental Clinic in Antalya, Turkey offers dental implants, All-on-4 and All-on-6 full-arch implants, Hollywood smile design, zirconium crowns and E-max restorations such as veneers and crowns. Each treatment is planned after a correct diagnosis of your oral and dental health.</div>
+										<div class="accordion-body">Akdeniz Dental offers dental implants from €300, All-on-4 from €3,500 and All-on-6 from €4,000 per jaw, zirconia crowns for €150 per tooth and E-max veneers from €225. Smile design, bridges, bone grafts and gum treatment are also available. A dentist recommends a treatment after seeing your X-ray.</div>
 									</div>
 								</div>
 								<div class="accordion-item">
@@ -1936,7 +1926,7 @@
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#adfaq-c2" aria-expanded="false" aria-controls="adfaq-c2">Is the consultation at Akdeniz Dental free?</button>
 									</h3>
 									<div id="adfaq-c2" class="accordion-collapse collapse" aria-labelledby="adfaq-h2" data-bs-parent="#adfaq">
-										<div class="accordion-body">Yes, Akdeniz Dental offers a free consultation. You can start by sending your photos or X-rays through the contact form, and our team in Antalya will review them and get back to you about your options.</div>
+										<div class="accordion-body">Yes. The consultation, the X-ray and the 3D scan are free, and so is the written treatment plan. You can send your photos or X-ray before you travel. The final plan is confirmed after the examination in Antalya, because only a 3D scan shows how much bone there is.</div>
 									</div>
 								</div>
 								<div class="accordion-item">
@@ -1944,7 +1934,7 @@
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#adfaq-c3" aria-expanded="false" aria-controls="adfaq-c3">Does Akdeniz Dental help with travel arrangements?</button>
 									</h3>
 									<div id="adfaq-c3" class="accordion-collapse collapse" aria-labelledby="adfaq-h3" data-bs-parent="#adfaq">
-										<div class="accordion-body">Yes, travel arrangements are one of the steps in the Akdeniz Dental treatment process. Patient reviews describe being met at the airport and picked up from and dropped off at their hotel during each visit to Antalya, which helps patients travelling from the UK and Ireland.</div>
+										<div class="accordion-body">Yes. The All-on-4 and All-on-6 packages include airport transfers and a hotel with breakfast. The crown packages include 5 hotel nights and transfers. Flights are not included. Our team arranges the dates with you after you have received your treatment plan.</div>
 									</div>
 								</div>
 								<div class="accordion-item">
@@ -1952,7 +1942,7 @@
 										<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#adfaq-c4" aria-expanded="false" aria-controls="adfaq-c4">Does Akdeniz Dental Clinic treat children as well as adults?</button>
 									</h3>
 									<div id="adfaq-c4" class="accordion-collapse collapse" aria-labelledby="adfaq-h4" data-bs-parent="#adfaq">
-										<div class="accordion-body">Yes, services at Akdeniz Dental Clinic in Antalya are available for both children and adults. The clinic is an oral and dental health polyclinic with an expert team, modern equipment and strict sterilisation standards, offering patient-centred care for the whole family.</div>
+										<div class="accordion-body">Yes. We treat adults and children at our clinic in Muratpaşa, Antalya, from Monday to Saturday, 9:00 to 19:00. The team of 12 dentists includes an orthodontist, who can check whether a child or an adult needs their teeth straightened.</div>
 									</div>
 								</div>
 							</div>

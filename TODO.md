@@ -262,9 +262,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] 25 Ocak 2027: gerçek ziyaretçi verisi (28 gün) tamamen yeni siteye geçer; kayma 0,28 düşmüş mü bak (eski slider kayması 0,267 idi). Yüksekse önce yorum kutusuna bak.
 - [ ] 4 Ocak'tan sonra, önizleme ve onayla: 12 CSS dosyasını azaltma, yazı rengi kontrastı, slider noktalarının dokunma alanı.
 
-## Ana sayfa AEO metinleri: taslak hazır, ONAY BEKLİYOR (30.12.2026)
-- [ ] Taslak: `seo-content/drafts/2027-01-ana-sayfa-aeo-taslagi.html`; metinler `seo-content/drafts/home-aeo/texts.py`; araç `tools/home_aeo.py <site> <yayın günü>` (şimdilik yalnızca kopyada çalıştırıldı, `site/` değişmedi).
-- [ ] Yayın: 4 Ocak karşılaştırmasından sonra, metin onayıyla. Tarih gerçek yayın günü olmalı. Sonra `tools/build_llms.py site` gerekmez (title aynı), site haritası tarihi güncellenir.
+## Ana sayfa AEO metinleri: YAYINDA (30.12.2026, kullanıcı "hemen yayınla" dedi)
+- [x] Taslak: `seo-content/drafts/2027-01-ana-sayfa-aeo-taslagi.html`; metinler `seo-content/drafts/home-aeo/texts.py`; araç `tools/home_aeo.py <site> <yayın günü>`.
+- [x] 30.12.2026 beş ana sayfada yayınlandı. 4 Ocak karşılaştırmasında 5 ana sayfaya ayrı bak: metin, H1 (4 dil) ve ara başlıklar bu tarihte değişti. Trafik düşerse geri dönüş: bu commit'i geri al.
 - [ ] Dr. Merey ve Dr. Akça'dan birer gerçek cümle (hekim adına metin yazılmaz).
 - Bilerek yapılmayan: 2.000 kelime, 75–300 kelimelik bölümler (kullanıcı ana sayfada uzun metin istemiyor; derin içerik Bilgi Merkezi'ne).
 
