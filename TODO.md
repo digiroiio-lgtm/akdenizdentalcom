@@ -32,6 +32,7 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 - [ ] JivoChat, WhatsApp, GA4/GTM, Meta Pixel, Yandex Metrika canlıda çalışıyor mu.
 - [ ] E-posta: Google Workspace yönetim panelinden DKIM anahtarı kontrol edilecek; Squarespace'teki 2 DKIM kaydından fazlası silinecek. DMARC isteğe bağlı eklenebilir.
 - [ ] **04.01.2027** (zamanlanmış hatırlatma): GSC son 7 gün ve 28 gün sayfa verisi → geçiş öncesiyle sayfa sayfa karşılaştırma.
+- [ ] Karşılaştırma aracı hazır: `tools/traffic_compare.py ÖNCE ŞİMDİ ÇIKTI.html`, gruplar `seo-content/change_groups.json`. DİKKAT: 12-13 Kasım 2026'da 1.401 tıklama var (normal gün 44); 31 Ekim-2 Kasım'da da 919. Bu yüzden başlangıç olarak "14 Kasım - 27 Aralık 2026" özel tarih raporu istenir. Sebep bilinmiyor (reklam/bot olabilir; doğrulanmadı).
 - [ ] Eski Plesk sunucusu 1–2 hafta yedek olarak açık kalsın, sonra kapatılsın (eski yöneticiyle).
 
 ### Geri dönüş
@@ -126,7 +127,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] 4 konunun doktoru belli oldu (kullanıcı, 29.12.2026): gum-contouring Akça; kill-tooth-pain, pain-in-cheekbone, sinus-infection Merey. Trafik almayan 16 sayfaya eklendi.
 - [ ] İmza tarihleri gelirse `lastReviewed` eklenir (tarih uydurulmaz).
 - [x] Telefonda yana taşma: trafik almayan 32 sayfa düzeltildi (29.12.2026, kullanıcı onayladı). Yalnızca 480 px altı stil: `<style id="ad-mobile-fit">`. 360 ve 390 px'te taşma 0.
-- [ ] Aynı taşma trafik alan 27 sayfada da var (390 px'te 17; örn. pl/what-are-screwless 101 px, ru/before-after 100 px, dental-implants 32 px). 4 Ocak'tan sonra, onayla.
+- [ ] Telefonda yana taşma, YENİ ölçüm (30.12.2026): 38 sayfa (30'u trafik alan, 8'i almayan). Düzeltme hazır ve kopyada denendi: `tools/mobile_fit.py site`, liste `seo-content/mobile_fit.json`. 320/360/390/430 px'te taşma 0, 1280 px görünümü aynı. Yalnız 480 px altı stil. Yayın 4 Ocak'tan sonra, onayla. Görüntü: `drafts/2027-01-telefon-tasma-once-sonra.png`.
 - [ ] Dış tıbbi kaynak: 131 yazı, trafik almayanlardan başlanır.
 - [ ] Trafik alan sayfalardaki küçük eksikler 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] `tools/phone_name_fixes.py` artık danışman hatlarına dokunmuyor.
@@ -185,7 +186,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Yeni sayfa `/editorial-policy` (5 dil) ve alt bölüm linki: `tools/trust_pages.py`. Yapay zekâ kullanımı açıkça yazıldı.
 - [x] 94 yazıya "Kaynaklar" (14 → 108 / 146): `tools/add_sources.py`, liste `seo-content/sources.json`. Başlık ve özetler aramayla kontrol edildi, makalelerin tamamı okunmadı.
 - [ ] Doktorlar yeni "Kaynaklar" bölümlerine baksın (onaydan sonra eklendi).
-- [ ] Kaynaklarla uyuşmayan cümleler (düzeltme onay bekliyor): `how-long-do-all-on-4-…` "bisfosfonat 3 ay önce bırakılır"; `hydrogen-peroxide-…` evde %3–10 (AB sınırı %6, ilk kullanım hekimde); `does-vaping-…` "dolgular sigara kadar boyanır"; `how-long-does-teeth-whitening-last` 1–2 hafta beyaz diyet; `how-long-do-all-on-4-…` "%40 kemik desteği" ve "%70 kan akışı" kaynaksız.
+- [ ] Hekim soruları (7 cümle): `seo-content/drafts/2027-01-hekim-sorulari.html`. Bisfosfonat ve %6 sınırı daha önce düzeltilmiş. Cevaptan sonra ayrı onayla düzeltilir.
 - [ ] Teyit: makaledeki "Merey S. E." Dr. Selen Elif Merey mi; Dr. Merey uzmanlık belgesi ve tarihi; EN "leading authority" ifadesi.
 - [ ] Kullanıcı: AVESİS (uzmanlık bitişi 2023, fotoğraf), doktorunubil.com, antalyadishekimleri.com, yereldoktorlar.com, LinkedIn.
 - [ ] akdenizdental.pl belge numarası yanlış (`lib/credentials.ts`): doğrusu 2026007015610080000435199.
