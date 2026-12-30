@@ -283,3 +283,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] Klinik: garanti kapsamı ve istisnaları; tek implant üstü kron ömür boyu mu 5 yıl mı (`ro/pret-implant-dentar-turcia` farklı); Hollywood Smile fiyatı
 - [ ] Cevaplardan sonra, ayrı onayla: taslağı `seo-content/llms_summaries.json` üzerine al, `tools/build_llms.py site`; trafik sayfalarındaki süre cümleleri
 - [ ] İngiltere All-on-4 fiyatı iki sayfada farklı (`all-on-4`, `all-on-4-dental-implants-abroad`), kaynak yok
+- [ ] 4 Ocak trafik karşılaştırması: süre düzeltilen 36 sayfa ayrı tablo (commit `c16e995`, geri alma: revert). IndexNow 30.12'de yeniden çalıştırıldı, başarılı.
