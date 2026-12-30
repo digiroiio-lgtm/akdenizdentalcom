@@ -316,3 +316,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 30.12.2026: iki UK sayfası yeni kalıpla yazıldı, sayım açık (`python3 tools/lp_unified.py --site`, kullanıcı onayı, £ fiyatlar onaylı). GTM çift sayımı düzelene kadar WhatsApp burada da 2 kez bildirilir.
 - [ ] Klinik: All-on-4 iki çene £ fiyatı (sayfada "Ask Elif"), video ve fotoğraf izinleri, Elif fotoğrafı.
 - [ ] Onayla: RO/RU 6 sayfada form yukarı, RU lamine sayfasına form.
+- [x] 30.12.2026: 6 RO/RU sayfasının önizlemesi hazır (`tools/lp_local.py`, metinler `seo-content/lp_ro_ru.json`, `seo-content/drafts/lp-2027-01/`). Yayın: `python3 tools/lp_local.py site`, push, dağıtım; ONAY BEKLİYOR. Yayından hemen önce canlı sayfa metni değişmiş mi bak, değiştiyse `extract` yeniden.
+- [ ] Onayla: iki UK sayfasında da alt çubuk ilk ekranda görünsün (RO/RU önizlemesindeki gibi). UK sayfalarında G-5F4T38S98Z ve terapimedya kodu yok, eklenecek mi sor.

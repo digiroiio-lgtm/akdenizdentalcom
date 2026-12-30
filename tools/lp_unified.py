@@ -85,6 +85,13 @@ var sx=q.get('utm_medium')==='pmax'?'-MAX':{cost:'-C',package:'-P',packages:'-P'
 document.querySelectorAll('.film').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&rel=0';i.allow='autoplay; encrypted-media; picture-in-picture';i.allowFullscreen=true;i.title=b.innerText;b.appendChild(i);ev('lp_film',{film:b.dataset.v})})});
 var bar=document.querySelector('.bar');if('IntersectionObserver' in window)new IntersectionObserver(function(z){bar.classList.toggle('off',z[0].isIntersecting)}).observe(f)})();"""
 
+def embed(s):
+    def data(m):
+        f = SITE / m[1].lstrip("/"); t = "font/woff2" if f.suffix == ".woff2" else mimetypes.guess_type(f.name)[0] or "image/webp"
+        return f"data:{t};base64," + base64.b64encode(f.read_bytes()).decode()
+    s = re.sub(r'<link rel="(?:preload|icon)"[^>]*>\n', "", s); s = re.sub(r"(/(?:images|fonts)/[\w./-]+\.(?:webp|png|woff2))", data, s)
+    return s
+
 def build(p, preview=True):
     F = p["form"]; wa = lambda place, cls="btn wa", txt=None: f'<a class="{cls}" data-wa="{place}" href="https://api.whatsapp.com/send/?phone=%2B{p["phone"]}&amp;text={quote(p["wa_msg"] + " [" + p["code"] + "]")}" target="_blank" rel="noopener">{WA}{e(txt or F["alt"])}</a>'
     img = lambda src, w, h, alt, lazy=True: f'<img {"loading=lazy " if lazy else ""}src="/images/{src}" width="{w}" height="{h}" alt="{e(alt)}">'
@@ -113,11 +120,7 @@ def build(p, preview=True):
     css = CSS.replace("%FONT%", "/fonts/google/mulish-normal-latin.woff2")
     s = (f'<!DOCTYPE html>\n<html lang="{p["lang"]}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<meta name="robots" content="noindex, follow">\n<title>{e(p["title"])}</title>\n<meta name="description" content="{e(p["desc"])}">\n<link rel="icon" href="/images/fevicon.png">\n<link rel="preload" as="font" type="font/woff2" href="/fonts/google/mulish-normal-latin.woff2" crossorigin>\n'
          + ("" if preview else HEAD_TAGS + "\n") + f"<style>{css}</style>\n</head>\n<body>\n" + "\n".join(b) + f'\n<script>{JS.replace("%CFG%", json.dumps(cfg, ensure_ascii=False))}</script>\n</body>\n</html>\n')
-    if preview:
-        def data(m):
-            f = SITE / m[1].lstrip("/"); t = "font/woff2" if f.suffix == ".woff2" else mimetypes.guess_type(f.name)[0] or "image/webp"
-            return f"data:{t};base64," + base64.b64encode(f.read_bytes()).decode()
-        s = re.sub(r'<link rel="(?:preload|icon)"[^>]*>\n', "", s); s = re.sub(r"(/(?:images|fonts)/[\w./-]+\.(?:webp|png|woff2))", data, s)
+    if preview: s = embed(s)
     return s
 
 if __name__ == "__main__":
