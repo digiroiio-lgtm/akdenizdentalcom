@@ -34,10 +34,6 @@
    "title": "Dental extractions: post-operative instructions",
    "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/dental-extractions-post-operative-instructions"
   },
-  "wales": {
-   "title": "Problems after a tooth extraction",
-   "url": "https://111.wales.nhs.uk/encyclopaedia/p/article/problemsafteratoothextraction"
-  },
   "dry": {
    "title": "Alveolar Osteitis",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK582137/"
@@ -239,8 +235,7 @@
   ],
   "bad-breath-after-tooth-extraction": [
    "dry",
-   "uclh",
-   "wales"
+   "uclh"
   ],
   "can-i-get-dental-implants-after-having-dentures": [
    "over",
