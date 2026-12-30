@@ -243,6 +243,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## Reklam sayfaları: güven eklemeleri (29.12.2026, yayın: kullanıcı onayı 29.12.2026)
 - [x] 5 lp sayfasına: koordinatör (RU Aliman, RO Sorina), klinik fotoğrafları, Google puanı (5,0 / 1259, 29.12.2026), kendi dilinde Google yorum alıntıları; RU sayfalara ödeme bilgisi.
 - [x] Sorina'nın yeni net fotoğrafı eklendi (kullanıcı gönderdi, 30.12.2026); arkadaki yarım kalan tabela yazısı düz duvar yapıldı, yüze dokunulmadı.
+- [x] RU lamine ve RO klinik reklam sayfalarında hero görseli ana sayfadaki gülüş görseli oldu, öncesi/sonrası hemen altına indi (kullanıcı onayladı, 30.12.2026). Görseldeki kişi hasta diye yazılmaz. Mesaj sayısına göre değerlendirilecek.
 - [ ] Aliman'ın orijinal fotoğrafı ve iki koordinatörün fotoğraf kullanım onayları.
 - [ ] Google puanı elle yazıldı: ayda bir güncelle.
 - [x] Lead maddeleri (29.12.2026): "telefon fotoğrafı yeter", fiyat altında 3 hazır cevap düğmesi, RO İmplant başlığı 450 € (kaplamalı), hazır mesajda sayfa kodu (RU-IMP, RU-KOR, RU-VIN, RO-IMP, RO-CLI), sonuçların altında ek düğme.
