@@ -227,8 +227,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 - Trafik alan 71 adres değişmez. Bundan sonra yeni sayfa adresi baştan kendi dilinde açılır.
 - [x] 128 adres (32 yeni sayfa + 96 çeviri yazı) kendi diline çevrildi, eski adresler 301 ile yönleniyor (kullanıcı onayı, 29.12.2026). Araç: `tools/native_slugs.py`, eşleme `tools/page_lang.py` (slug_of = ortak İngilizce anahtar, native = gerçek adres).
-- [ ] İngilizce adresli 52 eski sayfa: 4 Ocak kontrolünden sonra, tek tek onayla. Trafiği en yüksekler: pl/b1-tooth-shade, pl/what-are-screwless…, ro ve pl/how-long-after…
-- [x] 52 eski sayfa için adres önerileri: `seo-content/drafts/2027-01-eski-sayfa-adresleri.html`, veri `seo-content/url_slugs_native_old_pages.json` (araç bunu kullanmaz, yayında değil). Sıra: 26 (4 Ocak sonrası), 17 (3–4 hafta sonra), 9 değişmesin.
+- [ ] İngilizce adresli 52 sayfa, YENİ denetim (30.12.2026): `seo-content/url-audit-2027-01/` (rapor.html, url_denetimi.csv, yonlendirme_haritasi.csv), araç `tools/url_audit.py`. 21 (1. grup), 12 (2. grup, 3-4 hafta sonra), 14 korunur, 5 ayrı karar. Her grup için ayrı onay şart. 4 Ocak verisi gelince aracı yeni veriyle tekrar çalıştır.
+- Kural: korunan sayfa = yılda en az 50 tıklama veya 5.000 gösterim. "Kayıt yok" sıfır sayılmaz.
+- GEÇERSİZ: `drafts/2027-01-eski-sayfa-adresleri.html` ve `url_slugs_native_old_pages.json` (de ve ro b1-tooth-shade yanlışlıkla "kayıt yok" yazıyordu).
 - [x] Takım sayfası H1: dört dilde "en iyi" ifadesi ve RU yazım hatası düzeltildi (kullanıcı onayı, 29.12.2026).
 - [x] Blog ana sayfası H1 (EN, DE, PL, RO) ve ana sayfa/hakkımızda doktor resmi yazıları (5 dil): "en iyi" kaldırıldı (kullanıcı onayı, 29.12.2026).
 - [x] Eksik dişler yazısı (5 dil): başlık, H1, resim yazısı, kart ve iç linklerde "en iyi" yerine "seçenekler" (kullanıcı onayı, 29.12.2026). İngilizce sayfanın 16 ayda 7 tıklaması var, 4 Ocak kontrolünde bakılacak.
