@@ -259,4 +259,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## Bilgi Merkezi (Knowledge Hub): plan, ONAY BEKLİYOR
 - [x] 30.12.2026: 68 konu, 327 sayfa, 1.662 soru sınıflandırıldı (`seo-content/hub/topics.json`), plan: `seo-content/drafts/2027-01-bilgi-merkezi-plani.html`. Öneri: 1.725 değil 46 yeni sayfa (5 merkez + 41 rehber), eski adresler değişmez.
-- [ ] Kullanıcı planı onaylasın. Onaydan sonra 4 Ocak'a kadar yalnızca taslak; yayın 4 Ocak karşılaştırmasından sonra, grup grup onayla.
+- [x] 30.12.2026: kullanıcı planı onayladı ("Taslaklara başla"). Taslaklar: `seo-content/drafts/2027-01-bilgi-merkezi-taslaklari.html` (merkez sayfası, All-on-4/6, "Turkey teeth", koordinatör mesajı). Kaynak metinler `seo-content/drafts/hub/`; merkez önizlemesi `tools/guide_hub.py <klasör> en|tr` (site/ içine yazmaz).
+- [ ] Kullanıcı: taslak düzeltmeleri; Dr. Merey (All-on-4/6) ve Dr. Akça ("Turkey teeth") okuması; koordinatör soruları; Search Console'da "all on 4 vs all on 6" sorgusunun hangi sayfaya geldiği (ayrı sayfa mı bölüm mü).
+- [ ] Yayın 4 Ocak karşılaştırmasından sonra, grup grup onayla. Yayından önce: iki rehberin 4 dile çevirisi, kapak görselleri, planlanan satırların merkezden çıkarılması.
+- [ ] Çelişki: `all-on-6` (EN) köprü için "12–14 teeth" diyor, onaylı bilgi çene başına 12 kron. Trafik alan sayfa, onayla düzeltilecek.

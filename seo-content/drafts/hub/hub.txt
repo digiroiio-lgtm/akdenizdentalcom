@@ -1,0 +1,89 @@
+@en
+title: Dental Guides: Costs, Implants, Crowns and Safety
+desc: Clear answers before you travel to Antalya for dental treatment: costs, implants, All-on-4, crowns, veneers, safety and aftercare in one place.
+h1: Dental guides: clear answers before you travel
+name: Akdeniz Dental Answers
+intro: Here you find all our dental guides in one place. Start with your question: what it costs, which treatment suits you, how long it takes and what can go wrong.
+start: Start with your treatment
+topics: All guides by topic
+reviewed: How we prepare our content
+cta: Did not find your answer?
+ctatext: Send your question and, if you have one, an X-ray. You receive a free written treatment plan.
+button: Ask our team
+planned: planned
+@tr
+title: Diş rehberleri: fiyatlar, implantlar, kronlar ve güvenlik
+desc: Diş tedavisi için Antalya'ya gelmeden önce net cevaplar: fiyat, implant, All-on-4, kron, kaplama, güvenlik ve bakım tek yerde.
+h1: Diş rehberleri: yola çıkmadan önce net cevaplar
+name: Akdeniz Dental Answers
+intro: Bütün diş rehberlerimiz burada, tek yerde. Sorunuzla başlayın: ne kadar tutar, hangi tedavi size uyar, ne kadar sürer ve ne ters gidebilir.
+start: Tedavinizle başlayın
+topics: Konularına göre bütün rehberler
+reviewed: İçeriklerimizi nasıl hazırlıyoruz
+cta: Cevabınızı bulamadınız mı?
+ctatext: Sorunuzu, varsa röntgeninizi gönderin. Ücretsiz yazılı tedavi planı alırsınız.
+button: Ekibimize sorun
+planned: hazırlanacak
+@pillars
+dental-implants | Dental implants | One or more missing teeth | Diş implantı | Bir veya birkaç eksik diş
+all-on-4 | All-on-4 | A full arch on four implants, from €3,500 | All-on-4 | Dört implantla tam çene, 3.500 €'dan
+all-on-6 | All-on-6 | A full arch on six implants, from €4,000 | All-on-6 | Altı implantla tam çene, 4.000 €'dan
+full-mouth-dental-implants | Full mouth implants | Both arches, from €6,000 | Tam ağız implant | İki çene, 6.000 €'dan
+zirconium-crowns | Zirconia crowns | Broken, worn or heavily filled teeth | Zirkonyum kron | Kırık, aşınmış veya büyük dolgulu dişler
+e-max | E-max veneers | Colour and shape of front teeth | E-max kaplama | Ön dişlerin rengi ve şekli
+@topics
+# Costs and payment | Fiyat ve ödeme
+zirconia-crown-packages | What do 16, 20 or 24 zirconia crowns cost? | 16, 20 veya 24 zirkonyum kron ne kadar?
+dental-finance-turkey | Can I pay monthly? | Aylık ödeyebilir miyim?
++ | Dental implant cost in Turkey | Türkiye'de implant fiyatı
++ | All dental prices in one list | Bütün fiyatlar tek listede
+# Dental implants | Diş implantı
+replace-missing-teeth-antalya-turkey | What are my options for missing teeth? | Eksik dişler için seçeneklerim neler?
+bone-graft-sinus-lift | Do I need a bone graft or sinus lift? | Kemik ekleme veya sinüs lifting gerekir mi?
+can-you-have-dental-implants-with-gum-disease | Can I have implants with gum disease? | Diş eti hastalığında implant olur mu?
+can-i-get-dental-implants-after-having-dentures | Can I have implants after dentures? | Protezden sonra implant olur mu?
+what-are-screwless-dental-implants-screw-implant-or-bonding | What are screwless implants? | Vidasız implant nedir?
+how-long-after-dental-implants-can-i-eat-normally | When can I eat normally after implants? | İmplanttan sonra ne zaman normal yenir?
+dental-implant-removal | Can an implant be removed? | İmplant çıkarılabilir mi?
++ | Osstem, Medentika or Straumann: what is the difference? | Osstem, Medentika, Straumann: fark ne?
+# All-on-4 and All-on-6 | All-on-4 ve All-on-6
+all-on-4-dental-implants-abroad | What should I know about All-on-4 abroad? | Yurt dışında All-on-4 için ne bilmeliyim?
+how-long-do-all-on-4-dental-implants-last | How long does All-on-4 last? | All-on-4 ne kadar dayanır?
+will-all-on-4-dental-implants-look-natural-in-antalya | Will All-on-4 look natural? | All-on-4 doğal görünür mü?
+what-are-the-problems-with-all-on-4-dental-implants | What problems can All-on-4 have? | All-on-4'te hangi sorunlar olabilir?
+all-on-4-aftercare-after-treatment-in-antalya-turkey | How do I care for All-on-4? | All-on-4 bakımı nasıl yapılır?
++ | All-on-4 or All-on-6: which one suits you? | All-on-4 mü All-on-6 mı?
+# Crowns, veneers and bridges | Kron, kaplama ve köprü
+veneers-vs-crowns | Veneer or crown? | Kaplama mı kron mu?
+inlay-onlay-vs-crown | Inlay, onlay or crown? | İnley, onley veya kron?
+emax-veneers-pros-and-cons | What are the pros and cons of E-max? | E-max'ın artıları ve eksileri neler?
+how-long-do-emax-veneers-last | How long do E-max veneers last? | E-max kaplama ne kadar dayanır?
+how-long-do-veneers-last-antalya-turkey | How long do veneers last? | Kaplamalar ne kadar dayanır?
+how-many-times-can-a-crown-be-replaced | How many times can a crown be replaced? | Bir kron kaç kez yenilenebilir?
+dental-bridges | Is a dental bridge right for me? | Köprü bana uygun mu?
+full-mouth-rehabilitation | What is full mouth rehabilitation? | Tam ağız rehabilitasyonu nedir?
+hollywood-smile | What is a Hollywood smile? | Hollywood smile nedir?
+b1-tooth-shade | What is B1 tooth shade? | B1 diş rengi nedir?
++ | E-max or zirconia? | E-max mı zirkonyum mu?
+# Safety and travel | Güven ve seyahat
+how-to-choose-a-dental-clinic-in-turkey | How do I choose a dental clinic in Turkey? | Türkiye'de klinik nasıl seçilir?
+sedation-dentistry | Can I be treated under sedation? | Sedasyonla tedavi olabilir miyim?
+faq | Common questions about dental treatment in Turkey | Türkiye'de diş tedavisi: sık sorulanlar
++ | Turkey teeth: what are the risks? | "Turkey teeth": riskler neler?
++ | What if I have a problem after I return home? | Eve dönünce sorun çıkarsa?
++ | How many days and visits do I need? | Kaç gün ve kaç ziyaret gerekir?
++ | Dental terms in plain words | Diş terimleri sade dille
+# Teeth whitening and colour | Beyazlatma ve diş rengi
+teeth-whitening-turkey-antalya | How does professional whitening work? | Profesyonel beyazlatma nasıl yapılır?
+how-long-does-teeth-whitening-last | How long does whitening last? | Beyazlatma ne kadar kalır?
+hydrogen-peroxide-for-teeth-whitening | Is hydrogen peroxide safe for teeth? | Hidrojen peroksit dişe güvenli mi?
+why-are-my-teeth-yellow-when-i-brush-them-everyday | Why are my teeth yellow? | Dişlerim neden sarı?
+how-to-stop-coffee-staining-teeth | How do I stop coffee stains? | Kahve lekesi nasıl önlenir?
+does-vaping-stain-teeth | Does vaping stain teeth? | Elektronik sigara dişi lekeler mi?
+can-enamel-regrow | Can enamel regrow? | Diş minesi yenilenir mi?
+# Pain, gums and healing | Ağrı, diş eti ve iyileşme
+kill-tooth-pain-nerve-in-3-seconds-permanently | What helps against tooth nerve pain? | Diş siniri ağrısına ne iyi gelir?
+pain-in-cheekbone-and-teeth | Why do my cheekbone and teeth hurt? | Elmacık kemiğim ve dişlerim neden ağrıyor?
+will-a-sinus-infection-cause-a-toothache | Can a sinus infection cause toothache? | Sinüzit diş ağrısı yapar mı?
+bad-breath-after-tooth-extraction | Is bad breath normal after an extraction? | Çekimden sonra ağız kokusu normal mi?
+gum-contouring | What is gum contouring? | Diş eti şekillendirme nedir?
