@@ -380,5 +380,8 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı, 4 Ocak beklenmedi): kaydırıcı dosyaları (rs6, rbtools, rslider 261 sayfa; rs6.css 332 sayfa) kaldırıldı, title-bg.webp önden çağrısı 253 sayfaya eklendi. 332 sayfa telefon ve masaüstünde öğe öğe karşılaştırıldı, fark 0. Geri alma: bu commit'i revert et.
 - NOT: ana sayfa önce-sonra fotoğrafları zaten geç yükleniyor (loading="lazy", 480/640 px); denetimdeki A2-23 kök nedeni yanlıştı, küçültmek netliği düşürür, yapılmadı.
-- [ ] Hız, kalan: fazla GA4 kodu (kullanıcı cevabı), tek CSS dosyası (ayrı test)
+- [x] YAYINLANDI (31.12.2026, kullanıcı onayı): eski GA4 kodu G-5F4T38S98Z 358 sayfadan ve iki reklam sayfası aracından kaldırıldı. Aktif hesap G-NK1EXH5999 (GTM-KP2W6K3 içinden). Ziyaret, WhatsApp, telefon, form ve Google Ads kayıtları 7 sayfada önce/sonra test edildi, aynı. Taksit tıklaması (finance_apply_click) artık G-NK1EXH5999'a gidiyor.
+- [x] Search Console bağlantısı açık: site_url `https://akdenizdental.com/` (sc-domain DEĞİL).
+- [ ] KULLANICI: GA4'te aynı bağlantı hesabına Görüntüleyici izni (mülk listesinde akdenizdental.com yok)
+- [ ] Hız, kalan: tek CSS dosyası (ayrı test)
 - [ ] 4 Ocak sonrası: 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
