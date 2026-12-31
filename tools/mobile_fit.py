@@ -26,7 +26,7 @@ def main(folder, only):
         if m:
             body = re.sub(r"\.pbmit-tbar-title\{[^}]*\}", "", m[1]) if "title_vw" in c else m[1]
             new = css(c)
-            body += "" if new in body else new
+            body = m[1] if new in m[1] else body + new
             s = s[:m.start(1)] + body + s[m.end(1):]
         else:
             i = s.index("</head>"); s = s[:i] + '<style id="ad-mobile-fit">@media(max-width:480px){' + css(c) + "}</style>\n" + s[i:]

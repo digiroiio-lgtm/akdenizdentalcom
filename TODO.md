@@ -127,7 +127,8 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 - [x] 4 konunun doktoru belli oldu (kullanıcı, 29.12.2026): gum-contouring Akça; kill-tooth-pain, pain-in-cheekbone, sinus-infection Merey. Trafik almayan 16 sayfaya eklendi.
 - [ ] İmza tarihleri gelirse `lastReviewed` eklenir (tarih uydurulmaz).
 - [x] Telefonda yana taşma: trafik almayan 32 sayfa düzeltildi (29.12.2026, kullanıcı onayladı). Yalnızca 480 px altı stil: `<style id="ad-mobile-fit">`. 360 ve 390 px'te taşma 0.
-- [ ] Telefonda yana taşma, YENİ ölçüm (30.12.2026): 38 sayfa (30'u trafik alan, 8'i almayan). Düzeltme hazır ve kopyada denendi: `tools/mobile_fit.py site`, liste `seo-content/mobile_fit.json`. 320/360/390/430 px'te taşma 0, 1280 px görünümü aynı. Yalnız 480 px altı stil. Yayın 4 Ocak'tan sonra, onayla. Görüntü: `drafts/2027-01-telefon-tasma-once-sonra.png`.
+- [x] Telefonda yana taşma: 37 sayfa düzeltildi (31.12.2026, kullanıcı onayı; `tools/mobile_fit.py site`, liste `seo-content/mobile_fit.json`). 320/360/390/430 px'te taşma 0, bilgisayar görünümü aynı. pl/usuwanie-implantow-zebowych yeni kısa H1 ile kendiliğinden düzeldi.
+- [ ] Düşük öncelik: 56 sayfa yalnız 320 px'lik çok eski telefonlarda 1-40 px taşıyor (daha çok hekim sayfaları ve RU/DE yazıları).
 - [ ] Dış tıbbi kaynak: 131 yazı, trafik almayanlardan başlanır.
 - [ ] Trafik alan sayfalardaki küçük eksikler 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] `tools/phone_name_fixes.py` artık danışman hatlarına dokunmuyor.
