@@ -361,4 +361,4 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] İspanyolca 6 sayfa ve menülere ES 31.12.2026'da yayın onayı aldı ("Okundu yayınla")
 - [ ] İspanyolca: 90 gün sonra tıklama ve ES- kodlu mesajlar
 - [x] 5 ana sayfada telefon menüsünün üstüne binen üst görsel yazısı düzeltildi; PT ve ES WhatsApp mesajlarına "ne göndermem gerekiyor?" sorusu eklendi (31.12.2026, onaylı)
-- [ ] Telefonda dil düğmesi 56 sayfada gizli (38 İngilizce + NL, PT, ES 18); diğer 295 sayfada var. Düzeltme denendi: `python3 tools/phone_lang_button.py site`; yayın onayı bekliyor. Önizleme: `seo-content/drafts/2027-01-telefon-dil-menusu.png`
+- [x] Telefonda dil düğmesi 56 sayfada görünür yapıldı (31.12.2026, onaylı); araç: `tools/phone_lang_button.py`
