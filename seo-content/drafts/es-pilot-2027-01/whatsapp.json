@@ -1,8 +1,8 @@
 {"coordinator": "Thuani", "phone": "905016920749", "reply_language": "es",
  "messages": {
-  "es": "Hola{name}, me gustaría recibir un plan de tratamiento gratis y un precio. (ES-HOME)",
-  "es/implantes-dentales-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para implantes. (ES-IMP)",
-  "es/all-on-4-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para All-on-4 o All-on-6. (ES-A4)",
-  "es/coronas-zirconio-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para coronas o carillas. (ES-ZIR)",
-  "es/precios-dentista-turquia": "Hola{name}, me gustaría saber cuánto cuesta mi tratamiento. (ES-PRECIO)",
-  "es/dentista-vacaciones-antalya": "Hola{name}, me gustaría combinar el tratamiento con unas vacaciones en Antalya. (ES-VAC)"}}
+  "es": "Hola{name}, me gustaría recibir un plan de tratamiento gratis y un precio. ¿Qué necesitas que te envíe? (ES-HOME)",
+  "es/implantes-dentales-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para implantes. ¿Qué necesitas que te envíe? (ES-IMP)",
+  "es/all-on-4-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para All-on-4 o All-on-6. ¿Qué necesitas que te envíe? (ES-A4)",
+  "es/coronas-zirconio-turquia": "Hola{name}, me gustaría recibir un plan de tratamiento y un precio para coronas o carillas. ¿Qué necesitas que te envíe? (ES-ZIR)",
+  "es/precios-dentista-turquia": "Hola{name}, me gustaría saber cuánto cuesta mi tratamiento. ¿Qué necesitas que te envíe? (ES-PRECIO)",
+  "es/dentista-vacaciones-antalya": "Hola{name}, me gustaría combinar el tratamiento con unas vacaciones en Antalya. ¿Qué necesitas que te envíe? (ES-VAC)"}}
