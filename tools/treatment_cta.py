@@ -13,6 +13,7 @@ CFG = json.loads((ROOT / "seo-content/treatment_cta.json").read_text("utf-8"))
 A, Z = "<!-- cta:start -->", "<!-- cta:end -->"
 IMG = A + "<style>.pbmit-service-single>img{height:auto}</style>" + Z + "\n"  # the top picture was stretched (3.5x on phones)
 RO = ["dental-implants", "all-on-4", "all-on-6", "zirconium-crowns", "e-max", "hollywood-smile"]  # box exists, picture fix only
+MORE = [f"{l}/{p}" for l in ("pl", "ro", "de") for p in ("b1-tooth-shade", "dental-implant-removal", "all-on-4-dental-implants-abroad")]  # picture fix only
 FAQ = '<section class="section-lgt ad-faq" id="faq">'
 
 def box(L, p):
@@ -42,7 +43,7 @@ if __name__ == "__main__":
         for slug, p in L["pages"].items():
             f = pathlib.Path(sys.argv[1]) / ((slug if lang == "en" else f"{lang}/{native(lang, slug)}") + ".html")
             f.write_bytes(apply(f.read_bytes().decode("utf-8"), lang, box(L, p)).encode("utf-8")); n += 1
-    for slug in RO:
-        f = pathlib.Path(sys.argv[1]) / f"ro/{native('ro', slug)}.html"
+    for x in [f"ro/{s}" for s in RO] + MORE:
+        lang, slug = x.split("/"); f = pathlib.Path(sys.argv[1]) / f"{lang}/{native(lang, slug)}.html"
         t = f.read_bytes().decode("utf-8").replace(IMG, ""); f.write_bytes(t.replace("</head>", IMG + "</head>", 1).encode("utf-8")); n += 1
     print("pages:", n)

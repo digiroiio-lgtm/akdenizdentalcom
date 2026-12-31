@@ -246,7 +246,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Romence fiyat ve WhatsApp kutuları (`tools/ro_cta.py`): 38 sayfada yayında (kullanıcı onayı, 29.12.2026). Kaldırmak için ro-cta işaretleri arasını silmek yeter. 4 Ocak kontrolünde 7 trafikli sayfaya bakılacak. PR 2 artık gereksiz.
 - [x] EN/DE/PL/RU 24 tedavi sayfasına fiyat ve WhatsApp kutusu (31.12.2026, kullanıcı onayı; `tools/treatment_cta.py site`, metinler `seo-content/treatment_cta.json`). Her mesajda sayfa kodu var (ör. DE-A4). Üst resmin telefonda uzaması bu 24 sayfada ve Romence 6 sayfada düzeltildi. Kaldırmak için `cta:start`–`cta:end` işaretleri arası silinir.
 - [ ] Hollywood Smile sayfalarının metnindeki 2.500–4.800 € aralığını klinik doğrulayacak; kutuya yazılmadı.
-- [ ] Üst resmi telefonda uzayan diğer sayfalar: pl/ro/de b1-tooth-shade, pl/usuwanie-implantow-zebowych, ro/indepartare-implant-dentar, de/dental-implant-removal, de/all-on-4-dental-implants-abroad (pl ve ro sürümü ölçülemedi).
+- [x] Resmi telefonda uzayan diğer 9 sayfa da düzeltildi (31.12.2026, kullanıcı onayı): PL/RO/DE b1-tooth-shade, implant çıkarma, all-on-4-dental-implants-abroad. Aynı araç: `tools/treatment_cta.py site`.
 
 ## Reklam sayfaları: güven eklemeleri (29.12.2026, yayın: kullanıcı onayı 29.12.2026)
 - [x] 5 lp sayfasına: koordinatör (RU Aliman, RO Sorina), klinik fotoğrafları, Google puanı (5,0 / 1259, 29.12.2026), kendi dilinde Google yorum alıntıları; RU sayfalara ödeme bilgisi.
