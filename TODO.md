@@ -334,5 +334,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] de/zirconium-crowns → `Zirkonkrone in Antalya, Türkei: Kosten ab 150 €`
 - Önce (3 ay, 9 Aralık'a kadar): 27.488 gösterim, 299 tıklama, %1,09. 3–4 hafta sonra bak; tıklama 2 hafta %20'den fazla düşerse onayla geri al.
 - [ ] 2. grup, ilk grubun sonucundan sonra: pain-in-cheekbone-and-teeth → `Pain in Cheekbone and Teeth: Causes, When to See a Dentist`; bad-breath-after-tooth-extraction → `Bad Breath After Tooth Extraction: Causes, How Long It Lasts`; de/b1-tooth-shade (B1 çalışmasıyla) → `B1 Zahnfarbe: Unterschied zu A1 und A2 auf der VITA-Skala`
-- [ ] Ayrı karar: zirconium-crowns başlığındaki "Save-up-to %70" iddiası (188 tıklama / 3 ay).
+- [x] zirconium-crowns → `Zirconium Crown Antalya, Turkey: Cost from €150 | Dental Clinic` (31.12.2026, kullanıcı onayı). Eski: `Zirconium Crown Antalya, Save-up-to %70 Dental Clinic Turkey` (188 tıklama / 3 ay). 4 Ocak'ta ayrı bak.
 - veneers-vs-crowns ve inlay-onlay-vs-crown başlıklarına dokunma: içerik 30.12'de yenilendi, gösterimin %35–51'i yapay zekâ cevabı.
