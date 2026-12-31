@@ -117,7 +117,7 @@ def build(p, preview=True):
      sec('"" style="padding-top:0"', p["clinic_h"], f'<div class="clin">{img("homepage-1/portfolio/clinic-1.webp", 770, 770, "Waiting area")}{img("homepage-1/portfolio/clinic-5-480.webp", 480, 480, "Reception")}{img("homepage-1/portfolio/clinic-3-480.webp", 480, 480, "Entrance")}</div>'),
      sec('"faq" style="padding-top:0"', p["faq_h"], "".join(f"<details><summary>{e(a)}</summary><p>{e(t)}</p></details>" for a, t in p["faq"])),
      f'<section class="end"><div class="w"><h2>{e(p["end_h"])}</h2><p>{e(p["end"])}</p><a class="btn" href="#quote">{e(F["btn"])}</a></div></section></main>',
-     f'<footer><div class="w">{img("health-tourism-authorization-2026-small.webp", 320, 237, p["cert"])}<div><b>Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği</b><br>{e(p["cert"])}<br>Çaybaşı Mah. 1358 Sok. Premier Plaza B Blok Kat:1, Antalya<br><a href="{p["home"]}">{e(p["site"])}</a></div></div></footer>',
+     f'<footer><div class="w">{img("health-tourism-authorization-2026-small.webp", 320, 237, p["cert"])}<div><b>Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği</b><br>{e(p["cert"])}<br>Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok, 07100 Muratpaşa/Antalya<br><a href="{p["home"]}">{e(p["site"])}</a></div></div></footer>',
      f'<div class="bar off"><a class="btn" href="#quote">{e(p["bar"][0])}</a>{wa("bar", txt=p["bar"][1])}</div>']
     cfg = dict(page=p["file"], code=p["code"], lang=p["lang"][:2], thanks="/thank-you", err=F["err"], cap=F["cap"], fail=F["fail"], preview=preview, **({"pv": "Preview: the form is not sent."} if preview else {}))
     css = CSS.replace("%FONT%", "/fonts/google/mulish-normal-latin.woff2")

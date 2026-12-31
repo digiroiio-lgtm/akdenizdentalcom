@@ -10,14 +10,14 @@ RU = dict(lang='ru', phone='905549874049', cta='Моя цена в WhatsApp', ct
  price_note='Точную сумму вы видите в письменном плане до начала лечения.',
  rev_h='Что говорят пациенты', rev_note='Отрывки, перевод с английского.', rev_link=('Отзывы на Google', 'https://www.google.com/maps?cid=17203087416811821981'),
  faq_h='Что спрашивают чаще всего', end_h='Узнайте цену для своих зубов', end='Одно сообщение и снимок. Без обязательств.',
- cert='Разрешение Минздрава Турции на международный медицинский туризм', clinic='Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği', addr='Çaybaşı Mah. 1358 Sok. Premier Plaza B Blok Kat:1, Antalya')
+ cert='Разрешение Минздрава Турции на международный медицинский туризм', clinic='Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği', addr='Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok, 07100 Muratpaşa/Antalya')
 RO = dict(lang='ro', phone='905412483530', cta='Prețul meu pe WhatsApp', cta_short='Prețul meu pe WhatsApp',
  inc_h='Inclus în preț', exc_h='Se plătește separat', step_h='Cum decurge tratamentul', price_h='Cât costă',
  res_h='Rezultatele pacienților noștri', hero_alt='Pacient Akdeniz Dental înainte și după tratament', hero_cap='Pacient al clinicii noastre. Fiecare tratament a fost diferit.',
  price_note='Suma exactă o vedeți în planul scris, înainte de începerea tratamentului.', res_note='Fiecare pacient a avut un tratament diferit. Rezultatul dumneavoastră depinde de starea dinților și a osului.',
  rev_h='Ce spun pacienții', rev_note='Fragmente, traduse din engleză.', rev_link=('Recenzii pe Google', 'https://www.google.com/maps?cid=17203087416811821981'),
  faq_h='Întrebări frecvente', end_h='Aflați prețul pentru dinții dumneavoastră', end='Un mesaj și o radiografie. Fără obligații.',
- cert='Autorizație de turism medical internațional de la Ministerul Sănătății din Turcia', clinic='Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği', addr='Çaybaşı Mah. 1358 Sok. Premier Plaza B Blok Kat:1, Antalya')
+ cert='Autorizație de turism medical internațional de la Ministerul Sănătății din Turcia', clinic='Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği', addr='Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok, 07100 Muratpaşa/Antalya')
 G = '../images/gallery/before-after'
 gal = lambda *n: [(f'{G}{i}-480.webp', 480, 480) for i in n]
 EMAX = [(f'../images/emax-veneers-before-after-{i}-600.webp', 1080, h) for i, h in ((1, 814), (2, 800), (3, 808))]
