@@ -378,4 +378,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): A2-03 gizli hekim kaydı 5 sayfadan silindi (şemada 111 = görünen 111); A2-21 Meta pikseli eşitlendi; A2-19 ru/faq ve de/faq sorusu düzeltildi
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): pl/faq sorusu ve cevabı Lehçe konuşan hastaya göre; ro/faq cevabı düzeltildi
 - [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
-- [ ] 4 Ocak sonrası: rs6/rbtools/rslider 261 sayfadan kaldır (kopyada test edildi, fark 0); title-bg.webp preload DE/PL/RO/RU (248 sayfa); 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
+- [x] YAYINLANDI (31.12.2026, kullanıcı onayı, 4 Ocak beklenmedi): kaydırıcı dosyaları (rs6, rbtools, rslider 261 sayfa; rs6.css 332 sayfa) kaldırıldı, title-bg.webp önden çağrısı 253 sayfaya eklendi. 332 sayfa telefon ve masaüstünde öğe öğe karşılaştırıldı, fark 0. Geri alma: bu commit'i revert et.
+- NOT: ana sayfa önce-sonra fotoğrafları zaten geç yükleniyor (loading="lazy", 480/640 px); denetimdeki A2-23 kök nedeni yanlıştı, küçültmek netliği düşürür, yapılmadı.
+- [ ] Hız, kalan: fazla GA4 kodu (kullanıcı cevabı), tek CSS dosyası (ayrı test)
+- [ ] 4 Ocak sonrası: 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
