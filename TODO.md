@@ -402,6 +402,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## 35 başlık ve H1 metni (kullanıcı onayladı, 31.12.2026)
 - [x] Metinler `seo-content/titles_2027-01.json`, araç `tools/apply_titles.py`. Kopyada denendi: 24 + 4 sayfa, 84 ekran denemesinde sorun 0. SİTEDE YAYINLANMADI.
+- [x] Dil okuması: koordinatörler (Joanna, Dilek, Sorina, Aliman) okudu, düzeltme yok (kullanıcı bildirdi, 31.12.2026). Bekletilecek satır yok.
 - [ ] 4 Ocak trafik kontrolü iyiyse (yeniden onay GEREKMEZ) 31 metin: `python3 tools/apply_titles.py site jan4`, `python3 tools/build_llms.py site`, `python3 tools/sitemap_lastmod.py site 2027-01-03 --write` (commit'ten sonra), `seo-content/change_groups.json` içine grup, main kontrolü, dağıtım, PR.
 - [ ] 29 Ocak: kalan 4 H1 (`jan29`: de/all-on-4, pl/all-on-4, pl/all-on-6, pl/zirconium-crowns), aynı adımlar.
 - Durdurma: 28 Aralık sonrası günlük tıklama 17–27 Aralık ortalamasının (21,2) %20'den fazla altındaysa; koordinatör düzeltme isterse o satır bekler; hedef sayfa değiştiyse araç zaten yazmaz.
