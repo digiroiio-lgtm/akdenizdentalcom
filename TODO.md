@@ -345,3 +345,9 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## Lehçe ana sayfaya Lehçe yorumlar (31.12.2026)
 - [x] `site/pl/index.html` yorum bölümünün başına 4 Lehçe Google yorum alıntısı (Janusz Czyz, Monika Zadrozna, Rafał Kłaptocz, Weronika Pallach; Google profilinden birebir). İngilizce yorumlar arkasında duruyor. Kullanıcı onayı. Geri alma: bu commit'i revert + yeni dağıtım. 4 Ocak karşılaştırmasında pl ana sayfada bu tarihi not et.
+
+## Yeni dil pilotu (31.12.2026)
+- Karar: önce Felemenkçe (6 sayfa), sonuç iyi çıkarsa Fransızca (6 sayfa). Ülkeye özel sigorta/vergi rehberleri iptal.
+- [x] Felemenkçe 6 sayfanın taslağı: `seo-content/drafts/2027-01-felemenkce-pilot.html` (yayında değil)
+- [ ] Yayından önce: ana dili Felemenkçe okuyucu, hekim onayı, WhatsApp'ta yanıt verecek kişi, NZa 2027 rakamlarını resmî belgeyle karşılaştırma, kullanıcı onayı (4 Ocak trafik kontrolünden sonra)
+- [ ] Yayından 90 gün sonra: tıklama ve NL- kodlu WhatsApp mesajları; büyüt / durdur kararı
