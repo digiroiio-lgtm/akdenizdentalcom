@@ -385,7 +385,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Search Console bağlantısı açık: site_url `https://akdenizdental.com/` (sc-domain DEĞİL).
 - [ ] KULLANICI: GA4'te aynı bağlantı hesabına Görüntüleyici izni (mülk listesinde akdenizdental.com yok)
 - [ ] Hız, kalan: tek CSS dosyası (ayrı test)
-- [ ] 4 Ocak sonrası: 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
+- [ ] 4 Ocak sonrası: All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
 
 ## Search Console ilk okuma (31.12.2026, veri 29 Aralık'a kadar)
 - Günlük ortalama tık / gösterim / sıra: 1–16 Ara 43,4 / 7.780 / 9,1; 17–27 Ara 21,2 / 4.769 / 12,6; 28–29 Ara (yeni site) 26,5 / 4.618 / 11,7. Geçen yıl aynı dönem: 68,1 / 8.422, sonra 42,2 / 7.378.
@@ -399,3 +399,10 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] YAYINLANDI (kullanıcı onayı): EN, DE, PL, RU altışar sayfa ve ro/pachete-coroane-zirconiu. Metinler `seo-content/treatment_cta.json`, araç `tools/treatment_cta.py`. Yalnız kutu; metin, başlık, H1, H2 ve tarih aynı. Kutudaki her fiyat aynı sayfada da yazıyor.
 - WhatsApp kodları: FULL (tam çene implant), REHAB (rehabilitasyon), SED (sedasyon), BRI (köprü), BONE (kemik/sinüs), PAK (kron paketi); önünde dil: EN-, DE-, PL-, RU-, RO-PAK.
 - /dental-finance-turkey BİLEREK dışarıda: fiyatı yok, teklif formu var, yapay zekâ atıfı alıyor. Denetimdeki "26" sayısı bu sayfayı yanlışlıkla tedavi sayfası saymıştı.
+
+## 35 başlık ve H1 metni (kullanıcı onayladı, 31.12.2026)
+- [x] Metinler `seo-content/titles_2027-01.json`, araç `tools/apply_titles.py`. Kopyada denendi: 24 + 4 sayfa, 84 ekran denemesinde sorun 0. SİTEDE YAYINLANMADI.
+- [ ] 4 Ocak trafik kontrolü iyiyse (yeniden onay GEREKMEZ) 31 metin: `python3 tools/apply_titles.py site jan4`, `python3 tools/build_llms.py site`, `python3 tools/sitemap_lastmod.py site 2027-01-03 --write` (commit'ten sonra), `seo-content/change_groups.json` içine grup, main kontrolü, dağıtım, PR.
+- [ ] 29 Ocak: kalan 4 H1 (`jan29`: de/all-on-4, pl/all-on-4, pl/all-on-6, pl/zirconium-crowns), aynı adımlar.
+- Durdurma: 28 Aralık sonrası günlük tıklama 17–27 Aralık ortalamasının (21,2) %20'den fazla altındaysa; koordinatör düzeltme isterse o satır bekler; hedef sayfa değiştiyse araç zaten yazmaz.
+- Listede yok, ileride: how-many-times-can-a-crown-be-replaced Google başlığında boşluk eksik ("replaced?| Akdeniz").
