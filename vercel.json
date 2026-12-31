@@ -6,6 +6,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/pt/index",
+      "destination": "/pt",
+      "permanent": true
+    },
+    {
       "source": "/nl/index",
       "destination": "/nl",
       "permanent": true

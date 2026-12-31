@@ -78,7 +78,7 @@ def page(slug, m, body, faq):
     p = one(p, r'https://api\.whatsapp\.com/send/\?phone=%2B905412483562[^"]*', wa(slug))
     p = one(p, r'<img height="27" src="images/flag-uk\.png"[^>]*>\s*<div class="ps-2">\s*<div class="fs-sm dropdown-toggle">EN</div>\s*</div>', f'<img height="27" src="images/flag-{L}.png" width="27" alt="{_("Nederlandse vlag")}"><div class="ps-2"><div class="fs-sm dropdown-toggle">{C["code"]}</div></div>')
     langs = "".join(f'<a href="{l}" class="dropdown-item" hreflang="{c}"><img height="27" src="images/flag-{f}.png" width="27" alt="{_(n)}"> {k} </a>\n'
-                    for l, c, f, k, n in (("/", "en", "uk", "EN", "Engels"), ("/de", "de", "de", "DE", "Duits"), ("/pl", "pl", "pl", "PL", "Pools"), ("/ro", "ro", "ro", "RO", "Roemeens"), ("/ru", "ru", "ru", "RU", "Russisch")))
+                    for l, c, f, k, n in (("/", "en", "uk", "EN", "Engels"), ("/de", "de", "de", "DE", "Duits"), ("/pl", "pl", "pl", "PL", "Pools"), ("/ro", "ro", "ro", "RO", "Roemeens"), ("/ru", "ru", "ru", "RU", "Russisch"), ("/nl", "nl", "nl", "NL", "Nederlands"), ("/pt", "pt", "pt", "PT", "Portugees")) if c != L)
     p = one(p, r'(?<=<div class="dropdown-menu dropdown-menu-end my-1">).*?(?=</div>)', "\n" + langs)
     p = every(p, 'pbmit-right-side d-none d-xl-block', 'pbmit-right-side d-none d-xl-flex align-items-center')
     p = every(p, "Mon to Sat 9:00am to 7:00pm", _("Ma t/m za 9.00–19.00 uur")); p = every(p, "Open navigation menu", _("Menu openen"))

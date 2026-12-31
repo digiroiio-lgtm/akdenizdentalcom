@@ -85,10 +85,11 @@ for lang, name in LANGS:
         out.append(f"### {h_a}")
         out += [item(r, lang) for r in arts]
     out.append("")
+PILOT_NAME = {"nl": "Nederlands", "pt": "Português"}
 for lang in PILOT:  # small language pilots: one short list, home page first
     own = sorted((r for r in pages if content_lang(r) == lang), key=lambda r: (not r.endswith("/index"), r))
-    if own: out += [f"## Nederlands ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)})" for r in own] + [""]
-out += ["## Optional", f"- [Sitemap index]({BASE}/sitemap.xml)"] + [f"- [Sitemap {n}]({BASE}/sitemap-{l}.xml)" for l, n in LANGS + [("nl", "Nederlands")]] + [""]
+    if own: out += [f"## {PILOT_NAME[lang]} ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)})" for r in own] + [""]
+out += ["## Optional", f"- [Sitemap index]({BASE}/sitemap.xml)"] + [f"- [Sitemap {n}]({BASE}/sitemap-{l}.xml)" for l, n in LANGS + list(PILOT_NAME.items())] + [""]
 unused = [k for l, d in DATA["pages"].items() for k, v in d.items() if (l, v) not in used]
 if errors or unused:
     for e in errors: print("NOT ON PAGE:", *e)

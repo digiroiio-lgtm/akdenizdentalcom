@@ -400,6 +400,14 @@
 - [Tandimplantaten in Turkije: prijzen en behandeling in Antalya](https://akdenizdental.com/nl/tandimplantaten-turkije)
 - [Zirkonia kronen en facings in Turkije: een nieuwe glimlach in Antalya](https://akdenizdental.com/nl/zirkonia-kronen-turkije)
 
+## Português (https://akdenizdental.com/pt)
+- [Dentista em Antalya: tratamento e férias numa só viagem](https://akdenizdental.com/pt)
+- [All-on-4 e All-on-6 na Turquia: dentes fixos em todo o maxilar](https://akdenizdental.com/pt/all-on-4-turquia)
+- [Coroas de zircónia e facetas na Turquia: um novo sorriso em Antalya](https://akdenizdental.com/pt/coroas-zirconia-turquia)
+- [Dentista e férias em Antalya: como combinar os dois](https://akdenizdental.com/pt/dentista-ferias-antalya)
+- [Implantes dentários na Turquia: preços e tratamento em Antalya](https://akdenizdental.com/pt/implantes-dentarios-turquia)
+- [Dentista na Turquia: preços 2027 e comparação com Portugal](https://akdenizdental.com/pt/precos-dentista-turquia)
+
 ## Optional
 - [Sitemap index](https://akdenizdental.com/sitemap.xml)
 - [Sitemap English](https://akdenizdental.com/sitemap-en.xml)
@@ -408,3 +416,4 @@
 - [Sitemap Română](https://akdenizdental.com/sitemap-ro.xml)
 - [Sitemap Русский](https://akdenizdental.com/sitemap-ru.xml)
 - [Sitemap Nederlands](https://akdenizdental.com/sitemap-nl.xml)
+- [Sitemap Português](https://akdenizdental.com/sitemap-pt.xml)
