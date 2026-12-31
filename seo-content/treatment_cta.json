@@ -8,7 +8,14 @@
    "all-on-6": ["EN-A6", "All-on-6 price at Akdeniz Dental", "All-on-6", [["One jaw", "from €4,000"], ["Both jaws", "€6,700"]], "pack"],
    "zirconium-crowns": ["EN-ZIR", "Zirconium crown price", "zirconium crowns", [["Zirconium crown, per tooth", "from €150"]], "free"],
    "e-max": ["EN-EMAX", "E-max veneer price", "E-max veneers", [["E-max veneer, per tooth", "from €225"]], "free"],
-   "hollywood-smile": ["EN-HS", "What would your new smile cost?", "a Hollywood smile", [["Zirconium crown, per tooth", "from €150"], ["E-max veneer, per tooth", "from €225"]], "free"]}},
+   "hollywood-smile": ["EN-HS", "What would your new smile cost?", "a Hollywood smile", [["Zirconium crown, per tooth", "from €150"], ["E-max veneer, per tooth", "from €225"]], "free"],
+   "full-mouth-dental-implants": ["EN-FULL", "Full mouth implant price at Akdeniz Dental", "full mouth dental implants", [["One arch", "from €3,500"], ["Both arches", "from €6,000"]], "pack"],
+   "full-mouth-rehabilitation": ["EN-REHAB", "What would your full mouth rehabilitation cost?", "full mouth rehabilitation", [["Zirconia crown, per tooth", "€150"], ["Package with 20 zirconia crowns", "€3,350"]], "pack"],
+   "sedation-dentistry": ["EN-SED", "Price of sedation at Akdeniz Dental", "dental treatment with sedation", [["Sedation, charged separately", "€400"]], "free"],
+   "dental-bridges": ["EN-BRI", "Dental bridge price at Akdeniz Dental", "a dental bridge", [["Zirconia crown", "€150"], ["Bridge with three crowns", "€450"]], "free"],
+   "bone-graft-sinus-lift": ["EN-BONE", "Bone graft and sinus lift price", "a bone graft or sinus lift", [["Bone graft", "€250"], ["Sinus lift", "€300"], ["Membrane, if needed", "€200"]], "free"],
+   "zirconia-crown-packages": ["EN-PAK", "Zirconia crown package prices", "a zirconia crown package", [["16 crowns", "€2,800"], ["20 crowns", "€3,350"], ["24 crowns", "€3,600"]], "pack"]
+  }},
  "de": {"phone": "905074524049", "hi": "Hallo Dilek, ich möchte einen Behandlungsplan und einen Preis für", "form": ["/de/contact-us", "Formular ausfüllen"], "button": "Röntgenbild per WhatsApp senden",
   "free": "Beratung, Panorama-Röntgen und 3D-Aufnahme sind in der Klinik kostenlos.",
   "pack": "Im Paket enthalten: Hotel mit Frühstück und Flughafentransfer. Der Flug ist nicht enthalten.",
@@ -18,7 +25,14 @@
    "all-on-6": ["DE-A6", "All-on-6: Preis bei Akdeniz Dental", "All-on-6", [["Ein Kiefer", "ab 4.000 €"], ["Beide Kiefer", "6.700 €"]], "pack"],
    "zirconium-crowns": ["DE-ZIR", "Preis für Zirkonkronen", "Zirkonkronen", [["Zirkonkrone, pro Zahn", "ab 150 €"]], "free"],
    "e-max": ["DE-EMAX", "Preis für E-max-Veneers", "E-max-Veneers", [["E-max-Veneer, pro Zahn", "ab 225 €"]], "free"],
-   "hollywood-smile": ["DE-HS", "Was würde Ihr neues Lächeln kosten?", "ein Hollywood Smile", [["Zirkonkrone, pro Zahn", "ab 150 €"], ["E-max-Veneer, pro Zahn", "ab 225 €"]], "free"]}},
+   "hollywood-smile": ["DE-HS", "Was würde Ihr neues Lächeln kosten?", "ein Hollywood Smile", [["Zirkonkrone, pro Zahn", "ab 150 €"], ["E-max-Veneer, pro Zahn", "ab 225 €"]], "free"],
+   "full-mouth-dental-implants": ["DE-FULL", "Implantate für den ganzen Kiefer: Preis bei Akdeniz Dental", "Implantate für den ganzen Kiefer", [["Ein Kiefer", "ab 3.500 €"], ["Beide Kiefer", "ab 6.000 €"]], "pack"],
+   "full-mouth-rehabilitation": ["DE-REHAB", "Was würde Ihre Komplettsanierung kosten?", "eine Komplettsanierung der Zähne", [["Zirkonkrone, pro Zahn", "150 €"], ["Paket mit 20 Zirkonkronen", "3.350 €"]], "pack"],
+   "sedation-dentistry": ["DE-SED", "Preis für die Sedierung bei Akdeniz Dental", "eine Zahnbehandlung mit Sedierung", [["Sedierung, getrennt berechnet", "400 €"]], "free"],
+   "dental-bridges": ["DE-BRI", "Preis für eine Zahnbrücke bei Akdeniz Dental", "eine Zahnbrücke", [["Zirkonkrone", "150 €"], ["Brücke mit drei Kronen", "450 €"]], "free"],
+   "bone-graft-sinus-lift": ["DE-BONE", "Preis für Knochenaufbau und Sinuslift", "einen Knochenaufbau oder Sinuslift", [["Knochenaufbau", "250 €"], ["Sinuslift", "300 €"], ["Membran, falls nötig", "200 €"]], "free"],
+   "zirconia-crown-packages": ["DE-PAK", "Paketpreise für Zirkonkronen", "ein Paket mit Zirkonkronen", [["16 Kronen", "2.800 €"], ["20 Kronen", "3.350 €"], ["24 Kronen", "3.600 €"]], "pack"]
+  }},
  "pl": {"phone": "905353998999", "hi": "Dzień dobry, proszę o plan leczenia i cenę:", "form": ["/pl/contact-us", "Wypełnij formularz"], "button": "Wyślij RTG przez WhatsApp",
   "free": "Konsultacja, zdjęcie panoramiczne i tomografia 3D są w klinice bezpłatne.",
   "pack": "Pakiet obejmuje hotel ze śniadaniem i transfer z lotniska i na lotnisko. Lot nie jest wliczony w cenę.",
@@ -28,7 +42,14 @@
    "all-on-6": ["PL-A6", "Cena All-on-6 w Akdeniz Dental", "All-on-6", [["Jedna szczęka", "od 4000 €"], ["Obie szczęki", "6700 €"]], "pack"],
    "zirconium-crowns": ["PL-ZIR", "Cena korony cyrkonowej", "korony cyrkonowe", [["Korona cyrkonowa, za ząb", "od 150 €"]], "free"],
    "e-max": ["PL-EMAX", "Cena licówek E-max", "licówki E-max", [["Licówka E-max, za ząb", "od 225 €"]], "free"],
-   "hollywood-smile": ["PL-HS", "Ile kosztowałby Twój nowy uśmiech?", "hollywoodzki uśmiech", [["Korona cyrkonowa, za ząb", "od 150 €"], ["Licówka E-max, za ząb", "od 225 €"]], "free"]}},
+   "hollywood-smile": ["PL-HS", "Ile kosztowałby Twój nowy uśmiech?", "hollywoodzki uśmiech", [["Korona cyrkonowa, za ząb", "od 150 €"], ["Licówka E-max, za ząb", "od 225 €"]], "free"],
+   "full-mouth-dental-implants": ["PL-FULL", "Cena implantów całej szczęki w Akdeniz Dental", "implanty całej szczęki", [["Jeden łuk", "od 3500 €"], ["Oba łuki", "od 6000 €"]], "pack"],
+   "full-mouth-rehabilitation": ["PL-REHAB", "Ile kosztowałaby Twoja odbudowa uzębienia?", "kompleksowa odbudowa uzębienia", [["Korona cyrkonowa, za ząb", "150 €"], ["Pakiet z 20 koronami cyrkonowymi", "3350 €"]], "pack"],
+   "sedation-dentistry": ["PL-SED", "Cena sedacji w Akdeniz Dental", "leczenie zębów w sedacji", [["Sedacja, liczona osobno", "400 €"]], "free"],
+   "dental-bridges": ["PL-BRI", "Cena mostu zębowego w Akdeniz Dental", "most zębowy", [["Korona cyrkonowa", "150 €"], ["Most z trzech koron", "450 €"]], "free"],
+   "bone-graft-sinus-lift": ["PL-BONE", "Cena odbudowy kości i podniesienia zatoki", "odbudowa kości lub podniesienie zatoki", [["Odbudowa kości", "250 €"], ["Podniesienie zatoki", "300 €"], ["Membrana, jeśli jest potrzebna", "200 €"]], "free"],
+   "zirconia-crown-packages": ["PL-PAK", "Ceny pakietów koron cyrkonowych", "pakiet koron cyrkonowych", [["16 koron", "2800 €"], ["20 koron", "3350 €"], ["24 korony", "3600 €"]], "pack"]
+  }},
  "ru": {"phone": "905549874049", "hi": "Здравствуйте! Хочу получить план лечения и цену:", "form": ["/ru/kontakty", "Заполнить форму"], "button": "Отправить снимок в WhatsApp",
   "free": "Консультация, панорамный снимок и 3D-томография в клинике бесплатны.",
   "pack": "В пакет входят отель с завтраком и трансфер из аэропорта и обратно. Перелёт не включён.",
@@ -38,5 +59,18 @@
    "all-on-6": ["RU-A6", "Цена All-on-6 в Akdeniz Dental", "All-on-6", [["Одна челюсть", "от 4 000 €"], ["Обе челюсти", "6 700 €"]], "pack"],
    "zirconium-crowns": ["RU-ZIR", "Цена циркониевой коронки", "циркониевые коронки", [["Циркониевая коронка, за зуб", "от 150 €"]], "free"],
    "e-max": ["RU-EMAX", "Цена виниров E-max", "виниры E-max", [["Винир E-max, за зуб", "от 225 €"]], "free"],
-   "hollywood-smile": ["RU-HS", "Сколько будет стоить ваша новая улыбка?", "голливудская улыбка", [["Циркониевая коронка, за зуб", "от 150 €"], ["Винир E-max, за зуб", "от 225 €"]], "free"]}}
+   "hollywood-smile": ["RU-HS", "Сколько будет стоить ваша новая улыбка?", "голливудская улыбка", [["Циркониевая коронка, за зуб", "от 150 €"], ["Винир E-max, за зуб", "от 225 €"]], "free"],
+   "full-mouth-dental-implants": ["RU-FULL", "Цена имплантов на всю челюсть в Akdeniz Dental", "импланты на всю челюсть", [["Одна челюсть", "от 3500 €"], ["Обе челюсти", "от 6000 €"]], "pack"],
+   "full-mouth-rehabilitation": ["RU-REHAB", "Сколько будет стоить полное восстановление зубов?", "полное восстановление зубов", [["Циркониевая коронка, за зуб", "150 €"], ["Пакет из 20 циркониевых коронок", "3350 €"]], "pack"],
+   "sedation-dentistry": ["RU-SED", "Цена седации в Akdeniz Dental", "лечение зубов с седацией", [["Седация, оплачивается отдельно", "400 €"]], "free"],
+   "dental-bridges": ["RU-BRI", "Цена зубного моста в Akdeniz Dental", "зубной мост", [["Циркониевая коронка", "150 €"], ["Мост из трёх коронок", "450 €"]], "free"],
+   "bone-graft-sinus-lift": ["RU-BONE", "Цена костной пластики и синус-лифтинга", "костная пластика или синус-лифтинг", [["Костная пластика", "250 €"], ["Синус-лифтинг", "300 €"], ["Мембрана, если нужна", "200 €"]], "free"],
+   "zirconia-crown-packages": ["RU-PAK", "Цены пакетов циркониевых коронок", "пакет циркониевых коронок", [["16 коронок", "2800 €"], ["20 коронок", "3350 €"], ["24 коронки", "3600 €"]], "pack"]
+  }},
+ "ro": {"phone": "905412483530", "hi": "Bună, Sorina! Aș dori un plan de tratament și un preț pentru", "form": ["/ro/contact", "Completați formularul"], "button": "Trimiteți radiografia pe WhatsApp",
+  "free": "Consultația, radiografia panoramică și tomografia 3D sunt gratuite la clinică.",
+  "pack": "Pachetul include hotel cu mic dejun și transfer de la și la aeroport. Zborul nu este inclus.",
+  "pages": {
+   "zirconia-crown-packages": ["RO-PAK", "Prețurile pachetelor de coroane din zirconiu", "un pachet de coroane din zirconiu", [["16 coroane", "2.800 €"], ["20 de coroane", "3.350 €"], ["24 de coroane", "3.600 €"]], "pack"]
+  }}
 }
