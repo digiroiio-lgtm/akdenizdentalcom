@@ -360,3 +360,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] İspanyolca (İspanya) 6 sayfanın taslağı: `seo-content/drafts/2027-01-ispanyolca-pilot.html` (yayında değil); temsilci Thuani; fiyatlar 31.12.2026'da dentometro.es sayfasından doğrulandı
 - [x] İspanyolca 6 sayfa ve menülere ES 31.12.2026'da yayın onayı aldı ("Okundu yayınla")
 - [ ] İspanyolca: 90 gün sonra tıklama ve ES- kodlu mesajlar
+- [ ] 5 ana sayfada telefonda açık menünün üstüne üst görselin yazısı ve düğmesi biniyor. Denenmiş düzeltme: `#rev_slider_1_1_wrapper{isolation:isolate}` (yayın onayı bekliyor)
+- [ ] Telefonda üst menüde dil seçimi yok (yalnız geniş ekranda); öneri: telefon menüsünün altına dil satırı (onay bekliyor)
