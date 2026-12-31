@@ -17,7 +17,7 @@ BASE = "https://akdenizdental.com"; LANGS = ["en", "de", "pl", "ro", "ru"]
 LNAME = dict(en="İngilizce", de="Almanca", pl="Lehçe", ro="Romence", ru="Rusça")
 BOTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended"]
 # Coordinator per language (same table as TODO.md, "WhatsApp danışman hatları")
-WHATSAPP = {"en": ("905412483562", "Elif"), "pl": ("905353998999", "Joann"), "ru": ("905549874049", "Алиман"),
+WHATSAPP = {"en": ("905412483562", "Elif"), "pl": ("905077054049", "Joann"), "ru": ("905549874049", "Алиман"),
             "ro": ("905412483530", "Sorina"), "de": ("905074524049", "Dilek")}
 DOCTORS = {"ali-burak-bozkurt", "ali-burak-kacmaz", "ayse-boharali", "ayse-kuskacmaz", "duygu-kolay-toklu", "funda-ozen", "mehmet-buyuktarakci",
            "mehmet-onur-merey", "mustafa-akca", "omer-isen", "ozer-ilhan", "selen-elif-merey"}
