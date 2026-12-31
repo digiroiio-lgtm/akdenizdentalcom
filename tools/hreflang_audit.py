@@ -86,6 +86,7 @@ for rel, p in idx.items():
     m = re.search(r'dropdown-menu[^>]*>(.*?)</div>', p["t"], re.S)
     if not m: continue
     for href in re.findall(r'href="([^"]+)"', m.group(1)):
+        if href.strip("/").split("/")[0] in PILOT: continue
         sw_tot += 1
         target = href.replace("../", "").replace(".html", "").strip("/")
         target = target + "/index" if target in ("de", "pl", "ro", "ru", "") else target

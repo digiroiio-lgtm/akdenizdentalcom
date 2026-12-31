@@ -350,6 +350,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - Karar: önce Felemenkçe (6 sayfa), sonuç iyi çıkarsa Fransızca (6 sayfa). Ülkeye özel sigorta/vergi rehberleri iptal.
 - [x] Felemenkçe 6 sayfanın taslağı: `seo-content/drafts/2027-01-felemenkce-pilot.html` (yayında değil)
 - [x] Kullanıcı 31.12.2026'da metinlerin okunduğunu yazdı ve yayınlanmasını istedi; 6 sayfa `tools/nl_pages.py` ile üretildi. NZa 2027 puan değeri (7,729160536) resmî Staatscourant belgesiyle doğrulandı; yalnız J057 (450,71) ikincil kaynaktan
-- [ ] Ayrı onay: mevcut sayfaların dil menüsüne NL satırı; hekim satırı (hangi hekim okudu?)
+- [x] 5 ana sayfanın dil menüsüne NL satırı eklendi (31.12.2026)
+- [ ] Ayrı onay: hekim satırı (hangi hekim okudu?)
 - [ ] Yayından 90 gün sonra: tıklama ve NL- kodlu WhatsApp mesajları; büyüt / durdur kararı
 - [x] Felemenkçe WhatsApp mesajlarına Elif İngilizce yanıt verecek (+90 541 248 35 62); hazır mesajlar `nl-pilot-2027-01/whatsapp.json`

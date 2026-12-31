@@ -80,10 +80,11 @@ def page(slug, m, body, faq):
     p = one(p, r'(?<=<ul class="navigation clearfix">).*?(?=</ul>\s*</div>\s*</div>\s*</nav>)', "\n" + menu)
     p = one(p, r'<a href="/">\s*<img class="logo-img"', '<a href="/nl"><img class="logo-img"')
     p = one(p, r'https://api\.whatsapp\.com/send/\?phone=%2B905412483562[^"]*', wa(slug))
-    p = one(p, r'<img height="27" src="images/flag-uk\.png"[^>]*>\s*<div class="ps-2">\s*<div class="fs-sm dropdown-toggle">EN</div>\s*</div>', '<div class="ps-2"><div class="fs-sm dropdown-toggle">NL</div></div>')
+    p = one(p, r'<img height="27" src="images/flag-uk\.png"[^>]*>\s*<div class="ps-2">\s*<div class="fs-sm dropdown-toggle">EN</div>\s*</div>', '<img height="27" src="images/flag-nl.png" width="27" alt="Nederlandse vlag"><div class="ps-2"><div class="fs-sm dropdown-toggle">NL</div></div>')
     langs = "".join(f'<a href="{l}" class="dropdown-item" hreflang="{c}"><img height="27" src="images/flag-{f}.png" width="27" alt="{n}"> {k} </a>\n'
                     for l, c, f, k, n in (("/", "en", "uk", "EN", "Engels"), ("/de", "de", "de", "DE", "Duits"), ("/pl", "pl", "pl", "PL", "Pools"), ("/ro", "ro", "ro", "RO", "Roemeens"), ("/ru", "ru", "ru", "RU", "Russisch")))
     p = one(p, r'(?<=<div class="dropdown-menu dropdown-menu-end my-1">).*?(?=</div>)', "\n" + langs)
+    p = every(p, 'pbmit-right-side d-none d-xl-block', 'pbmit-right-side d-none d-xl-flex align-items-center')
     p = every(p, "Mon to Sat 9:00am to 7:00pm", "Ma t/m za 9.00–19.00 uur"); p = every(p, "Open navigation menu", "Menu openen")
     p = every(p, "Akdeniz Dental Clinic on ", "Akdeniz Dental op ")
     # title bar, side column, picture, text
