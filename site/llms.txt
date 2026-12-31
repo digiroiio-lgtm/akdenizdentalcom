@@ -392,6 +392,14 @@
 - [Уход после установки All on 4 в Анталии, Турция](https://akdenizdental.com/ru/all-on-4-uhod-posle-lecheniya)
 - [Цвет зубов B1 по шкале VITA: как выбрать оттенок](https://akdenizdental.com/ru/tsvet-zubov-b1)
 
+## Nederlands (https://akdenizdental.com/nl)
+- [Tandarts in Antalya: behandeling en vakantie in één reis](https://akdenizdental.com/nl)
+- [All-on-4 en All-on-6 in Turkije: een vaste brug voor je hele kaak](https://akdenizdental.com/nl/all-on-4-turkije)
+- [Tandarts in Turkije: prijzen 2027 en vergelijking met Nederland](https://akdenizdental.com/nl/prijzen-tandarts-turkije)
+- [Tandarts en vakantie in Antalya combineren](https://akdenizdental.com/nl/tandarts-antalya-vakantie)
+- [Tandimplantaten in Turkije: prijzen en behandeling in Antalya](https://akdenizdental.com/nl/tandimplantaten-turkije)
+- [Zirkonia kronen en facings in Turkije: een nieuwe glimlach in Antalya](https://akdenizdental.com/nl/zirkonia-kronen-turkije)
+
 ## Optional
 - [Sitemap index](https://akdenizdental.com/sitemap.xml)
 - [Sitemap English](https://akdenizdental.com/sitemap-en.xml)
@@ -399,3 +407,4 @@
 - [Sitemap Polski](https://akdenizdental.com/sitemap-pl.xml)
 - [Sitemap Română](https://akdenizdental.com/sitemap-ro.xml)
 - [Sitemap Русский](https://akdenizdental.com/sitemap-ru.xml)
+- [Sitemap Nederlands](https://akdenizdental.com/sitemap-nl.xml)

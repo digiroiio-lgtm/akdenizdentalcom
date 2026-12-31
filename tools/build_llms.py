@@ -7,7 +7,7 @@ Usage: python3 tools/build_llms.py site
 """
 import json, re, sys, html, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from page_lang import HIDDEN, slug_of, content_lang
+from page_lang import HIDDEN, slug_of, content_lang, PILOT
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
 TREAT = ["all-on-4", "all-on-6", "full-mouth-dental-implants", "zirconium-crowns", "dental-implants", "full-mouth-rehabilitation", "e-max", "hollywood-smile", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages", "dental-finance-turkey"]
 CLINIC = ["index", "our-history", "our-team", "how-to-choose-a-dental-clinic-in-turkey", "editorial-policy", "before-after", "clinic-gallery", "akdeniz-dental-lab", "faq", "contact-us", "blog"]
@@ -85,7 +85,10 @@ for lang, name in LANGS:
         out.append(f"### {h_a}")
         out += [item(r, lang) for r in arts]
     out.append("")
-out += ["## Optional", f"- [Sitemap index]({BASE}/sitemap.xml)"] + [f"- [Sitemap {n}]({BASE}/sitemap-{l}.xml)" for l, n in LANGS] + [""]
+for lang in PILOT:  # small language pilots: one short list, home page first
+    own = sorted((r for r in pages if content_lang(r) == lang), key=lambda r: (not r.endswith("/index"), r))
+    if own: out += [f"## Nederlands ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)})" for r in own] + [""]
+out += ["## Optional", f"- [Sitemap index]({BASE}/sitemap.xml)"] + [f"- [Sitemap {n}]({BASE}/sitemap-{l}.xml)" for l, n in LANGS + [("nl", "Nederlands")]] + [""]
 unused = [k for l, d in DATA["pages"].items() for k, v in d.items() if (l, v) not in used]
 if errors or unused:
     for e in errors: print("NOT ON PAGE:", *e)

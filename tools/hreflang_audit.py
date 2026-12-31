@@ -1,5 +1,5 @@
 """Internal hreflang audit with weighted score. Usage: python3 tools/hreflang_audit.py site"""
-import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from page_lang import read_sitemaps, content_lang, slug_of, HIDDEN
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parent)); from page_lang import read_sitemaps, content_lang, slug_of, HIDDEN, PILOT
 import re, sys, json, pathlib, collections
 
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
@@ -23,7 +23,7 @@ for f in sorted(ROOT.rglob("*.html")):
         html_lang=(re.findall(r'<html[^>]*\blang="([^"]*)"', t) or [""])[0],
         content_lang=re.findall(r'<meta name="content-language" content="([^"]*)"', t),
         noindex='name="robots" content="noindex' in t)
-idx = {r: p for r, p in pages.items() if p["slug"] != "thank-you" and r not in HIDDEN and not p["noindex"]}
+idx = {r: p for r, p in pages.items() if p["slug"] != "thank-you" and r not in HIDDEN and p["lang"] not in PILOT and not p["noindex"]}
 
 sm = read_sitemaps(ROOT)
 sm_alt = {}

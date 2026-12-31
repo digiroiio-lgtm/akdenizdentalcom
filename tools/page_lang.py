@@ -10,7 +10,10 @@ SCREW = "what-are-screwless-dental-implants-screw-implant-or-bonding"
 LANG_OVERRIDE = {f"pl/{SCREW}": "de"}      # rel -> real content language
 HIDDEN = {f"de/{SCREW}"}                   # noindex: no hreflang, not in sitemap
 
+PILOT = ["nl"]  # Dutch pilot (tools/nl_pages.py): pages without counterpart in other languages, no hreflang
+
 def folder_lang(rel):
+    if rel.split("/")[0] in PILOT: return rel.split("/")[0]
     return rel.split("/")[0] if "/" in rel and rel.split("/")[0] in LANGS[1:] else "en"
 # DE/PL/RO/RU pages can have an address in their own language. The English slug stays the common key of a page
 # in all languages: slug_of() returns that key, native(lang, key) returns the real address part.
