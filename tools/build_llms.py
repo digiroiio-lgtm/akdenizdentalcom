@@ -85,7 +85,7 @@ for lang, name in LANGS:
         out.append(f"### {h_a}")
         out += [item(r, lang) for r in arts]
     out.append("")
-PILOT_NAME = {"nl": "Nederlands", "pt": "Português"}
+PILOT_NAME = {"nl": "Nederlands", "pt": "Português", "es": "Español"}
 for lang in PILOT:  # small language pilots: one short list, home page first
     own = sorted((r for r in pages if content_lang(r) == lang), key=lambda r: (not r.endswith("/index"), r))
     if own: out += [f"## {PILOT_NAME[lang]} ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)})" for r in own] + [""]

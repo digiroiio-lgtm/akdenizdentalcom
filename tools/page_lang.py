@@ -10,7 +10,7 @@ SCREW = "what-are-screwless-dental-implants-screw-implant-or-bonding"
 LANG_OVERRIDE = {f"pl/{SCREW}": "de"}      # rel -> real content language
 HIDDEN = {f"de/{SCREW}"}                   # noindex: no hreflang, not in sitemap
 
-PILOT = ["nl", "pt"]  # language pilots (tools/pilot_pages.py): pages without counterpart in other languages, no hreflang
+PILOT = ["nl", "pt", "es"]  # language pilots (tools/pilot_pages.py): pages without counterpart in other languages, no hreflang
 
 def folder_lang(rel):
     if rel.split("/")[0] in PILOT: return rel.split("/")[0]

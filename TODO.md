@@ -358,4 +358,5 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] Portekizce 6 sayfa ve menülere PT 31.12.2026'da yayın onayı aldı ("Okundu yayınla"); temsilci Thuani +90 501 692 07 49, Portekizce ve İspanyolca; fiyatlar ConsultaDentária.pt sayfasından doğrulandı
 - [ ] Portekizce: 90 gün sonra tıklama ve PT- kodlu mesajlar.
 - [x] İspanyolca (İspanya) 6 sayfanın taslağı: `seo-content/drafts/2027-01-ispanyolca-pilot.html` (yayında değil); temsilci Thuani; fiyatlar 31.12.2026'da dentometro.es sayfasından doğrulandı
-- [ ] İspanyolca yayından önce: İspanyolca okuma, hekim okuması, kullanıcı onayı. Sonra: `flag-es.png` -> `site/images/`, `page_lang.py` PILOT'a `es`, `build_llms.py` PILOT_NAME, `pilot_pages.py` dil menüsüne `/es` satırı (nl ve pt metinlerine "Spaans" karşılığı), `/es/index` yönlendirmesi, `python3 tools/pilot_pages.py site TARİH es` (nl ve pt yeniden), 5 ana sayfanın menüsü
+- [x] İspanyolca 6 sayfa ve menülere ES 31.12.2026'da yayın onayı aldı ("Okundu yayınla")
+- [ ] İspanyolca: 90 gün sonra tıklama ve ES- kodlu mesajlar

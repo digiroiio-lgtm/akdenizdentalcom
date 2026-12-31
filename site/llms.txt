@@ -408,6 +408,14 @@
 - [Implantes dentários na Turquia: preços e tratamento em Antalya](https://akdenizdental.com/pt/implantes-dentarios-turquia)
 - [Dentista na Turquia: preços 2027 e comparação com Portugal](https://akdenizdental.com/pt/precos-dentista-turquia)
 
+## Español (https://akdenizdental.com/es)
+- [Dentista en Antalya: tratamiento y vacaciones en un solo viaje](https://akdenizdental.com/es)
+- [All-on-4 y All-on-6 en Turquía: dientes fijos en todo el maxilar](https://akdenizdental.com/es/all-on-4-turquia)
+- [Coronas de zirconio y carillas en Turquía: una sonrisa nueva en Antalya](https://akdenizdental.com/es/coronas-zirconio-turquia)
+- [Dentista y vacaciones en Antalya: cómo combinarlos](https://akdenizdental.com/es/dentista-vacaciones-antalya)
+- [Implantes dentales en Turquía: precios y tratamiento en Antalya](https://akdenizdental.com/es/implantes-dentales-turquia)
+- [Dentista en Turquía: precios 2027 y comparación con España](https://akdenizdental.com/es/precios-dentista-turquia)
+
 ## Optional
 - [Sitemap index](https://akdenizdental.com/sitemap.xml)
 - [Sitemap English](https://akdenizdental.com/sitemap-en.xml)
@@ -417,3 +425,4 @@
 - [Sitemap Русский](https://akdenizdental.com/sitemap-ru.xml)
 - [Sitemap Nederlands](https://akdenizdental.com/sitemap-nl.xml)
 - [Sitemap Português](https://akdenizdental.com/sitemap-pt.xml)
+- [Sitemap Español](https://akdenizdental.com/sitemap-es.xml)
