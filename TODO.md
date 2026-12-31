@@ -378,4 +378,19 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): A2-03 gizli hekim kaydı 5 sayfadan silindi (şemada 111 = görünen 111); A2-21 Meta pikseli eşitlendi; A2-19 ru/faq ve de/faq sorusu düzeltildi
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): pl/faq sorusu ve cevabı Lehçe konuşan hastaya göre; ro/faq cevabı düzeltildi
 - [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
-- [ ] 4 Ocak sonrası: rs6/rbtools/rslider 261 sayfadan kaldır (kopyada test edildi, fark 0); title-bg.webp preload DE/PL/RO/RU (248 sayfa); 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
+- [x] YAYINLANDI (31.12.2026, kullanıcı onayı, 4 Ocak beklenmedi): kaydırıcı dosyaları (rs6, rbtools, rslider 261 sayfa; rs6.css 332 sayfa) kaldırıldı, title-bg.webp önden çağrısı 253 sayfaya eklendi. 332 sayfa telefon ve masaüstünde öğe öğe karşılaştırıldı, fark 0. Geri alma: bu commit'i revert et.
+- NOT: ana sayfa önce-sonra fotoğrafları zaten geç yükleniyor (loading="lazy", 480/640 px); denetimdeki A2-23 kök nedeni yanlıştı, küçültmek netliği düşürür, yapılmadı.
+- [x] YAYINLANDI (31.12.2026, kullanıcı onayı): eski GA4 kodu G-5F4T38S98Z 358 sayfadan ve iki reklam sayfası aracından kaldırıldı. Aktif hesap G-NK1EXH5999 (GTM-KP2W6K3 içinden). Ziyaret, WhatsApp, telefon, form ve Google Ads kayıtları 7 sayfada önce/sonra test edildi, aynı. Taksit tıklaması (finance_apply_click) artık G-NK1EXH5999'a gidiyor.
+- [x] Search Console bağlantısı açık: site_url `https://akdenizdental.com/` (sc-domain DEĞİL).
+- [ ] KULLANICI: GA4'te aynı bağlantı hesabına Görüntüleyici izni (mülk listesinde akdenizdental.com yok)
+- [ ] Hız, kalan: tek CSS dosyası (ayrı test)
+- [ ] 4 Ocak sonrası: 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
+
+## Search Console ilk okuma (31.12.2026, veri 29 Aralık'a kadar)
+- Günlük ortalama tık / gösterim / sıra: 1–16 Ara 43,4 / 7.780 / 9,1; 17–27 Ara 21,2 / 4.769 / 12,6; 28–29 Ara (yeni site) 26,5 / 4.618 / 11,7. Geçen yıl aynı dönem: 68,1 / 8.422, sonra 42,2 / 7.378.
+- Düşüş 17 Aralık'ta, siteye geçişten 11 gün önce başladı. Google Aralık çekirdek güncellemesi 2–18 Aralık (yalnız arama sonucundan, kaynak sayfa açılamadı). En çok kaybeden: inlay-onlay-vs-crown, b1-tooth-shade, pl/b1-tooth-shade, veneers-vs-crowns, hydrogen-peroxide.
+- 4 Ocak karşılaştırmasında temel dönem 17–27 Aralık alınmalı; 1–16 Aralık ile kıyaslamak yanlış alarm verir.
+- YAPAY TIKLAMA: 31 Eki, 1, 2, 12, 13 Kas 2026'da masaüstünden yaklaşık 2.076 fazla tık (sıra 17–28, tıklama oranı %60–100; Türkiye, Almanya, Polonya). 3 aylık dışa aktarımın %33'ü. Ticari kümelerin eski tık sayıları (All-on-4 410, implant Antalya 351 vb.) şişkin; temiz dönem 14 Kas – 16 Ara: All-on-4 2, All-on-6 2, implant Antalya 28.
+- DÜZELTME: denetimdeki "zigoma" aramaları implant değil, elmacık kemiği ağrısı (pain-in-cheekbone-and-teeth). Zigoma implantı için arama talebi kanıtı yok.
+- "implant dentar turcia" aramalarında Google ro/all-on-6 sayfasını gösteriyor (2.080 gösterim, sıra 9). Romence implant başlıkları planlanırken dikkate al.
+
