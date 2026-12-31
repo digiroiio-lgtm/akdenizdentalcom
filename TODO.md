@@ -121,7 +121,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 ## Site sağlık testi ve puanı (29.12.2026)
 
 - [x] Araç: `python3 tools/smoke_score.py site --live --drafts` (yalnızca okur; rapor `seo-content/smoke/report.html`, geçmiş `history.json`). İlk ölçüm 92,3/100, sonuç KALDI (1 kritik hata).
-- [x] pl/what-are-screwless-… (Almanca metin) WhatsApp düğmesi Joanna'dan Dilek'e çevrildi (kullanıcı onayladı, 29.12.2026).
+- [x] pl/what-are-screwless-… (Almanca metin) WhatsApp düğmesi Joanna'dan Dilek'e çevrildi (kullanıcı onayladı, 29.12.2026). Sayfanın TAMAMI Almanca (lang="de"): Almanca menü, alt bölüm ve 507 785 40 49 numarası DOĞRU, Lehçeye çevirme.
 - [x] Doktor onayı, trafik almayan 86 sayfa (DE/PL/RO/RU): görünür satır + `reviewedBy`. Araç: `tools/doctor_review.py`. İmplant ve cerrahi Mehmet Onur Merey, estetik/zirkonyum/E-max/planlama Mustafa Akça. İmzalı onaylar klinikte kâğıt olarak saklanıyor (kullanıcı beyanı, 29.12.2026).
 - [ ] Doktor onayı, trafik alan 68 sayfa (4 konunun İngilizceleri dahil): 4 Ocak karşılaştırmasından sonra, onayla.
 - [x] 4 konunun doktoru belli oldu (kullanıcı, 29.12.2026): gum-contouring Akça; kill-tooth-pain, pain-in-cheekbone, sinus-infection Merey. Trafik almayan 16 sayfaya eklendi.
