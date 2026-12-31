@@ -322,3 +322,17 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 
 ## Romence ana sayfaya Romence yorumlar (31.12.2026)
 - [x] `site/ro/index.html` yorum bölümünün başına 4 Romence Google yorum alıntısı (reklam sayfalarındakiyle aynı metin ve isimler); İngilizce yorumlar arkasında duruyor. Kullanıcı isteği. Geri alma: bu commit'i revert + yeni dağıtım. 4 Ocak karşılaştırmasında ro ana sayfada bu tarihi not et.
+
+## Fiyatlı başlıklar (title) — 31.12.2026, kullanıcı planı onayladı, YAYINLANMADI
+**4 Ocak kontrolünde trafik normalse sor: "7 başlığı yayınlayayım mı?"** Yalnız `<title>`, `og:title`, `twitter:title`; H1, H2, metin, tarih aynı. Sonra `python3 tools/build_llms.py site`.
+- [ ] ro/all-on-6 → `Implanturi All-on-6 în Antalya, Turcia: de la 4.000 €`
+- [ ] pl/all-on-6 → `Implanty All-on-6 w Antalyi w Turcji – cena od 4000 €`
+- [ ] pl/all-on-4 → `Implanty All-on-4 w Antalyi w Turcji – cena od 3500 €`
+- [ ] pl/zirconium-crowns → `Korony cyrkonowe w Antalyi w Turcji – cena od 150 €`
+- [ ] de/all-on-6 → `All-on-6 Zahnimplantate in Antalya, Türkei: ab 4.000 €`
+- [ ] de/all-on-4 → `All-on-4 Zahnimplantate in Antalya, Türkei: ab 3.500 €`
+- [ ] de/zirconium-crowns → `Zirkonkrone in Antalya, Türkei: Kosten ab 150 €`
+- Önce (3 ay, 9 Aralık'a kadar): 27.488 gösterim, 299 tıklama, %1,09. 3–4 hafta sonra bak; tıklama 2 hafta %20'den fazla düşerse onayla geri al.
+- [ ] 2. grup, ilk grubun sonucundan sonra: pain-in-cheekbone-and-teeth → `Pain in Cheekbone and Teeth: Causes, When to See a Dentist`; bad-breath-after-tooth-extraction → `Bad Breath After Tooth Extraction: Causes, How Long It Lasts`; de/b1-tooth-shade (B1 çalışmasıyla) → `B1 Zahnfarbe: Unterschied zu A1 und A2 auf der VITA-Skala`
+- [ ] Ayrı karar: zirconium-crowns başlığındaki "Save-up-to %70" iddiası (188 tıklama / 3 ay).
+- veneers-vs-crowns ve inlay-onlay-vs-crown başlıklarına dokunma: içerik 30.12'de yenilendi, gösterimin %35–51'i yapay zekâ cevabı.
