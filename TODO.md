@@ -338,3 +338,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] 2. grup, ilk grubun sonucundan sonra: pain-in-cheekbone-and-teeth → `Pain in Cheekbone and Teeth: Causes, When to See a Dentist`; bad-breath-after-tooth-extraction → `Bad Breath After Tooth Extraction: Causes, How Long It Lasts`; de/b1-tooth-shade (B1 çalışmasıyla) → `B1 Zahnfarbe: Unterschied zu A1 und A2 auf der VITA-Skala`
 - [x] zirconium-crowns → `Zirconium Crown Antalya, Turkey: Cost from €150 | Dental Clinic` (31.12.2026, kullanıcı onayı). Eski: `Zirconium Crown Antalya, Save-up-to %70 Dental Clinic Turkey` (188 tıklama / 3 ay). 4 Ocak'ta ayrı bak.
 - veneers-vs-crowns ve inlay-onlay-vs-crown başlıklarına dokunma: içerik 30.12'de yenilendi, gösterimin %35–51'i yapay zekâ cevabı.
+
+## Lehçe ana sayfaya Lehçe yorumlar (31.12.2026)
+- [x] `site/pl/index.html` yorum bölümünün başına 4 Lehçe Google yorum alıntısı (Janusz Czyz, Monika Zadrozna, Rafał Kłaptocz, Weronika Pallach; Google profilinden birebir). İngilizce yorumlar arkasında duruyor. Kullanıcı onayı. Geri alma: bu commit'i revert + yeni dağıtım. 4 Ocak karşılaştırmasında pl ana sayfada bu tarihi not et.
