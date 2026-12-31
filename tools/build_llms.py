@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from page_lang import HIDDEN, slug_of, content_lang, PILOT
 ROOT = pathlib.Path(sys.argv[1]); BASE = "https://akdenizdental.com"
 TREAT = ["all-on-4", "all-on-6", "full-mouth-dental-implants", "zirconium-crowns", "dental-implants", "full-mouth-rehabilitation", "e-max", "hollywood-smile", "dental-bridges", "sedation-dentistry", "bone-graft-sinus-lift", "zirconia-crown-packages", "dental-finance-turkey"]
-CLINIC = ["index", "our-history", "our-team", "how-to-choose-a-dental-clinic-in-turkey", "editorial-policy", "before-after", "clinic-gallery", "akdeniz-dental-lab", "faq", "contact-us", "blog"]
+CLINIC = ["index", "services", "our-history", "our-team", "how-to-choose-a-dental-clinic-in-turkey", "editorial-policy", "before-after", "clinic-gallery", "akdeniz-dental-lab", "faq", "contact-us", "blog"]
 DOCTORS = ["mustafa-akca", "mehmet-onur-merey", "selen-elif-merey", "ali-burak-bozkurt", "ali-burak-kacmaz", "ayse-boharali",
            "ayse-kuskacmaz", "duygu-kolay-toklu", "funda-ozen", "mehmet-buyuktarakci", "omer-isen", "ozer-ilhan"]
 SKIP = set(TREAT) | set(CLINIC) | set(DOCTORS) | {"thank-you", "services", "404"}
@@ -22,14 +22,15 @@ txt = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).st
 
 DATA = json.loads((pathlib.Path(__file__).resolve().parent.parent / "seo-content/llms_summaries.json").read_text("utf-8"))
 
-pages, visible = {}, {}
+pages, visible, desc = {}, {}, {}
 for p in ROOT.rglob("*.html"):
     rel = str(p.relative_to(ROOT))[:-5]
     if rel in HIDDEN or rel.startswith(("404", "google")): continue
     t = p.read_text("utf-8")
     if re.search(r'name="robots"[^>]*noindex', t): continue
     m = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S) or re.search(r"<title>(.*?)</title>", t, re.S)
-    pages[rel] = txt(m.group(1)) if m else slug_of(rel)
+    pages[rel] = re.sub(r",(?=[^\W\d_])", ", ", txt(m.group(1))) if m else slug_of(rel)
+    m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', t); desc[rel] = txt(m[1]) if m else ""
     visible[rel] = re.sub(r"<!--.*?-->|<(script|style)\b.*?</\1>", " ", t, flags=re.S)
 def url(rel): return BASE + ("/" if rel == "index" else "/" + (rel[:-6] if rel.endswith("/index") else rel))
 def rel_for(lang, slug):  # page serving this language/slug (honours content-language overrides)
@@ -86,9 +87,9 @@ for lang, name in LANGS:
         out += [item(r, lang) for r in arts]
     out.append("")
 PILOT_NAME = {"nl": "Nederlands", "pt": "Português", "es": "Español"}
-for lang in PILOT:  # small language pilots: one short list, home page first
+for lang in PILOT:  # small language pilots: one short list, home page first, with the page's own meta description
     own = sorted((r for r in pages if content_lang(r) == lang), key=lambda r: (not r.endswith("/index"), r))
-    if own: out += [f"## {PILOT_NAME[lang]} ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)})" for r in own] + [""]
+    if own: out += [f"## {PILOT_NAME[lang]} ({BASE}/{lang})"] + [f"- [{pages[r]}]({url(r)}): {desc[r]}" for r in own] + [""]
 out += ["## Optional", f"- [Sitemap index]({BASE}/sitemap.xml)"] + [f"- [Sitemap {n}]({BASE}/sitemap-{l}.xml)" for l, n in LANGS + list(PILOT_NAME.items())] + [""]
 unused = [k for l, d in DATA["pages"].items() for k, v in d.items() if (l, v) not in used]
 if errors or unused:

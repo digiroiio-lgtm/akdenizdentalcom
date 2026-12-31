@@ -362,3 +362,11 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] İspanyolca: 90 gün sonra tıklama ve ES- kodlu mesajlar
 - [x] 5 ana sayfada telefon menüsünün üstüne binen üst görsel yazısı düzeltildi; PT ve ES WhatsApp mesajlarına "ne göndermem gerekiyor?" sorusu eklendi (31.12.2026, onaylı)
 - [x] Telefonda dil düğmesi 56 sayfada görünür yapıldı (31.12.2026, onaylı); araç: `tools/phone_lang_button.py`
+
+## SEO, GEO ve AEO denetimi (31.12.2026)
+- [x] Rapor: `seo-content/drafts/2027-01-seo-geo-denetim.html` (359 sayfa; sitede değişiklik yok)
+- [x] A grubu yayınlandı (31.12.2026, kullanıcı onayı): llms.txt (354 bağlantı); site haritasında 105 tarih (`tools/sitemap_lastmod.py`); PL çalışma günü 65, "Kontakt" 65, RU "воскресенье" 66, RO "Vineri –" 67, tek adres biçimi 274 sayfa; `site/404.html` (`tools/page_404.py`, 8 dil, WhatsApp kodu "XX-404"); 96 px simge, `favicon.ico`, `apple-touch-icon.png`; 6 sayfada SSS verisi; can-enamel-regrow için 3 iç link
+- [ ] B grubuna eklendi: ru/faq ve de/faq'te "İngilizce konuşan hastalar" sorusu (metin hatası; ru/faq'te cevap Rusça konuşanları anlatıyor), RU alt bilgide gün aralarındaki boşluk
+- [ ] B grubu, 4 Ocak sonrası ve AYRI ONAYLA: tedavi sayfalarına doğrudan cevap girişi; yüzdeli başarı iddiaları (18 sayfa); hekim satırı (33 trafik sayfasının 4'ünde var); pl/our-history H1; all-on-4 "Antalya,Turkey"; 19 sayfada uzun H2; pl/all-on-4 ile pl/all-on-4-dental-implants-abroad (%83 aynı)
+- [ ] Kullanıcı: Google Ads'te hatalı son URL `/uk/all-on-6https://akdenizdental.com/ro/lp-implant` (30.12 akşamından beri AdsBot 12 kez 404 aldı); Trustpilot, Google ve Facebook'ta aynı ad ve adres; WhatClinic ve Bookimed koşulları
+- llms-full.txt: şimdilik açılmayacak (öneri); kanıtlanmış etkisi yok
