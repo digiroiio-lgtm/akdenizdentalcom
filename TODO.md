@@ -349,5 +349,6 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## Yeni dil pilotu (31.12.2026)
 - Karar: önce Felemenkçe (6 sayfa), sonuç iyi çıkarsa Fransızca (6 sayfa). Ülkeye özel sigorta/vergi rehberleri iptal.
 - [x] Felemenkçe 6 sayfanın taslağı: `seo-content/drafts/2027-01-felemenkce-pilot.html` (yayında değil)
-- [ ] Yayından önce: ana dili Felemenkçe okuyucu, hekim onayı, WhatsApp'ta yanıt verecek kişi, NZa 2027 rakamlarını resmî belgeyle karşılaştırma, kullanıcı onayı (4 Ocak trafik kontrolünden sonra)
+- [ ] Yayından önce: ana dili Felemenkçe okuyucu, hekim onayı, NZa 2027 rakamlarını resmî belgeyle karşılaştırma, kullanıcı onayı (4 Ocak trafik kontrolünden sonra)
 - [ ] Yayından 90 gün sonra: tıklama ve NL- kodlu WhatsApp mesajları; büyüt / durdur kararı
+- [x] Felemenkçe WhatsApp mesajlarına Elif İngilizce yanıt verecek (+90 541 248 35 62); hazır mesajlar `nl-pilot-2027-01/whatsapp.json`
