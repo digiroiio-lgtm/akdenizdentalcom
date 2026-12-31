@@ -375,6 +375,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] `seo-content/drafts/2027-01-denetim-2/`: `rapor.html`, `denetim-2.xlsx` (18 sayfa), `bulgular.csv`, `sayfa_envanteri.csv`, `is_listesi.csv`, `soru_firsatlari.csv`. Sitede değişiklik yok. Puan 67/100.
 - YANLIŞ ÇIKTI, YAPMA: pl/all-on-4 ile pl/all-on-4-dental-implants-abroad birleştirme. İkincisi Google yapay zekâ özetlerinde en çok atıf alan Lehçe sayfa; yalnız metin ayrıştırılacak.
 - KORU: /dental-finance-turkey (İngiltere taksit sorularında yapay zekâ atıfı alıyor).
-- [ ] ONAY BEKLİYOR (24 saat): A2-03 gizli reviewedBy/lastReviewed 5 sayfadan silinsin (all-on-4, all-on-6, e-max, can-enamel-regrow, how-long-do-emax-veneers-last); A2-21 all-on-4-dental-implants-abroad Meta pikseli 625783863491773 olsun; A2-19 ru/faq ve de/faq'te "İngilizce konuşan hastalar" sorusu
+- [x] YAYINLANDI (31.12.2026, kullanıcı onayı): A2-03 gizli hekim kaydı 5 sayfadan silindi (şemada 111 = görünen 111); A2-21 Meta pikseli eşitlendi; A2-19 ru/faq ve de/faq sorusu düzeltildi
+- [ ] ONAY BEKLİYOR: pl/faq aynı hata ("pacjentów anglojęzycznych"); ro/faq cevabı "sağlık çalışanlarının çoğu Romence konuşur" diyor, doğru değil
 - [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
 - [ ] 4 Ocak sonrası: rs6/rbtools/rslider 261 sayfadan kaldır (kopyada test edildi, fark 0); title-bg.webp preload DE/PL/RO/RU (248 sayfa); 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
