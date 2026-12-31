@@ -1,0 +1,42 @@
+{
+ "en": {"phone": "905412483562", "hi": "Hi Elif, I would like a treatment plan and a price for", "form": ["/contact-us", "Fill in the form"], "button": "Send your X-ray on WhatsApp",
+  "free": "The consultation, panoramic X-ray and 3D scan are free at the clinic.",
+  "pack": "The package includes a hotel with breakfast and airport transfers. Flights are not included.",
+  "pages": {
+   "dental-implants": ["EN-IMP", "Dental implant price at Akdeniz Dental", "dental implants", [["Osstem implant, without crown", "€300"], ["Crown on the implant", "€150"]], "free"],
+   "all-on-4": ["EN-A4", "All-on-4 price at Akdeniz Dental", "All-on-4", [["One jaw", "from €3,500"], ["Both jaws", "€6,000"]], "pack"],
+   "all-on-6": ["EN-A6", "All-on-6 price at Akdeniz Dental", "All-on-6", [["One jaw", "from €4,000"], ["Both jaws", "€6,700"]], "pack"],
+   "zirconium-crowns": ["EN-ZIR", "Zirconium crown price", "zirconium crowns", [["Zirconium crown, per tooth", "from €150"]], "free"],
+   "e-max": ["EN-EMAX", "E-max veneer price", "E-max veneers", [["E-max veneer, per tooth", "from €225"]], "free"],
+   "hollywood-smile": ["EN-HS", "What would your new smile cost?", "a Hollywood smile", [["Zirconium crown, per tooth", "from €150"], ["E-max veneer, per tooth", "from €225"]], "free"]}},
+ "de": {"phone": "905074524049", "hi": "Hallo Dilek, ich möchte einen Behandlungsplan und einen Preis für", "form": ["/de/contact-us", "Formular ausfüllen"], "button": "Röntgenbild per WhatsApp senden",
+  "free": "Beratung, Panorama-Röntgen und 3D-Aufnahme sind in der Klinik kostenlos.",
+  "pack": "Im Paket enthalten: Hotel mit Frühstück und Flughafentransfer. Der Flug ist nicht enthalten.",
+  "pages": {
+   "dental-implants": ["DE-IMP", "Preis für ein Zahnimplantat bei Akdeniz Dental", "Zahnimplantate", [["Osstem-Implantat, ohne Krone", "300 €"], ["Krone auf dem Implantat", "150 €"]], "free"],
+   "all-on-4": ["DE-A4", "All-on-4: Preis bei Akdeniz Dental", "All-on-4", [["Ein Kiefer", "ab 3.500 €"], ["Beide Kiefer", "6.000 €"]], "pack"],
+   "all-on-6": ["DE-A6", "All-on-6: Preis bei Akdeniz Dental", "All-on-6", [["Ein Kiefer", "ab 4.000 €"], ["Beide Kiefer", "6.700 €"]], "pack"],
+   "zirconium-crowns": ["DE-ZIR", "Preis für Zirkonkronen", "Zirkonkronen", [["Zirkonkrone, pro Zahn", "ab 150 €"]], "free"],
+   "e-max": ["DE-EMAX", "Preis für E-max-Veneers", "E-max-Veneers", [["E-max-Veneer, pro Zahn", "ab 225 €"]], "free"],
+   "hollywood-smile": ["DE-HS", "Was würde Ihr neues Lächeln kosten?", "ein Hollywood Smile", [["Zirkonkrone, pro Zahn", "ab 150 €"], ["E-max-Veneer, pro Zahn", "ab 225 €"]], "free"]}},
+ "pl": {"phone": "905353998999", "hi": "Dzień dobry, proszę o plan leczenia i cenę:", "form": ["/pl/contact-us", "Wypełnij formularz"], "button": "Wyślij RTG przez WhatsApp",
+  "free": "Konsultacja, zdjęcie panoramiczne i tomografia 3D są w klinice bezpłatne.",
+  "pack": "Pakiet obejmuje hotel ze śniadaniem i transfer z lotniska i na lotnisko. Lot nie jest wliczony w cenę.",
+  "pages": {
+   "dental-implants": ["PL-IMP", "Cena implantu zęba w Akdeniz Dental", "implanty zębów", [["Implant Osstem, bez korony", "300 €"], ["Korona na implancie", "150 €"]], "free"],
+   "all-on-4": ["PL-A4", "Cena All-on-4 w Akdeniz Dental", "All-on-4", [["Jedna szczęka", "od 3500 €"], ["Obie szczęki", "6000 €"]], "pack"],
+   "all-on-6": ["PL-A6", "Cena All-on-6 w Akdeniz Dental", "All-on-6", [["Jedna szczęka", "od 4000 €"], ["Obie szczęki", "6700 €"]], "pack"],
+   "zirconium-crowns": ["PL-ZIR", "Cena korony cyrkonowej", "korony cyrkonowe", [["Korona cyrkonowa, za ząb", "od 150 €"]], "free"],
+   "e-max": ["PL-EMAX", "Cena licówek E-max", "licówki E-max", [["Licówka E-max, za ząb", "od 225 €"]], "free"],
+   "hollywood-smile": ["PL-HS", "Ile kosztowałby Twój nowy uśmiech?", "hollywoodzki uśmiech", [["Korona cyrkonowa, za ząb", "od 150 €"], ["Licówka E-max, za ząb", "od 225 €"]], "free"]}},
+ "ru": {"phone": "905549874049", "hi": "Здравствуйте! Хочу получить план лечения и цену:", "form": ["/ru/kontakty", "Заполнить форму"], "button": "Отправить снимок в WhatsApp",
+  "free": "Консультация, панорамный снимок и 3D-томография в клинике бесплатны.",
+  "pack": "В пакет входят отель с завтраком и трансфер из аэропорта и обратно. Перелёт не включён.",
+  "pages": {
+   "dental-implants": ["RU-IMP", "Цена зубного импланта в Akdeniz Dental", "имплантация зубов", [["Имплант Osstem, без коронки", "300 €"], ["Коронка на имплант", "150 €"]], "free"],
+   "all-on-4": ["RU-A4", "Цена All-on-4 в Akdeniz Dental", "All-on-4", [["Одна челюсть", "от 3 500 €"], ["Обе челюсти", "6 000 €"]], "pack"],
+   "all-on-6": ["RU-A6", "Цена All-on-6 в Akdeniz Dental", "All-on-6", [["Одна челюсть", "от 4 000 €"], ["Обе челюсти", "6 700 €"]], "pack"],
+   "zirconium-crowns": ["RU-ZIR", "Цена циркониевой коронки", "циркониевые коронки", [["Циркониевая коронка, за зуб", "от 150 €"]], "free"],
+   "e-max": ["RU-EMAX", "Цена виниров E-max", "виниры E-max", [["Винир E-max, за зуб", "от 225 €"]], "free"],
+   "hollywood-smile": ["RU-HS", "Сколько будет стоить ваша новая улыбка?", "голливудская улыбка", [["Циркониевая коронка, за зуб", "от 150 €"], ["Винир E-max, за зуб", "от 225 €"]], "free"]}}
+}
