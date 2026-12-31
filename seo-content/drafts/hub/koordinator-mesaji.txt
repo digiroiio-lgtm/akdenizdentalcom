@@ -1,0 +1,17 @@
+Merhaba,
+
+Sitemizde hastaların sorularını cevaplayan yeni bir rehber bölümü hazırlıyoruz. Hangi soruların gerçekten sorulduğunu en iyi siz biliyorsunuz.
+
+Son bir ayda hastaların en sık sorduğu 10 soruyu, mümkünse kendi dillerinde ve hastanın sorduğu gibi yazar mısınız?
+
+Her soru için:
+1. Soru
+2. Hastanın ülkesi
+3. Tedavi (implant, All-on-4, kron gibi)
+4. Hangisi: fiyat, korku, süre, seyahat, sonradan sorun çıkarsa
+
+Örnek: "Implantul cade după ce ajung acasă, ce fac?" / Romanya / implant / sonradan sorun çıkarsa
+
+Lütfen hastanın adını, telefonunu, fotoğrafını, röntgenini veya konuşmanın ekran görüntüsünü göndermeyin. Yalnızca soru yeterli.
+
+Teşekkürler!

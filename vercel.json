@@ -1,0 +1,1118 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/es/index",
+      "destination": "/es",
+      "permanent": true
+    },
+    {
+      "source": "/pt/index",
+      "destination": "/pt",
+      "permanent": true
+    },
+    {
+      "source": "/nl/index",
+      "destination": "/nl",
+      "permanent": true
+    },
+    {
+      "source": "/ru/index",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/ro/index",
+      "destination": "/ro",
+      "permanent": true
+    },
+    {
+      "source": "/pl/index",
+      "destination": "/pl",
+      "permanent": true
+    },
+    {
+      "source": "/de/index",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/de/research-style-1",
+      "destination": "/de/klinik-galerie",
+      "permanent": true
+    },
+    {
+      "source": "/pl/research-style-1",
+      "destination": "/pl/clinic-gallery",
+      "permanent": true
+    },
+    {
+      "source": "/ro/research-style-1",
+      "destination": "/ro/galerie-clinica",
+      "permanent": true
+    },
+    {
+      "source": "/ru/research-style-1",
+      "destination": "/ru/galereya-kliniki",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-4-dental-implants-before-and-after-turkey-1.jpg",
+      "destination": "/images/treatments/all-on-4-full-arch-before-after-case-1.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-4-dental-implants-before-and-after-turkey-2.jpg",
+      "destination": "/images/treatments/all-on-4-full-arch-before-after-case-2.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-4-dental-implants-before-and-after-turkey-3.jpg",
+      "destination": "/images/treatments/all-on-4-full-arch-before-after-case-3.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-4-dental-implnats-before-after-turkey-4.jpg",
+      "destination": "/images/treatments/all-on-4-full-arch-before-after-case-4.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-6-dental-implnats-before-after-turkey-1.jpg",
+      "destination": "/images/treatments/all-on-6-full-arch-before-after-case-1.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-6-dental-implnats-before-after-turkey-2.jpg",
+      "destination": "/images/treatments/all-on-6-full-arch-before-after-case-2.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/all-on-4-dental-implants-turkey.jpg",
+      "destination": "/images/treatments/all-on-4-dental-implants-diagram.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dental-implant-crown.jpg",
+      "destination": "/images/treatments/dental-implant-crown.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dental-implants-abutment-screw.jpg",
+      "destination": "/images/treatments/dental-implant-abutment-screw.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dental-implants-abutment.jpg",
+      "destination": "/images/treatments/dental-implant-abutment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dental-implants-body.jpg",
+      "destination": "/images/treatments/dental-implant-body.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/parts-of-dental-implants.jpg",
+      "destination": "/images/treatments/parts-of-a-dental-implant.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/types-of-dental-implants.jpg",
+      "destination": "/images/treatments/types-of-dental-implants.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/team/team-1.jpg",
+      "destination": "/images/homepage-1/team/dr-ali-burak-bozkurt.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/team/team-2.jpg",
+      "destination": "/images/homepage-1/team/dr-mustafa-akca.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/team/team-3.jpg",
+      "destination": "/images/homepage-1/team/dr-mehmet-onur-merey.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/team/team-5.jpg",
+      "destination": "/images/homepage-1/team/dr-omer-isen.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/img-02.png",
+      "destination": "/images/homepage-1/akdeniz-dental-dentists-antalya.png",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/img-013.jpg",
+      "destination": "/images/homepage-1/patient-video-testimonial.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/icon/setp-01.jpg",
+      "destination": "/images/icon/step-1-contact-akdeniz-dental.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/icon/setp-02.jpg",
+      "destination": "/images/icon/step-2-online-consultation.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/icon/setp-03.jpg",
+      "destination": "/images/icon/step-3-travel-to-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/icon/setp-04.jpg",
+      "destination": "/images/icon/step-4-treatment-in-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-01.jpg",
+      "destination": "/images/homepage-1/service/dental-implants-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-01b.jpg",
+      "destination": "/images/homepage-1/service/dental-implants-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-02.jpg",
+      "destination": "/images/homepage-1/service/all-on-4-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-02b.jpg",
+      "destination": "/images/homepage-1/service/all-on-4-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-03.jpg",
+      "destination": "/images/homepage-1/service/all-on-6-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-03b.jpg",
+      "destination": "/images/homepage-1/service/all-on-6-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-04.jpg",
+      "destination": "/images/homepage-1/service/hollywood-smile-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-04b.jpg",
+      "destination": "/images/homepage-1/service/hollywood-smile-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-05.jpg",
+      "destination": "/images/homepage-1/service/zirconium-crowns-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-05b.jpg",
+      "destination": "/images/homepage-1/service/zirconium-crowns-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-06.jpg",
+      "destination": "/images/homepage-1/service/e-max-antalya.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/service/service-06b.jpg",
+      "destination": "/images/homepage-1/service/e-max-antalya-treatment.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail1.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-1.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail2.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-2.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail3.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-3.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail4.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-4.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail5.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-5.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail6.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-6.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail7.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-7.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail8.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-8.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail9.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-9.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/homepage-1/portfolio/youtube-thumbnail10.jpg",
+      "destination": "/images/homepage-1/portfolio/patient-video-testimonial-10.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/de/full-mouth-dental-implants",
+      "destination": "/de/zahnimplantate-ganzer-kiefer",
+      "permanent": true
+    },
+    {
+      "source": "/pl/full-mouth-dental-implants",
+      "destination": "/pl/implanty-calej-szczeki",
+      "permanent": true
+    },
+    {
+      "source": "/ro/full-mouth-dental-implants",
+      "destination": "/ro/implanturi-dentare-dantura-completa",
+      "permanent": true
+    },
+    {
+      "source": "/ru/full-mouth-dental-implants",
+      "destination": "/ru/implantatsiya-vsey-chelyusti",
+      "permanent": true
+    },
+    {
+      "source": "/de/full-mouth-rehabilitation",
+      "destination": "/de/komplette-gebisssanierung",
+      "permanent": true
+    },
+    {
+      "source": "/pl/full-mouth-rehabilitation",
+      "destination": "/pl/kompleksowa-odbudowa-uzebienia",
+      "permanent": true
+    },
+    {
+      "source": "/ro/full-mouth-rehabilitation",
+      "destination": "/ro/reabilitare-orala-completa",
+      "permanent": true
+    },
+    {
+      "source": "/ru/full-mouth-rehabilitation",
+      "destination": "/ru/polnoe-vosstanovlenie-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/de/dental-bridges",
+      "destination": "/de/zahnbruecken",
+      "permanent": true
+    },
+    {
+      "source": "/pl/dental-bridges",
+      "destination": "/pl/mosty-zebowe",
+      "permanent": true
+    },
+    {
+      "source": "/ro/dental-bridges",
+      "destination": "/ro/punti-dentare",
+      "permanent": true
+    },
+    {
+      "source": "/ru/dental-bridges",
+      "destination": "/ru/zubnye-mosty",
+      "permanent": true
+    },
+    {
+      "source": "/de/sedation-dentistry",
+      "destination": "/de/zahnbehandlung-mit-sedierung",
+      "permanent": true
+    },
+    {
+      "source": "/pl/sedation-dentistry",
+      "destination": "/pl/sedacja-u-dentysty",
+      "permanent": true
+    },
+    {
+      "source": "/ro/sedation-dentistry",
+      "destination": "/ro/sedare-la-dentist",
+      "permanent": true
+    },
+    {
+      "source": "/ru/sedation-dentistry",
+      "destination": "/ru/lechenie-zubov-s-sedatsiey",
+      "permanent": true
+    },
+    {
+      "source": "/de/bone-graft-sinus-lift",
+      "destination": "/de/knochenaufbau-sinuslift",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bone-graft-sinus-lift",
+      "destination": "/pl/odbudowa-kosci-sinus-lift",
+      "permanent": true
+    },
+    {
+      "source": "/ro/bone-graft-sinus-lift",
+      "destination": "/ro/aditie-osoasa-sinus-lift",
+      "permanent": true
+    },
+    {
+      "source": "/ru/bone-graft-sinus-lift",
+      "destination": "/ru/kostnaya-plastika-sinus-lifting",
+      "permanent": true
+    },
+    {
+      "source": "/de/zirconia-crown-packages",
+      "destination": "/de/zirkonkronen-pakete",
+      "permanent": true
+    },
+    {
+      "source": "/pl/zirconia-crown-packages",
+      "destination": "/pl/pakiety-koron-cyrkonowych",
+      "permanent": true
+    },
+    {
+      "source": "/ro/zirconia-crown-packages",
+      "destination": "/ro/pachete-coroane-zirconiu",
+      "permanent": true
+    },
+    {
+      "source": "/ru/zirconia-crown-packages",
+      "destination": "/ru/pakety-tsirkonievyh-koronok",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-to-choose-a-dental-clinic-in-turkey",
+      "destination": "/de/zahnklinik-tuerkei-auswaehlen",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-to-choose-a-dental-clinic-in-turkey",
+      "destination": "/pl/pytania-do-kliniki-dentystycznej-w-turcji",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-to-choose-a-dental-clinic-in-turkey",
+      "destination": "/ro/cum-alegi-clinica-dentara-turcia",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-to-choose-a-dental-clinic-in-turkey",
+      "destination": "/ru/kak-vybrat-stomatologiyu-v-turtsii",
+      "permanent": true
+    },
+    {
+      "source": "/de/editorial-policy",
+      "destination": "/de/redaktionelle-richtlinien",
+      "permanent": true
+    },
+    {
+      "source": "/pl/editorial-policy",
+      "destination": "/pl/zasady-redakcyjne",
+      "permanent": true
+    },
+    {
+      "source": "/ro/editorial-policy",
+      "destination": "/ro/politica-editoriala",
+      "permanent": true
+    },
+    {
+      "source": "/ru/editorial-policy",
+      "destination": "/ru/redaktsionnaya-politika",
+      "permanent": true
+    },
+    {
+      "source": "/de/all-on-4-aftercare-after-treatment-in-antalya-turkey",
+      "destination": "/de/all-on-4-nachsorge",
+      "permanent": true
+    },
+    {
+      "source": "/pl/all-on-4-aftercare-after-treatment-in-antalya-turkey",
+      "destination": "/pl/all-on-4-pielegnacja-po-zabiegu",
+      "permanent": true
+    },
+    {
+      "source": "/ro/all-on-4-aftercare-after-treatment-in-antalya-turkey",
+      "destination": "/ro/all-on-4-ingrijire-dupa-tratament",
+      "permanent": true
+    },
+    {
+      "source": "/ru/all-on-4-aftercare-after-treatment-in-antalya-turkey",
+      "destination": "/ru/all-on-4-uhod-posle-lecheniya",
+      "permanent": true
+    },
+    {
+      "source": "/de/bad-breath-after-tooth-extraction",
+      "destination": "/de/mundgeruch-nach-zahnziehen",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bad-breath-after-tooth-extraction",
+      "destination": "/pl/nieswiezy-oddech-po-wyrwaniu-zeba",
+      "permanent": true
+    },
+    {
+      "source": "/ro/bad-breath-after-tooth-extraction",
+      "destination": "/ro/respiratie-neplacuta-dupa-extractie",
+      "permanent": true
+    },
+    {
+      "source": "/ru/bad-breath-after-tooth-extraction",
+      "destination": "/ru/zapah-izo-rta-posle-udaleniya-zuba",
+      "permanent": true
+    },
+    {
+      "source": "/de/can-i-get-dental-implants-after-having-dentures",
+      "destination": "/de/zahnimplantate-nach-prothese",
+      "permanent": true
+    },
+    {
+      "source": "/pl/can-i-get-dental-implants-after-having-dentures",
+      "destination": "/pl/implanty-po-protezie",
+      "permanent": true
+    },
+    {
+      "source": "/ro/can-i-get-dental-implants-after-having-dentures",
+      "destination": "/ro/implanturi-dentare-dupa-proteza",
+      "permanent": true
+    },
+    {
+      "source": "/ru/can-i-get-dental-implants-after-having-dentures",
+      "destination": "/ru/implanty-posle-semnyh-protezov",
+      "permanent": true
+    },
+    {
+      "source": "/de/can-you-have-dental-implants-with-gum-disease",
+      "destination": "/de/zahnimplantate-bei-parodontitis",
+      "permanent": true
+    },
+    {
+      "source": "/pl/can-you-have-dental-implants-with-gum-disease",
+      "destination": "/pl/implanty-przy-paradontozie",
+      "permanent": true
+    },
+    {
+      "source": "/ro/can-you-have-dental-implants-with-gum-disease",
+      "destination": "/ro/implanturi-dentare-si-parodontoza",
+      "permanent": true
+    },
+    {
+      "source": "/ru/can-you-have-dental-implants-with-gum-disease",
+      "destination": "/ru/implanty-pri-parodontite",
+      "permanent": true
+    },
+    {
+      "source": "/de/does-vaping-stain-teeth",
+      "destination": "/de/verfaerbt-vapen-die-zaehne",
+      "permanent": true
+    },
+    {
+      "source": "/pl/does-vaping-stain-teeth",
+      "destination": "/pl/czy-e-papierosy-przebarwiaja-zeby",
+      "permanent": true
+    },
+    {
+      "source": "/ro/does-vaping-stain-teeth",
+      "destination": "/ro/tigara-electronica-pateaza-dintii",
+      "permanent": true
+    },
+    {
+      "source": "/ru/does-vaping-stain-teeth",
+      "destination": "/ru/temneyut-li-zuby-ot-veypa",
+      "permanent": true
+    },
+    {
+      "source": "/de/emax-veneers-pros-and-cons",
+      "destination": "/de/e-max-veneers-vor-und-nachteile",
+      "permanent": true
+    },
+    {
+      "source": "/pl/emax-veneers-pros-and-cons",
+      "destination": "/pl/licowki-e-max-wady-i-zalety",
+      "permanent": true
+    },
+    {
+      "source": "/ro/emax-veneers-pros-and-cons",
+      "destination": "/ro/fatete-e-max-avantaje-dezavantaje",
+      "permanent": true
+    },
+    {
+      "source": "/ru/emax-veneers-pros-and-cons",
+      "destination": "/ru/viniry-e-max-plyusy-i-minusy",
+      "permanent": true
+    },
+    {
+      "source": "/de/gum-contouring",
+      "destination": "/de/zahnfleischkorrektur",
+      "permanent": true
+    },
+    {
+      "source": "/pl/gum-contouring",
+      "destination": "/pl/plastyka-dziasel",
+      "permanent": true
+    },
+    {
+      "source": "/ro/gum-contouring",
+      "destination": "/ro/remodelare-gingivala",
+      "permanent": true
+    },
+    {
+      "source": "/ru/gum-contouring",
+      "destination": "/ru/plastika-desen",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-long-do-all-on-4-dental-implants-last",
+      "destination": "/de/wie-lange-halten-all-on-4-implantate",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-long-do-all-on-4-dental-implants-last",
+      "destination": "/pl/jak-dlugo-wytrzymuja-implanty-all-on-4",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-long-do-all-on-4-dental-implants-last",
+      "destination": "/ro/cat-dureaza-implanturile-all-on-4",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-do-all-on-4-dental-implants-last",
+      "destination": "/ru/skolko-sluzhat-implanty-all-on-4",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-long-do-emax-veneers-last",
+      "destination": "/de/wie-lange-halten-e-max-veneers",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-long-do-emax-veneers-last",
+      "destination": "/pl/jak-dlugo-wytrzymuja-licowki-e-max",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-long-do-emax-veneers-last",
+      "destination": "/ro/cat-dureaza-fatetele-e-max",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-do-emax-veneers-last",
+      "destination": "/ru/skolko-sluzhat-viniry-e-max",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-long-do-veneers-last-antalya-turkey",
+      "destination": "/de/wie-lange-halten-veneers",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-long-do-veneers-last-antalya-turkey",
+      "destination": "/pl/jak-dlugo-wytrzymuja-licowki",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-long-do-veneers-last-antalya-turkey",
+      "destination": "/ro/cat-dureaza-fatetele-dentare",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-do-veneers-last-antalya-turkey",
+      "destination": "/ru/skolko-sluzhat-viniry",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-long-does-teeth-whitening-last",
+      "destination": "/de/wie-lange-haelt-zahnaufhellung",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-long-does-teeth-whitening-last",
+      "destination": "/pl/jak-dlugo-utrzymuje-sie-wybielanie-zebow",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-long-does-teeth-whitening-last",
+      "destination": "/ro/cat-dureaza-albirea-dintilor",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-does-teeth-whitening-last",
+      "destination": "/ru/skolko-derzhitsya-otbelivanie-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-many-times-can-a-crown-be-replaced",
+      "destination": "/de/wie-oft-kann-man-eine-krone-erneuern",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-many-times-can-a-crown-be-replaced",
+      "destination": "/pl/ile-razy-mozna-wymienic-korone",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-many-times-can-a-crown-be-replaced",
+      "destination": "/ro/de-cate-ori-se-poate-inlocui-o-coroana",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-many-times-can-a-crown-be-replaced",
+      "destination": "/ru/skolko-raz-mozhno-menyat-koronku",
+      "permanent": true
+    },
+    {
+      "source": "/de/how-to-stop-coffee-staining-teeth",
+      "destination": "/de/zahnverfaerbungen-durch-kaffee-vermeiden",
+      "permanent": true
+    },
+    {
+      "source": "/pl/how-to-stop-coffee-staining-teeth",
+      "destination": "/pl/przebarwienia-zebow-od-kawy",
+      "permanent": true
+    },
+    {
+      "source": "/ro/how-to-stop-coffee-staining-teeth",
+      "destination": "/ro/pete-de-cafea-pe-dinti",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-to-stop-coffee-staining-teeth",
+      "destination": "/ru/kak-izbezhat-naleta-ot-kofe",
+      "permanent": true
+    },
+    {
+      "source": "/de/hydrogen-peroxide-for-teeth-whitening",
+      "destination": "/de/wasserstoffperoxid-zahnaufhellung",
+      "permanent": true
+    },
+    {
+      "source": "/pl/hydrogen-peroxide-for-teeth-whitening",
+      "destination": "/pl/woda-utleniona-wybielanie-zebow",
+      "permanent": true
+    },
+    {
+      "source": "/ro/hydrogen-peroxide-for-teeth-whitening",
+      "destination": "/ro/apa-oxigenata-albirea-dintilor",
+      "permanent": true
+    },
+    {
+      "source": "/ru/hydrogen-peroxide-for-teeth-whitening",
+      "destination": "/ru/perekis-vodoroda-dlya-otbelivaniya-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/de/inlay-onlay-vs-crown",
+      "destination": "/de/inlay-onlay-oder-krone",
+      "permanent": true
+    },
+    {
+      "source": "/pl/inlay-onlay-vs-crown",
+      "destination": "/pl/inlay-onlay-czy-korona",
+      "permanent": true
+    },
+    {
+      "source": "/ro/inlay-onlay-vs-crown",
+      "destination": "/ro/inlay-onlay-sau-coroana",
+      "permanent": true
+    },
+    {
+      "source": "/ru/inlay-onlay-vs-crown",
+      "destination": "/ru/inley-onley-ili-koronka",
+      "permanent": true
+    },
+    {
+      "source": "/de/kill-tooth-pain-nerve-in-3-seconds-permanently",
+      "destination": "/de/zahnschmerzen-schnell-lindern",
+      "permanent": true
+    },
+    {
+      "source": "/pl/kill-tooth-pain-nerve-in-3-seconds-permanently",
+      "destination": "/pl/jak-szybko-usmierzyc-bol-zeba",
+      "permanent": true
+    },
+    {
+      "source": "/ro/kill-tooth-pain-nerve-in-3-seconds-permanently",
+      "destination": "/ro/cum-calmezi-rapid-durerea-de-dinti",
+      "permanent": true
+    },
+    {
+      "source": "/ru/kill-tooth-pain-nerve-in-3-seconds-permanently",
+      "destination": "/ru/kak-bystro-snyat-zubnuyu-bol",
+      "permanent": true
+    },
+    {
+      "source": "/de/pain-in-cheekbone-and-teeth",
+      "destination": "/de/schmerzen-wangenknochen-und-zaehne",
+      "permanent": true
+    },
+    {
+      "source": "/pl/pain-in-cheekbone-and-teeth",
+      "destination": "/pl/bol-kosci-policzkowej-i-zebow",
+      "permanent": true
+    },
+    {
+      "source": "/ro/pain-in-cheekbone-and-teeth",
+      "destination": "/ro/durere-pomet-si-dinti",
+      "permanent": true
+    },
+    {
+      "source": "/ru/pain-in-cheekbone-and-teeth",
+      "destination": "/ru/bol-v-skule-i-zubah",
+      "permanent": true
+    },
+    {
+      "source": "/de/replace-missing-teeth-antalya-turkey",
+      "destination": "/de/fehlende-zaehne-ersetzen",
+      "permanent": true
+    },
+    {
+      "source": "/pl/replace-missing-teeth-antalya-turkey",
+      "destination": "/pl/uzupelnianie-brakujacych-zebow",
+      "permanent": true
+    },
+    {
+      "source": "/ro/replace-missing-teeth-antalya-turkey",
+      "destination": "/ro/inlocuirea-dintilor-lipsa",
+      "permanent": true
+    },
+    {
+      "source": "/ru/replace-missing-teeth-antalya-turkey",
+      "destination": "/ru/vosstanovlenie-utrachennyh-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/de/teeth-whitening-turkey-antalya",
+      "destination": "/de/zahnaufhellung-tuerkei",
+      "permanent": true
+    },
+    {
+      "source": "/pl/teeth-whitening-turkey-antalya",
+      "destination": "/pl/wybielanie-zebow-turcja",
+      "permanent": true
+    },
+    {
+      "source": "/ro/teeth-whitening-turkey-antalya",
+      "destination": "/ro/albirea-dintilor-turcia",
+      "permanent": true
+    },
+    {
+      "source": "/ru/teeth-whitening-turkey-antalya",
+      "destination": "/ru/otbelivanie-zubov-v-turtsii",
+      "permanent": true
+    },
+    {
+      "source": "/de/veneers-vs-crowns",
+      "destination": "/de/veneers-oder-kronen",
+      "permanent": true
+    },
+    {
+      "source": "/pl/veneers-vs-crowns",
+      "destination": "/pl/licowki-czy-korony",
+      "permanent": true
+    },
+    {
+      "source": "/ro/veneers-vs-crowns",
+      "destination": "/ro/fatete-sau-coroane",
+      "permanent": true
+    },
+    {
+      "source": "/ru/veneers-vs-crowns",
+      "destination": "/ru/viniry-ili-koronki",
+      "permanent": true
+    },
+    {
+      "source": "/de/what-are-the-problems-with-all-on-4-dental-implants",
+      "destination": "/de/all-on-4-probleme",
+      "permanent": true
+    },
+    {
+      "source": "/pl/what-are-the-problems-with-all-on-4-dental-implants",
+      "destination": "/pl/all-on-4-problemy-i-powiklania",
+      "permanent": true
+    },
+    {
+      "source": "/ro/what-are-the-problems-with-all-on-4-dental-implants",
+      "destination": "/ro/all-on-4-probleme-posibile",
+      "permanent": true
+    },
+    {
+      "source": "/ru/what-are-the-problems-with-all-on-4-dental-implants",
+      "destination": "/ru/all-on-4-problemy",
+      "permanent": true
+    },
+    {
+      "source": "/de/why-are-my-teeth-yellow-when-i-brush-them-everyday",
+      "destination": "/de/warum-sind-meine-zaehne-gelb",
+      "permanent": true
+    },
+    {
+      "source": "/pl/why-are-my-teeth-yellow-when-i-brush-them-everyday",
+      "destination": "/pl/dlaczego-zeby-sa-zolte",
+      "permanent": true
+    },
+    {
+      "source": "/ro/why-are-my-teeth-yellow-when-i-brush-them-everyday",
+      "destination": "/ro/de-ce-sunt-dintii-galbeni",
+      "permanent": true
+    },
+    {
+      "source": "/ru/why-are-my-teeth-yellow-when-i-brush-them-everyday",
+      "destination": "/ru/pochemu-zuby-zheltye",
+      "permanent": true
+    },
+    {
+      "source": "/de/will-a-sinus-infection-cause-a-toothache",
+      "destination": "/de/zahnschmerzen-durch-nebenhoehlenentzuendung",
+      "permanent": true
+    },
+    {
+      "source": "/pl/will-a-sinus-infection-cause-a-toothache",
+      "destination": "/pl/bol-zeba-od-zatok",
+      "permanent": true
+    },
+    {
+      "source": "/ro/will-a-sinus-infection-cause-a-toothache",
+      "destination": "/ro/durere-de-dinti-de-la-sinuzita",
+      "permanent": true
+    },
+    {
+      "source": "/ru/will-a-sinus-infection-cause-a-toothache",
+      "destination": "/ru/zubnaya-bol-pri-gaymorite",
+      "permanent": true
+    },
+    {
+      "source": "/de/will-all-on-4-dental-implants-look-natural-in-antalya",
+      "destination": "/de/sehen-all-on-4-zaehne-natuerlich-aus",
+      "permanent": true
+    },
+    {
+      "source": "/pl/will-all-on-4-dental-implants-look-natural-in-antalya",
+      "destination": "/pl/czy-all-on-4-wyglada-naturalnie",
+      "permanent": true
+    },
+    {
+      "source": "/ro/will-all-on-4-dental-implants-look-natural-in-antalya",
+      "destination": "/ro/all-on-4-aspect-natural",
+      "permanent": true
+    },
+    {
+      "source": "/ru/will-all-on-4-dental-implants-look-natural-in-antalya",
+      "destination": "/ru/all-on-4-estestvennyy-vid",
+      "permanent": true
+    },
+    {
+      "source": "/de/clinic-gallery",
+      "destination": "/de/klinik-galerie",
+      "permanent": true
+    },
+    {
+      "source": "/ro/clinic-gallery",
+      "destination": "/ro/galerie-clinica",
+      "permanent": true
+    },
+    {
+      "source": "/ru/clinic-gallery",
+      "destination": "/ru/galereya-kliniki",
+      "permanent": true
+    },
+    {
+      "source": "/de/services",
+      "destination": "/de/zahnbehandlungen",
+      "permanent": true
+    },
+    {
+      "source": "/ro/services",
+      "destination": "/ro/tratamente",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services",
+      "destination": "/ru/lechenie",
+      "permanent": true
+    },
+    {
+      "source": "/pl/dental-implant-removal",
+      "destination": "/pl/usuwanie-implantow-zebowych",
+      "permanent": true
+    },
+    {
+      "source": "/ro/dental-implant-removal",
+      "destination": "/ro/indepartare-implant-dentar",
+      "permanent": true
+    },
+    {
+      "source": "/ru/dental-implant-removal",
+      "destination": "/ru/udalenie-zubnogo-implanta",
+      "permanent": true
+    },
+    {
+      "source": "/ro/before-after",
+      "destination": "/ro/inainte-si-dupa",
+      "permanent": true
+    },
+    {
+      "source": "/ro/contact-us",
+      "destination": "/ro/contact",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contact-us",
+      "destination": "/ru/kontakty",
+      "permanent": true
+    },
+    {
+      "source": "/ro/dental-implants",
+      "destination": "/ro/implant-dentar",
+      "permanent": true
+    },
+    {
+      "source": "/ru/dental-implants",
+      "destination": "/ru/implantatsiya-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/ro/our-history",
+      "destination": "/ro/despre-noi",
+      "permanent": true
+    },
+    {
+      "source": "/ru/our-history",
+      "destination": "/ru/o-nas",
+      "permanent": true
+    },
+    {
+      "source": "/ro/our-team",
+      "destination": "/ro/echipa-noastra",
+      "permanent": true
+    },
+    {
+      "source": "/ro/what-are-screwless-dental-implants-screw-implant-or-bonding",
+      "destination": "/ro/implanturi-dentare-fara-surub",
+      "permanent": true
+    },
+    {
+      "source": "/ru/what-are-screwless-dental-implants-screw-implant-or-bonding",
+      "destination": "/ru/implanty-bez-vinta",
+      "permanent": true
+    },
+    {
+      "source": "/ru/b1-tooth-shade",
+      "destination": "/ru/tsvet-zubov-b1",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-after-dental-implants-can-i-eat-normally",
+      "destination": "/ru/kogda-mozhno-est-posle-implantatsii",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/akdenizPdf2-compressed.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://akdenizdental.com/akdenizPdf2-compressed.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/documents/health-tourism-authorization-certificate-2026.pdf",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://akdenizdental.com/documents/health-tourism-authorization-certificate-2026.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, stale-while-revalidate=86400"
+        }
+      ]
+    }
+  ]
+}

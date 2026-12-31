@@ -1,0 +1,364 @@
+{
+ "checked": "2026-12-29",
+ "note": "Titles and abstracts were checked by web search; full texts were not read. Sources support the topic of the article, not every sentence.",
+ "sources": {
+  "ao4rev": {
+   "title": "All-on-Four Rehabilitation: A Systematic Review of Clinical Management, Workflow and Complications",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13605651/"
+  },
+  "ao4surv": {
+   "title": "Survival rates of axial and tilted implants in the rehabilitation of edentulous jaws using the All-on-four concept: A systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061444/"
+  },
+  "ao4long": {
+   "title": "The All-on-4 treatment concept for the rehabilitation of the completely edentulous mandible: A longitudinal study with 10 to 18 years of follow-up",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30924309/"
+  },
+  "ao4cons": {
+   "title": "Consensus statements and clinical recommendations on treatment indications, surgical procedures, prosthetic protocols and complications following All-On-4 standard treatment",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5429486/"
+  },
+  "ao4sat": {
+   "title": "A retrospective study on patient satisfaction and Oral Health-Related Quality of Life with fixed 4- or 6-implant supported prostheses over 3-7 years",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39392226/"
+  },
+  "prom": {
+   "title": "Patient- and Clinician-Reported Outcomes and Outcome Measures Evaluating Maxillary Full Arch Fixed Prostheses Supported by Different Numbers of Implants: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12930126/"
+  },
+  "smoke": {
+   "title": "Smoking and Dental Implants: A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8780868/"
+  },
+  "uclh": {
+   "title": "Dental extractions: post-operative instructions",
+   "url": "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/dental-extractions-post-operative-instructions"
+  },
+  "dry": {
+   "title": "Alveolar Osteitis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK582137/"
+  },
+  "over": {
+   "title": "A systematic review of studies comparing conventional complete denture and implant retained overdenture",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28666845/"
+  },
+  "root": {
+   "title": "Implant and root supported overdentures: a literature review and some data on bone loss in edentulous jaws",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146723/"
+  },
+  "fda": {
+   "title": "Dental Implants: What You Should Know",
+   "url": "https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know"
+  },
+  "perio1": {
+   "title": "Implant Health in Treated Periodontitis Patients: A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11352642/"
+  },
+  "perio2": {
+   "title": "Risk Factors for Peri-Implantitis: Effect of History of Periodontal Disease and Smoking Habits. A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5100643/"
+  },
+  "perio3": {
+   "title": "Implant treatment in periodontitis-susceptible patients: a systematic review",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18181930/"
+  },
+  "vape1": {
+   "title": "Effect of tobacco and nicotine in causing staining of dental hard tissues and dental materials: A systematic review and meta-analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932248/"
+  },
+  "vape2": {
+   "title": "Assessment of enamel discoloration in vitro following exposure to cigarette smoke and emissions from novel vapor and tobacco heating products",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30346667/"
+  },
+  "vape3": {
+   "title": "Experimental in vitro simulation of the impact of e-cigarette vapors on enamel and dentin",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41037091/"
+  },
+  "ven10": {
+   "title": "Retrospective study of pressed lithium disilicate veneers over ten years (International Journal of Prosthodontics, 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31664262/"
+  },
+  "venrev": {
+   "title": "Systematic review of the survival of ceramic veneers (Journal of Clinical Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7961608/"
+  },
+  "ven24": {
+   "title": "Retrospective study of E-max veneers (Cureus, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11126865/"
+  },
+  "gum1": {
+   "title": "Periodontal tissue changes after crown lengthening surgery: A systematic review and meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37251724/"
+  },
+  "gum2": {
+   "title": "Improved Gingival Margin Stability with a Digital Workflow in Esthetic Crown Lengthening",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732787/"
+  },
+  "gum3": {
+   "title": "Effect of aesthetic crown lengthening on life quality and self-esteem: 2-year study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13603051/"
+  },
+  "wh1": {
+   "title": "Prognosis in home dental bleaching: a systematic review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10329590/"
+  },
+  "wh2": {
+   "title": "Home-based chemically-induced whitening (bleaching) of teeth in adults",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517292/"
+  },
+  "wh3": {
+   "title": "Evaluation of the Effectiveness of Different Types of Professional Tooth Whitening: A Systematic Review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11672885/"
+  },
+  "wh4": {
+   "title": "At-home vs In-office Bleaching: An Updated Systematic Review and Meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40485133/"
+  },
+  "wh5": {
+   "title": "Tooth Whitening: What We Now Know",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4058574/"
+  },
+  "wh6": {
+   "title": "Safety issues of tooth whitening using peroxide-based materials",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23846062/"
+  },
+  "wh7": {
+   "title": "Hydrogen peroxide tooth-whitening (bleaching) products: review of adverse effects and safety issues",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16607324/"
+  },
+  "wh8": {
+   "title": "Tooth-bleaching procedures and their controversial effects: A literature review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4229680/"
+  },
+  "st1": {
+   "title": "Extrinsic discoloration of teeth",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/363748/"
+  },
+  "st2": {
+   "title": "Internal Tooth Whitening",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK603756/"
+  },
+  "cr1": {
+   "title": "All-ceramic or metal-ceramic tooth-supported fixed dental prostheses? A systematic review of the survival and complication rates. Part I: Single crowns",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25842099/"
+  },
+  "cr2": {
+   "title": "A systematic review of the survival and complication rates of all-ceramic and metal-ceramic reconstructions after an observation period of at least 3 years. Part I: Single crowns",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17594372/"
+  },
+  "cr3": {
+   "title": "Retrospective clinical study of tooth-supported single crowns: A multifactor analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546353/"
+  },
+  "in1": {
+   "title": "Onlays/partial crowns versus full crowns in restoring posterior teeth: a systematic review and meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36411462/"
+  },
+  "in2": {
+   "title": "Complications and survival rates of inlays and onlays vs complete coverage restorations: A systematic review and analysis of studies",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30019391/"
+  },
+  "in3": {
+   "title": "Clinical Behavior of Ceramic, Hybrid and Composite Onlays. A Systematic Review and Meta-Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7589045/"
+  },
+  "pa1": {
+   "title": "Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10919895/"
+  },
+  "pa2": {
+   "title": "Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intra-oral swelling",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270006/"
+  },
+  "pa3": {
+   "title": "Oral Facial Infection of Dental Origin: A Guide for the Medical Practitioner",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542165/"
+  },
+  "si1": {
+   "title": "Odontogenic sinusitis: A review of the current literature",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5915825/"
+  },
+  "si2": {
+   "title": "Chronic Maxillary Rhinosinusitis of Dental Origin: A Systematic Review of 674 Patient Cases",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4000986/"
+  },
+  "si3": {
+   "title": "Odontogenic sinusitis: an ancient but under-appreciated cause of maxillary sinusitis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22157162/"
+  },
+  "edent": {
+   "title": "Interventions for replacing missing teeth: prostheses for the edentulous mandible",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12362616/"
+  },
+  "prep": {
+   "title": "Tooth structure removal associated with various preparation designs for anterior teeth",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12070513/"
+  },
+  "sc1": {
+   "title": "Complications of screw- and cement-retained implant-supported full-arch restorations: a systematic review and meta-analysis",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32186285/"
+  },
+  "sc2": {
+   "title": "Cemented and screw-retained implant reconstructions: a systematic review of the survival and complication rates",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23062142/"
+  },
+  "sc3": {
+   "title": "A Systematic Review of Screw versus Cement-Retained Fixed Implant Supported Reconstructions",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6969698/"
+  },
+  "sh1": {
+   "title": "An Evaluation of Shade Differences Between Natural Anterior Teeth in Different Age Groups and Gender Using Commercially Available Shade Guides",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3508100/"
+  },
+  "sh2": {
+   "title": "Comparative evaluation of two techniques of shade matching",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11823573/"
+  },
+  "re1": {
+   "title": "Removal of failed dental implants revisited: Questions and answers",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6934347/"
+  },
+  "re2": {
+   "title": "A systematic review on removal of osseointegrated implants: an update",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10576342/"
+  },
+  "re3": {
+   "title": "Removal of dental implants: review of five different techniques",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26688293/"
+  }
+ },
+ "topics": {
+  "all-on-4-aftercare-after-treatment-in-antalya-turkey": [
+   "ao4rev",
+   "uclh",
+   "smoke"
+  ],
+  "bad-breath-after-tooth-extraction": [
+   "dry",
+   "uclh"
+  ],
+  "can-i-get-dental-implants-after-having-dentures": [
+   "over",
+   "root",
+   "fda"
+  ],
+  "can-you-have-dental-implants-with-gum-disease": [
+   "perio1",
+   "perio2",
+   "perio3"
+  ],
+  "does-vaping-stain-teeth": [
+   "vape1",
+   "vape2",
+   "vape3"
+  ],
+  "emax-veneers-pros-and-cons": [
+   "ven10",
+   "venrev",
+   "ven24"
+  ],
+  "gum-contouring": [
+   "gum1",
+   "gum2",
+   "gum3"
+  ],
+  "how-long-do-all-on-4-dental-implants-last": [
+   "ao4long",
+   "ao4surv",
+   "smoke"
+  ],
+  "how-long-does-teeth-whitening-last": [
+   "wh1",
+   "wh2",
+   "wh3"
+  ],
+  "how-many-times-can-a-crown-be-replaced": [
+   "cr1",
+   "cr2",
+   "cr3"
+  ],
+  "how-to-stop-coffee-staining-teeth": [
+   "st1",
+   "st2",
+   "wh8"
+  ],
+  "hydrogen-peroxide-for-teeth-whitening": [
+   "wh6",
+   "wh7",
+   "wh5"
+  ],
+  "inlay-onlay-vs-crown": [
+   "in1",
+   "in2",
+   "in3"
+  ],
+  "kill-tooth-pain-nerve-in-3-seconds-permanently": [
+   "pa1",
+   "pa2",
+   "pa3"
+  ],
+  "pain-in-cheekbone-and-teeth": [
+   "si1",
+   "si2",
+   "pa3"
+  ],
+  "replace-missing-teeth-antalya-turkey": [
+   "fda",
+   "edent",
+   "smoke"
+  ],
+  "teeth-whitening-turkey-antalya": [
+   "wh3",
+   "wh4",
+   "wh2"
+  ],
+  "veneers-vs-crowns": [
+   "prep",
+   "venrev",
+   "cr1"
+  ],
+  "what-are-the-problems-with-all-on-4-dental-implants": [
+   "ao4rev",
+   "ao4cons",
+   "smoke"
+  ],
+  "why-are-my-teeth-yellow-when-i-brush-them-everyday": [
+   "st2",
+   "st1",
+   "wh8"
+  ],
+  "will-a-sinus-infection-cause-a-toothache": [
+   "si1",
+   "si2",
+   "si3"
+  ],
+  "will-all-on-4-dental-implants-look-natural-in-antalya": [
+   "ao4sat",
+   "prom",
+   "ao4rev"
+  ],
+  "pret-implant-dentar-turcia": [
+   "fda",
+   "smoke"
+  ],
+  "what-are-screwless-dental-implants-screw-implant-or-bonding": [
+   "sc1",
+   "sc2",
+   "sc3"
+  ],
+  "all-on-4-dental-implants-abroad": [
+   "ao4surv",
+   "ao4rev"
+  ],
+  "b1-tooth-shade": [
+   "sh1",
+   "sh2",
+   "wh5"
+  ],
+  "dental-implant-removal": [
+   "re1",
+   "re2",
+   "re3"
+  ]
+ }
+}

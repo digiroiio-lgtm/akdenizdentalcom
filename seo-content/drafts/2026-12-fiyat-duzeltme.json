@@ -1,0 +1,300 @@
+{
+ "all-on-6": [
+  {
+   "old": "from €3,000",
+   "new": "from €4,000",
+   "count": 5
+  },
+  {
+   "old": "\"minPrice\": 3000, \"maxPrice\": 5000,",
+   "new": "\"minPrice\": 4000,",
+   "count": 1
+  },
+  {
+   "old": "€3,000 - €5,000",
+   "new": "€4,000 (both jaws: €6,700)",
+   "count": 1
+  }
+ ],
+ "all-on-4": [
+  {
+   "old": "\"minPrice\": 3500, \"maxPrice\": 7000,",
+   "new": "\"minPrice\": 3500,",
+   "count": 1
+  },
+  {
+   "old": "€3,500 - €7,000",
+   "new": "€3,500 (both jaws: €6,000)",
+   "count": 1
+  }
+ ],
+ "all-on-4-dental-implants-abroad": [
+  {
+   "old": "All-on-4 in Turkey typically costs £3,000 to £6,000 per arch,",
+   "new": "At Akdeniz Dental in Antalya, All-on-4 costs from €3,500 per arch (€6,000 for both arches),",
+   "count": 2
+  },
+  {
+   "old": "In Turkey, the cost of All-on-4 dental implants ranges from £3,000 to £6,000 per arch.",
+   "new": "At our clinic in Turkey, the cost of All-on-4 dental implants starts from €3,500 per arch.",
+   "count": 1
+  },
+  {
+   "old": "price ranging from £3,000 to £6,000 per arch.",
+   "new": "price starting from €3,500 per arch.",
+   "count": 1
+  }
+ ],
+ "zirconium-crowns": [
+  {
+   "old": "vary between €230-€430 for a single zirconium crown.",
+   "new": "start from €150 at Akdeniz Dental for a single zirconium crown.",
+   "count": 1
+  }
+ ],
+ "e-max": [
+  {
+   "old": "£200",
+   "new": "€225",
+   "count": 4
+  },
+  {
+   "old": "&pound;200",
+   "new": "&euro;225",
+   "count": 3
+  },
+  {
+   "old": "\"minPrice\": 200, \"priceCurrency\": \"GBP\"",
+   "new": "\"minPrice\": 225, \"priceCurrency\": \"EUR\"",
+   "count": 1
+  }
+ ],
+ "de/all-on-6": [
+  {
+   "old": "All-on-6 Zahnimplantate kosten in der Türkei im Allgemeinen zwischen 3.000 und 5.000 Euro pro Kiefer.",
+   "new": "All-on-6 Zahnimplantate kosten bei Akdeniz Dental in Antalya ab 4.000 Euro pro Kiefer (beide Kiefer: 6.700 Euro).",
+   "count": 2
+  },
+  {
+   "old": "Im Allgemeinen liegen sie jedoch zwischen 3.000 und 5.000 Euro pro Kiefer.",
+   "new": "Bei Akdeniz Dental in Antalya beginnen sie bei 4.000 Euro pro Kiefer.",
+   "count": 1
+  },
+  {
+   "old": "ab 3.000 € pro Kiefer (in der Regel 3.000–5.000 €)",
+   "new": "ab 4.000 € pro Kiefer (beide Kiefer: 6.700 €)",
+   "count": 1
+  }
+ ],
+ "de/all-on-4": [
+  {
+   "old": "(in der Regel 3.500–7.000 €)",
+   "new": "(beide Kiefer: 6.000 €)",
+   "count": 1
+  }
+ ],
+ "de/all-on-4-dental-implants-abroad": [
+  {
+   "old": "In der Türkei kosten All-on-4 Zahnimplantate etwa 5.800 bis 7.000 Euro pro Kiefer,",
+   "new": "Bei Akdeniz Dental in Antalya kosten All-on-4 Zahnimplantate ab 3.500 Euro pro Kiefer (beide Kiefer: 6.000 Euro),",
+   "count": 2
+  },
+  {
+   "old": "In der Türkei hingegen liegen die Kosten für All-on-4 Zahnimplantate zwischen 5.800 und 7.000 Euro pro Kiefer.",
+   "new": "In unserer Klinik in der Türkei hingegen beginnen die Kosten für All-on-4 Zahnimplantate bei 3.500 Euro pro Kiefer.",
+   "count": 1
+  },
+  {
+   "old": "Preis von 3500 bis 7.000 € pro Kiefer",
+   "new": "Preis ab 3.500 € pro Kiefer",
+   "count": 1
+  }
+ ],
+ "de/zirconium-crowns": [
+  {
+   "old": "ab 230 €",
+   "new": "ab 150 €",
+   "count": 4
+  },
+  {
+   "old": "Eine einzelne Zirkonkrone kostet in der Türkei zwischen 230 und 430 Euro.",
+   "new": "Eine einzelne Zirkonkrone kostet bei Akdeniz Dental in Antalya ab 150 Euro.",
+   "count": 2
+  },
+  {
+   "old": "In der Türkei liegen die Kosten für eine einzelne Zirkonkrone zwischen 230 und 430 Euro.",
+   "new": "In unserer Klinik in der Türkei beginnen die Kosten für eine einzelne Zirkonkrone bei 150 Euro.",
+   "count": 1
+  }
+ ],
+ "de/e-max": [
+  {
+   "old": "ab 200 £",
+   "new": "ab 225 €",
+   "count": 1
+  }
+ ],
+ "pl/all-on-6": [
+  {
+   "old": "Implanty All-on-6 w Turcji kosztują zwykle od 3 000 do 5 000 euro za szczękę.",
+   "new": "Implanty All-on-6 w Akdeniz Dental w Antalyi kosztują od 4 000 euro za szczękę (obie szczęki: 6 700 euro).",
+   "count": 2
+  },
+  {
+   "old": "Ale zwykle kosztuje od 3 000 do 5 000 euro za szczękę.",
+   "new": "W naszej klinice w Antalyi zaczyna się od 4 000 euro za szczękę.",
+   "count": 1
+  }
+ ],
+ "pl/all-on-4": [
+  {
+   "old": "W Turcji koszt implantów All-on-4 wynosi zwykle od 3 500 do 7 000 euro za łuk,",
+   "new": "W Akdeniz Dental w Antalyi koszt implantów All-on-4 wynosi od 3 500 euro za łuk (oba łuki: 6 000 euro),",
+   "count": 2
+  },
+  {
+   "old": "W Turcji koszt implantów stomatologicznych metodą All-on-4 wynosi od 3 500 do 7 000 euro za łuk.",
+   "new": "W naszej klinice w Turcji koszt implantów stomatologicznych metodą All-on-4 wynosi od 3 500 euro za łuk.",
+   "count": 1
+  },
+  {
+   "old": "cenie od 3 500 do 7 000 euro za łuk",
+   "new": "cenie od 3 500 euro za łuk",
+   "count": 1
+  }
+ ],
+ "pl/all-on-4-dental-implants-abroad": [
+  {
+   "old": "W Turcji All-on-4 kosztuje zwykle od 3 500 do 7 000 euro za łuk,",
+   "new": "W Akdeniz Dental w Antalyi All-on-4 kosztuje od 3 500 euro za łuk (oba łuki: 6 000 euro),",
+   "count": 2
+  },
+  {
+   "old": "W Turcji koszt implantów stomatologicznych metodą All-on-4 wynosi od 3 500 do 7 000 euro za łuk.",
+   "new": "W naszej klinice w Turcji koszt implantów stomatologicznych metodą All-on-4 wynosi od 3 500 euro za łuk.",
+   "count": 1
+  },
+  {
+   "old": "cenie od 3 500 do 7 000 euro za łuk",
+   "new": "cenie od 3 500 euro za łuk",
+   "count": 1
+  }
+ ],
+ "pl/zirconium-crowns": [
+  {
+   "old": "od 230 do 430 euro za koronę",
+   "new": "od 150 euro za koronę",
+   "count": 4
+  },
+  {
+   "old": "Korona cyrkonowa w Turcji kosztuje zwykle od 230 do 430 euro za sztukę,",
+   "new": "Korona cyrkonowa w Akdeniz Dental w Antalyi kosztuje od 150 euro za sztukę,",
+   "count": 2
+  },
+  {
+   "old": "Ceny koron cyrkonowych w Turcji wahają się od 230 do 430 euro za",
+   "new": "Ceny koron cyrkonowych w naszej klinice w Turcji zaczynają się od 150 euro za",
+   "count": 1
+  }
+ ],
+ "pl/e-max": [
+  {
+   "old": "od 200 £",
+   "new": "od 225 €",
+   "count": 1
+  }
+ ],
+ "ro/all-on-6": [
+  {
+   "old": "În Turcia, implanturile All-on-6 costă de obicei între 3.000 și 5.000 de dolari pe maxilar.",
+   "new": "La Akdeniz Dental în Antalya, implanturile All-on-6 costă de la 4.000 de euro pe maxilar (ambele maxilare: 6.700 de euro).",
+   "count": 2
+  },
+  {
+   "old": "Dar, de obicei, costă între 3.000 și 5.000 de dolari pe maxilar.",
+   "new": "La clinica noastră din Antalya, costă de la 4.000 de euro pe maxilar.",
+   "count": 1
+  }
+ ],
+ "ro/all-on-4-dental-implants-abroad": [
+  {
+   "old": "În Turcia, implanturile dentare All-on-4 costă de regulă între 3.500 € și 7.000 € pe arcadă.",
+   "new": "La Akdeniz Dental în Antalya, implanturile dentare All-on-4 costă de la 3.500 € pe arcadă (ambele arcade: 6.000 €).",
+   "count": 2
+  },
+  {
+   "old": "În Turcia, costul implanturilor dentare All-on-4 variază între 3.500 € și 7.000 € pe arcadă.",
+   "new": "La clinica noastră din Turcia, costul implanturilor dentare All-on-4 pornește de la 3.500 € pe arcadă.",
+   "count": 1
+  },
+  {
+   "old": "accesibil, variind între 3.500 € și 7.000 € pe arcadă.",
+   "new": "accesibil, de la 3.500 € pe arcadă.",
+   "count": 1
+  }
+ ],
+ "ro/zirconium-crowns": [
+  {
+   "old": "În Turcia, o coroană de zirconiu costă între 230 € și 430 €,",
+   "new": "La Akdeniz Dental în Antalya, o coroană de zirconiu costă de la 150 €,",
+   "count": 2
+  },
+  {
+   "old": "Prețurile pentru Turcia ale coroanelor de zirconiu variază între 230 € și 430 € pentru",
+   "new": "La clinica noastră din Turcia, prețurile coroanelor de zirconiu pornesc de la 150 € pentru",
+   "count": 1
+  }
+ ],
+ "ro/e-max": [
+  {
+   "old": "de la 200 £",
+   "new": "de la 225 €",
+   "count": 1
+  }
+ ],
+ "ru/all-on-6": [
+  {
+   "old": "от 3 000 € на одну челюсть (обычно 3 000–5 000 €)",
+   "new": "от 4 000 € на одну челюсть (обе челюсти: 6 700 €)",
+   "count": 1
+  }
+ ],
+ "ru/all-on-4": [
+  {
+   "old": "(обычно 3 500–7 000 €)",
+   "new": "(обе челюсти: 6 000 €)",
+   "count": 1
+  }
+ ],
+ "ru/all-on-4-dental-implants-abroad": [
+  {
+   "old": "All-on-4 в Турции обычно стоит от £3 000 до £6 000 за одну челюсть,",
+   "new": "All-on-4 в Akdeniz Dental в Анталье стоит от 3 500 € за одну челюсть (обе челюсти: 6 000 €),",
+   "count": 2
+  },
+  {
+   "old": "В Турции имплантация All-on-4 стоит от £3 000 до £6 000 за одну челюсть.",
+   "new": "В нашей клинике в Турции имплантация All-on-4 стоит от 3 500 € за одну челюсть.",
+   "count": 1
+  },
+  {
+   "old": "цене — от £3 000 до £6 000 за одну челюсть.",
+   "new": "цене — от 3 500 € за одну челюсть.",
+   "count": 1
+  }
+ ],
+ "ru/zirconium-crowns": [
+  {
+   "old": "Циркониевая коронка в Турции обычно стоит от 230 до 430 € за зуб,",
+   "new": "Циркониевая коронка в Akdeniz Dental в Анталье стоит от 150 € за зуб,",
+   "count": 1
+  }
+ ],
+ "ru/e-max": [
+  {
+   "old": "от 200 £",
+   "new": "от 225 €",
+   "count": 1
+  }
+ ]
+}
