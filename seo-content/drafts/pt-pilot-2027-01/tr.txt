@@ -23,7 +23,7 @@ Portekiz'de özel klinikte diş yaptırmak pahalı olabilir. Akdeniz Dental Anta
 Ekipte ikisi çene cerrahı olmak üzere 12 diş hekimi var. Sağlık Bakanlığı kliniğe 24 Şubat 2026'da uluslararası sağlık turizmi yetkisi verdi. Tedavinizi hangi hekimin yapacağını sorabilirsiniz.
 @faq
 ? Portekizce konuşuyor musunuz?
-Evet. WhatsApp'ta bize Portekizce yazabilirsiniz.
+Evet. WhatsApp'ta Thuani size Portekizce yanıt verir.
 ? İlk tedavi planı kaç para?
 Ücretsiz. Röntgen gönderirsiniz, yazılı plan alırsınız. Klinikteki muayene, panoramik röntgen ve 3D tarama da ücretsizdir.
 ? Antalya'da ne kadar kalmalıyım?
@@ -146,12 +146,12 @@ Mümkün olan en az sayı. Çoğu kişiye 24'ten azı yeter.
 title: Türkiye'de diş hekimi fiyatları 2027 | Portekiz
 desc: Antalya'da kronlu implant 450 €'dan. Portekiz'de bir portal 1.200–2.500 € yazıyor. Tüm fiyatlar ve yolculuk masrafı.
 h1: Türkiye'de diş hekimi: 2027 fiyatları ve Portekiz ile karşılaştırma
-Akdeniz Dental Antalya'da kronlu implant 450 €'dan başlar. Portekiz'de ConsultaDentária.pt portalı diş başına 1.200 € ile 2.500 € arası yazıyor. Yolculuk masrafı hariç, diş başına en az 750 € fark var.
+Akdeniz Dental Antalya'da kronlu implant 450 €'dan başlar. Portekiz'de ConsultaDentária.pt portalı diş başına 1.200 € ile 2.500 € arası yazıyor. Yolculuk masrafı hariç, diş başına en az 750 € fark var. Zirkonyum kron bizde Portekiz için yazılan fiyatın üçte birinden az.
 @box Kısaca fiyatlarımız | Kronlu implant = 450 €'dan | Zirkonyum kron = 150 €'dan | All-on-4, tek çene = 3.500 €'dan
 ## Portekiz ve Antalya yan yana
 | Tedavi | Portekiz, yaklaşık fiyat | Akdeniz Dental, Antalya |
 | Kronlu implant | 1.200–2.500 € | 450 €'dan |
-| All-on-4, tek çene | 5.000–12.000 € | 3.500 €'dan, otel dahil |
+| Zirkonyum kron, diş başına | 500–900 € | 150 €'dan |
 Portekiz rakamları ConsultaDentária.pt portalından (2026). Her kliniğin fiyatı ve fiyata dahil ettikleri farklıdır. Bu yüzden planımızı kendi teklifinizle karşılaştırın. Antalya fiyatına uçak, tekli tedavilerde otel de eklenir.
 ## Tüm fiyatlar
 | Tedavi | Fiyat |
