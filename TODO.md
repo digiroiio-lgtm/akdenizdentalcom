@@ -395,3 +395,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - DÜZELTME: denetimdeki "zigoma" aramaları implant değil, elmacık kemiği ağrısı (pain-in-cheekbone-and-teeth). Zigoma implantı için arama talebi kanıtı yok.
 - "implant dentar turcia" aramalarında Google ro/all-on-6 sayfasını gösteriyor (2.080 gösterim, sıra 9). Romence implant başlıkları planlanırken dikkate al.
 
+## Fiyat kutuları, 25 tedavi sayfası (31.12.2026)
+- [x] YAYINLANDI (kullanıcı onayı): EN, DE, PL, RU altışar sayfa ve ro/pachete-coroane-zirconiu. Metinler `seo-content/treatment_cta.json`, araç `tools/treatment_cta.py`. Yalnız kutu; metin, başlık, H1, H2 ve tarih aynı. Kutudaki her fiyat aynı sayfada da yazıyor.
+- WhatsApp kodları: FULL (tam çene implant), REHAB (rehabilitasyon), SED (sedasyon), BRI (köprü), BONE (kemik/sinüs), PAK (kron paketi); önünde dil: EN-, DE-, PL-, RU-, RO-PAK.
+- /dental-finance-turkey BİLEREK dışarıda: fiyatı yok, teklif formu var, yapay zekâ atıfı alıyor. Denetimdeki "26" sayısı bu sayfayı yanlışlıkla tedavi sayfası saymıştı.

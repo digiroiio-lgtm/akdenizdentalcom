@@ -1,5 +1,5 @@
 """Set <lastmod> in the sitemaps to the day the page text, title or description last changed (from git history).
-Menu, footer and hidden data do not count as a change. Dates are only moved forward, never back.
+Menu, footer, price boxes and hidden data do not count as a change. Dates are only moved forward, never back.
 Usage: python3 tools/sitemap_lastmod.py site 2026-12-27 [--write]   (first day to look at)
 """
 import datetime, html, io, json, pathlib, re, subprocess, sys, tarfile
@@ -8,6 +8,7 @@ BASE = "https://akdenizdental.com"
 red = {r["source"].strip("/"): r["destination"].strip("/") for r in json.loads(pathlib.Path("vercel.json").read_text())["redirects"]}
 
 def key(t):
+    t = re.sub(r"<!-- (cta|ro-cta):start -->.*?<!-- \1:end -->", "", t, flags=re.S)  # price boxes repeat prices of the page
     i = t.find("pbmit-title-bar"); b = t[max(i, 0):]; j = b.find("<footer"); b = b[:j] if j > 0 else b
     b = re.sub(r"<(script|style|noscript)\b.*?</\1>|<!--.*?-->", "", b, flags=re.S)
     b = re.sub(r"\W+", " ", html.unescape(re.sub(r"<[^>]+>", " ", b))).lower()
