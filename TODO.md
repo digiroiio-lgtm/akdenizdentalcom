@@ -385,3 +385,12 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] KULLANICI: GA4'te aynı bağlantı hesabına Görüntüleyici izni (mülk listesinde akdenizdental.com yok)
 - [ ] Hız, kalan: tek CSS dosyası (ayrı test)
 - [ ] 4 Ocak sonrası: 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
+
+## Search Console ilk okuma (31.12.2026, veri 29 Aralık'a kadar)
+- Günlük ortalama tık / gösterim / sıra: 1–16 Ara 43,4 / 7.780 / 9,1; 17–27 Ara 21,2 / 4.769 / 12,6; 28–29 Ara (yeni site) 26,5 / 4.618 / 11,7. Geçen yıl aynı dönem: 68,1 / 8.422, sonra 42,2 / 7.378.
+- Düşüş 17 Aralık'ta, siteye geçişten 11 gün önce başladı. Google Aralık çekirdek güncellemesi 2–18 Aralık (yalnız arama sonucundan, kaynak sayfa açılamadı). En çok kaybeden: inlay-onlay-vs-crown, b1-tooth-shade, pl/b1-tooth-shade, veneers-vs-crowns, hydrogen-peroxide.
+- 4 Ocak karşılaştırmasında temel dönem 17–27 Aralık alınmalı; 1–16 Aralık ile kıyaslamak yanlış alarm verir.
+- YAPAY TIKLAMA: 31 Eki, 1, 2, 12, 13 Kas 2026'da masaüstünden yaklaşık 2.076 fazla tık (sıra 17–28, tıklama oranı %60–100; Türkiye, Almanya, Polonya). 3 aylık dışa aktarımın %33'ü. Ticari kümelerin eski tık sayıları (All-on-4 410, implant Antalya 351 vb.) şişkin; temiz dönem 14 Kas – 16 Ara: All-on-4 2, All-on-6 2, implant Antalya 28.
+- DÜZELTME: denetimdeki "zigoma" aramaları implant değil, elmacık kemiği ağrısı (pain-in-cheekbone-and-teeth). Zigoma implantı için arama talebi kanıtı yok.
+- "implant dentar turcia" aramalarında Google ro/all-on-6 sayfasını gösteriyor (2.080 gösterim, sıra 9). Romence implant başlıkları planlanırken dikkate al.
+
