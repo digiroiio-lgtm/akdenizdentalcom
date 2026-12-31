@@ -27,7 +27,7 @@
     },
     {
       "source": "/de/research-style-1",
-      "destination": "/de/clinic-gallery",
+      "destination": "/de/klinik-galerie",
       "permanent": true
     },
     {
@@ -37,12 +37,12 @@
     },
     {
       "source": "/ro/research-style-1",
-      "destination": "/ro/clinic-gallery",
+      "destination": "/ro/galerie-clinica",
       "permanent": true
     },
     {
       "source": "/ru/research-style-1",
-      "destination": "/ru/clinic-gallery",
+      "destination": "/ru/galereya-kliniki",
       "permanent": true
     },
     {
@@ -909,23 +909,144 @@
       "source": "/ru/will-all-on-4-dental-implants-look-natural-in-antalya",
       "destination": "/ru/all-on-4-estestvennyy-vid",
       "permanent": true
+    },
+    {
+      "source": "/de/clinic-gallery",
+      "destination": "/de/klinik-galerie",
+      "permanent": true
+    },
+    {
+      "source": "/ro/clinic-gallery",
+      "destination": "/ro/galerie-clinica",
+      "permanent": true
+    },
+    {
+      "source": "/ru/clinic-gallery",
+      "destination": "/ru/galereya-kliniki",
+      "permanent": true
+    },
+    {
+      "source": "/de/services",
+      "destination": "/de/zahnbehandlungen",
+      "permanent": true
+    },
+    {
+      "source": "/ro/services",
+      "destination": "/ro/tratamente",
+      "permanent": true
+    },
+    {
+      "source": "/ru/services",
+      "destination": "/ru/lechenie",
+      "permanent": true
+    },
+    {
+      "source": "/pl/dental-implant-removal",
+      "destination": "/pl/usuwanie-implantow-zebowych",
+      "permanent": true
+    },
+    {
+      "source": "/ro/dental-implant-removal",
+      "destination": "/ro/indepartare-implant-dentar",
+      "permanent": true
+    },
+    {
+      "source": "/ru/dental-implant-removal",
+      "destination": "/ru/udalenie-zubnogo-implanta",
+      "permanent": true
+    },
+    {
+      "source": "/ro/before-after",
+      "destination": "/ro/inainte-si-dupa",
+      "permanent": true
+    },
+    {
+      "source": "/ro/contact-us",
+      "destination": "/ro/contact",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contact-us",
+      "destination": "/ru/kontakty",
+      "permanent": true
+    },
+    {
+      "source": "/ro/dental-implants",
+      "destination": "/ro/implant-dentar",
+      "permanent": true
+    },
+    {
+      "source": "/ru/dental-implants",
+      "destination": "/ru/implantatsiya-zubov",
+      "permanent": true
+    },
+    {
+      "source": "/ro/our-history",
+      "destination": "/ro/despre-noi",
+      "permanent": true
+    },
+    {
+      "source": "/ru/our-history",
+      "destination": "/ru/o-nas",
+      "permanent": true
+    },
+    {
+      "source": "/ro/our-team",
+      "destination": "/ro/echipa-noastra",
+      "permanent": true
+    },
+    {
+      "source": "/ro/what-are-screwless-dental-implants-screw-implant-or-bonding",
+      "destination": "/ro/implanturi-dentare-fara-surub",
+      "permanent": true
+    },
+    {
+      "source": "/ru/what-are-screwless-dental-implants-screw-implant-or-bonding",
+      "destination": "/ru/implanty-bez-vinta",
+      "permanent": true
+    },
+    {
+      "source": "/ru/b1-tooth-shade",
+      "destination": "/ru/tsvet-zubov-b1",
+      "permanent": true
+    },
+    {
+      "source": "/ru/how-long-after-dental-implants-can-i-eat-normally",
+      "destination": "/ru/kogda-mozhno-est-posle-implantatsii",
+      "permanent": true
     }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     },
     {
       "source": "/akdenizPdf2-compressed.pdf",
-      "headers": [{ "key": "Link", "value": "<https://akdenizdental.com/akdenizPdf2-compressed.pdf>; rel=\"canonical\"" }]
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://akdenizdental.com/akdenizPdf2-compressed.pdf>; rel=\"canonical\""
+        }
+      ]
     },
     {
       "source": "/documents/health-tourism-authorization-certificate-2026.pdf",
-      "headers": [{ "key": "Link", "value": "<https://akdenizdental.com/documents/health-tourism-authorization-certificate-2026.pdf>; rel=\"canonical\"" }]
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://akdenizdental.com/documents/health-tourism-authorization-certificate-2026.pdf>; rel=\"canonical\""
+        }
+      ]
     },
     {
       "source": "/(.*)",

@@ -16,7 +16,7 @@ def folder_lang(rel):
 # in all languages: slug_of() returns that key, native(lang, key) returns the real address part.
 import json as _j, pathlib as _p
 _d = _j.loads((_p.Path(__file__).resolve().parent.parent / "seo-content/url_slugs_native.json").read_text("utf-8"))
-NATIVE = {(l, k): v for g in _d.values() for k, vs in g.items() for l, v in zip(LANGS[1:], vs)}
+NATIVE = {(l, k): v for g in _d.values() for k, vs in g.items() for l, v in zip(LANGS[1:], vs) if v}  # null = English address kept
 _KEY = {(l, v): k for (l, k), v in NATIVE.items()}
 def native(lang, key): return NATIVE.get((lang, key), key)
 def slug_of(rel):

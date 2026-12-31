@@ -29,7 +29,7 @@
 - All-on-6: [English](https://akdenizdental.com/all-on-6) · [Deutsch](https://akdenizdental.com/de/all-on-6) · [Polski](https://akdenizdental.com/pl/all-on-6) · [Română](https://akdenizdental.com/ro/all-on-6) · [Русский](https://akdenizdental.com/ru/all-on-6)
 - Full mouth dental implants: [English](https://akdenizdental.com/full-mouth-dental-implants) · [Deutsch](https://akdenizdental.com/de/zahnimplantate-ganzer-kiefer) · [Polski](https://akdenizdental.com/pl/implanty-calej-szczeki) · [Română](https://akdenizdental.com/ro/implanturi-dentare-dantura-completa) · [Русский](https://akdenizdental.com/ru/implantatsiya-vsey-chelyusti)
 - Zirconia crowns: [English](https://akdenizdental.com/zirconium-crowns) · [Deutsch](https://akdenizdental.com/de/zirconium-crowns) · [Polski](https://akdenizdental.com/pl/zirconium-crowns) · [Română](https://akdenizdental.com/ro/zirconium-crowns) · [Русский](https://akdenizdental.com/ru/zirconium-crowns)
-- Dental implants: [English](https://akdenizdental.com/dental-implants) · [Deutsch](https://akdenizdental.com/de/dental-implants) · [Polski](https://akdenizdental.com/pl/dental-implants) · [Română](https://akdenizdental.com/ro/dental-implants) · [Русский](https://akdenizdental.com/ru/dental-implants)
+- Dental implants: [English](https://akdenizdental.com/dental-implants) · [Deutsch](https://akdenizdental.com/de/dental-implants) · [Polski](https://akdenizdental.com/pl/dental-implants) · [Română](https://akdenizdental.com/ro/implant-dentar) · [Русский](https://akdenizdental.com/ru/implantatsiya-zubov)
 
 ## Common patient questions
 - All-on-4 or All-on-6: what is the difference? Four or six implants carry a fixed bridge for one jaw. The dentist recommends one of them after checking the bone on a 3D scan. The page compares both options and prices. [Read more](https://akdenizdental.com/full-mouth-dental-implants)
@@ -133,7 +133,7 @@
 - [Zahnklinik in der Türkei: So wählen Sie richtig aus](https://akdenizdental.com/de/zahnklinik-tuerkei-auswaehlen): 10 Fragen an jede Zahnklinik in der Türkei mit den Antworten dieser Klinik: Zertifikat für Gesundheitstourismus, Name des Zahnarztes, schriftlicher Preis, Garantie und Hilfe zu Hause.
 - [So erstellen und prüfen wir unsere Inhalte](https://akdenizdental.com/de/redaktionelle-richtlinien)
 - [Vorher & Nachher Zahnbehandlungen in der Türkei bei Akdeniz Dental](https://akdenizdental.com/de/before-after)
-- [Galerie der Klinik](https://akdenizdental.com/de/clinic-gallery)
+- [Galerie der Klinik](https://akdenizdental.com/de/klinik-galerie)
 - [Akdeniz Dental Labor](https://akdenizdental.com/de/akdeniz-dental-lab): Das eigene Dentallabor der Klinik in Antalya. Zahntechniker und Zahnärzte arbeiten dort bei Kronen, Veneers und Implantatprothesen zusammen.
 - [FAQs zu Zahnbehandlungen in der Türkei](https://akdenizdental.com/de/faq): Allgemeine Fragen zur Zahnbehandlung in der Türkei: Kosten, Implantatmarken, Technik, Begleitung durch die Familie und Anreise.
 - [Kontaktieren Sie uns](https://akdenizdental.com/de/contact-us)
@@ -228,7 +228,7 @@
 - [Ból nerwu zęba: czy da się go uśmierzyć w 3 sekundy?](https://akdenizdental.com/pl/jak-szybko-usmierzyc-bol-zeba)
 - [Ból zębów od zatok: czy zapalenie zatok może go powodować?](https://akdenizdental.com/pl/bol-zeba-od-zatok)
 - [Czy e-papierosy przebarwiają zęby?](https://akdenizdental.com/pl/czy-e-papierosy-przebarwiaja-zeby)
-- [Czy implant stomatologiczne mogą zostac usunięte? Usuwanie implantów stomatologicznych](https://akdenizdental.com/pl/dental-implant-removal)
+- [Czy implant stomatologiczne mogą zostac usunięte? Usuwanie implantów stomatologicznych](https://akdenizdental.com/pl/usuwanie-implantow-zebowych)
 - [Czy implanty All on 4 w Antalyi będą wyglądać naturalnie?](https://akdenizdental.com/pl/czy-all-on-4-wyglada-naturalnie)
 - [Czy po latach noszenia protezy mogę mieć implanty zębowe w Antalyi?](https://akdenizdental.com/pl/implanty-po-protezie)
 - [Dlaczego mam żółte zęby mimo codziennego mycia?](https://akdenizdental.com/pl/dlaczego-zeby-sa-zolte)
@@ -257,7 +257,7 @@
 - [Implanturi dentare All-on-6 (All on Six) în Turcia, Antalya](https://akdenizdental.com/ro/all-on-6): Punte fixă pe șase implanturi, de la 4.000 € pentru o arcadă și 6.700 € pentru ambele. Prezintă cele două vizite, vindecarea de 3–4 luni, recuperarea și igiena.
 - [Implanturi dentare pentru toată dantura în Antalya, Turcia](https://akdenizdental.com/ro/implanturi-dentare-dantura-completa): Compară patru și șase implanturi pe arcadă: prețuri între 3.500 € și 6.700 €, ce include pachetul și ce se plătește separat, două vizite la de obicei 3–4 luni distanță și garanția.
 - [Coroane Zirconiu Antalya, Coroane dentale Turcia](https://akdenizdental.com/ro/zirconium-crowns): Coroane de zirconiu fără metal, de la 150 € pe dinte, gata de obicei în 1–5 zile. Explică examinarea, șlefuirea dinților, măsurătorile, coroanele provizorii și îngrijirea.
-- [Implant dentar în Antalya, Turcia](https://akdenizdental.com/ro/dental-implants): Ghid despre implanturile dentare: ce sunt, din ce sunt făcute și când sunt potrivite. Implant Osstem de la 300 €, coroana pe implant 150 €.
+- [Implant dentar în Antalya, Turcia](https://akdenizdental.com/ro/implant-dentar): Ghid despre implanturile dentare: ce sunt, din ce sunt făcute și când sunt potrivite. Implant Osstem de la 300 €, coroana pe implant 150 €.
 - [Reabilitare orală completă în Antalya, Turcia](https://akdenizdental.com/ro/reabilitare-orala-completa): Refacerea dinților de pe ambele arcade cu coroane, punți, implanturi și tratamentul gingiilor. Include prețuri pe tratamente și pachete de coroane de la 2.800 €.
 - [Fațete Emax Turcia, Fațete dentare la preț accesibil](https://akdenizdental.com/ro/e-max): Fațete subțiri din ceramică pentru dinții din față, de la 225 € pe dinte, realizate în laboratorul propriu, de obicei în 5–7 zile. Prezintă indicațiile, etapele și îngrijirea.
 - [Un zâmbet perfect în Turcia/Antalya (Zâmbet Hollywoodian)](https://akdenizdental.com/ro/hollywood-smile): Ce poate include un zâmbet hollywoodian: fațete, coroane și alte tratamente estetice. Explică opțiunile, cui se potrivesc și cum se face planul.
@@ -267,15 +267,15 @@
 - [16, 20 sau 24 de coroane din zirconiu în Antalya: prețuri](https://akdenizdental.com/ro/pachete-coroane-zirconiu): Prețuri de pachet cu hotel 5 nopți și transfer: 16 coroane 2.800 €, 20 de coroane 3.350 €, 24 de coroane 3.600 €. Arată ce se plătește separat și când ajung mai puține coroane.
 ### Clinica
 - [Clinică dentară în Antalya, Turcia](https://akdenizdental.com/ro)
-- [Despre noi: clinica Akdeniz Dental din Antalya](https://akdenizdental.com/ro/our-history)
-- [Echipa noastră: stomatologi din Antalya](https://akdenizdental.com/ro/our-team)
+- [Despre noi: clinica Akdeniz Dental din Antalya](https://akdenizdental.com/ro/despre-noi)
+- [Echipa noastră: stomatologi din Antalya](https://akdenizdental.com/ro/echipa-noastra)
 - [Cum alegeți o clinică dentară în Turcia](https://akdenizdental.com/ro/cum-alegi-clinica-dentara-turcia): 10 întrebări pentru orice clinică dentară din Turcia, cu răspunsurile acestei clinici: certificatul de turism medical, numele medicului, prețul în scris, garanția și ajutorul după întoarcere.
 - [Cum pregătim și verificăm conținutul](https://akdenizdental.com/ro/politica-editoriala)
-- [Înainte & După Tratamente Dentare în Turcia la Akdeniz Dental](https://akdenizdental.com/ro/before-after)
-- [Galerie clinică](https://akdenizdental.com/ro/clinic-gallery)
+- [Înainte & După Tratamente Dentare în Turcia la Akdeniz Dental](https://akdenizdental.com/ro/inainte-si-dupa)
+- [Galerie clinică](https://akdenizdental.com/ro/galerie-clinica)
 - [Laboratorul dentar Akdeniz Dental din Antalya](https://akdenizdental.com/ro/akdeniz-dental-lab): Laboratorul dentar propriu al clinicii din Antalya, unde tehnicienii realizează coroane, fațete și lucrări pe implanturi împreună cu medicii.
 - [Întrebări frecvente despre tratamentul stomatologic în Turcia](https://akdenizdental.com/ro/faq): Întrebări generale despre tratamentul dentar în Turcia: costuri, mărci de implanturi, tehnologii, călătoria cu familia și transportul.
-- [Contactați-ne](https://akdenizdental.com/ro/contact-us)
+- [Contactați-ne](https://akdenizdental.com/ro/contact)
 - [Tratament dentar în Turcia, Antalya](https://akdenizdental.com/ro/blog)
 ### Medici
 - [Dr. Mustafa Akça – medic stomatolog estetician în Antalya](https://akdenizdental.com/ro/mustafa-akca): Medic stomatolog, proprietar al clinicii.
@@ -309,13 +309,13 @@
 - [Implant dentar în Turcia: prețuri](https://akdenizdental.com/ro/pret-implant-dentar-turcia): Prețuri pentru implanturi: Osstem 300 €, Aiser și Medentika 450 €, Straumann 900 €; All-on-4 de la 3.500 €, All-on-6 de la 4.000 €. Explică ce include prețul și ce îl poate schimba.
 - [Implanturi All-on-4: probleme și riscuri posibile](https://akdenizdental.com/ro/all-on-4-probleme-posibile)
 - [Implanturi dentare All-on-4 în străinătate: Avantajele Turciei](https://akdenizdental.com/ro/all-on-4-dental-implants-abroad)
-- [Implanturi dentare fără șurub în Turcia: înșurubat vs cimentat](https://akdenizdental.com/ro/what-are-screwless-dental-implants-screw-implant-or-bonding)
+- [Implanturi dentare fără șurub în Turcia: înșurubat vs cimentat](https://akdenizdental.com/ro/implanturi-dentare-fara-surub)
 - [Inlay, onlay sau coroană dentară: ce să alegeți?](https://akdenizdental.com/ro/inlay-onlay-sau-coroana)
 - [La cât timp după implanturile dentare pot mânca normal?](https://akdenizdental.com/ro/how-long-after-dental-implants-can-i-eat-normally)
 - [Miros urât din gură după extracția unui dinte: cauze și soluții](https://akdenizdental.com/ro/respiratie-neplacuta-dupa-extractie)
 - [Nuanța dentară B1: Ce este nuanța dentară B1?](https://akdenizdental.com/ro/b1-tooth-shade)
 - [Pete de cafea pe dinți: cum le preveniți?](https://akdenizdental.com/ro/pete-de-cafea-pe-dinti)
-- [Pot fi Implanturile Dentare Îndepărtate? Îndepărtarea implantului dentar](https://akdenizdental.com/ro/dental-implant-removal)
+- [Pot fi Implanturile Dentare Îndepărtate? Îndepărtarea implantului dentar](https://akdenizdental.com/ro/indepartare-implant-dentar)
 - [Pot să-mi pun implanturi dentare în Antalya după ce am purtat proteză?](https://akdenizdental.com/ro/implanturi-dentare-dupa-proteza)
 - [Vapatul pătează dinții?](https://akdenizdental.com/ro/tigara-electronica-pateaza-dintii)
 - [Vor arăta natural implanturile dentare All on 4 în Antalya?](https://akdenizdental.com/ro/all-on-4-aspect-natural)
@@ -328,7 +328,7 @@
 - [Зубные имплантаты All-on-6 (All on Six) в Турции, Анталья](https://akdenizdental.com/ru/all-on-6): Несъёмный мост на шести имплантах: от 4 000 € за одну челюсть и 6 700 € за обе. Описывает, что это за метод, кому он подходит и как восстанавливается полный зубной ряд.
 - [Импланты на всю челюсть в Анталье, Турция](https://akdenizdental.com/ru/implantatsiya-vsey-chelyusti): Сравнение четырёх и шести имплантов на челюсть: цены от 3500 € до 6700 €, что входит в пакет и что оплачивается отдельно, два визита с перерывом обычно 3–4 месяца, условия гарантии.
 - [Циркониевые Коронки в Турции, Зубные коронки в Анталье](https://akdenizdental.com/ru/zirconium-crowns): Безметалловые циркониевые коронки от 150 € за зуб. Объясняет, из чего их делают, кому они подходят, как подбирают цвет и от чего зависит цена.
-- [Зубные имплантаты в Турции, Имплантация зубов в Турции](https://akdenizdental.com/ru/dental-implants): Основные сведения о зубных имплантах: что это такое, из каких материалов их делают, чем они отличаются от других способов замены зубов и как начать лечение в Анталье.
+- [Зубные имплантаты в Турции, Имплантация зубов в Турции](https://akdenizdental.com/ru/implantatsiya-zubov): Основные сведения о зубных имплантах: что это такое, из каких материалов их делают, чем они отличаются от других способов замены зубов и как начать лечение в Анталье.
 - [Полное восстановление зубов в Анталье, Турция](https://akdenizdental.com/ru/polnoe-vosstanovlenie-zubov): Восстановление зубов обеих челюстей с помощью коронок, мостов, имплантов и лечения дёсен. Цены на отдельные процедуры и пакеты коронок от 2800 €.
 - [Emax Виниры Турция, Доступная Стоимость Зубных Виниров](https://akdenizdental.com/ru/e-max): Тонкие керамические виниры для передних зубов от 225 € за зуб, изготавливаются в собственной лаборатории, обычно за 5–7 дней. Объясняет, что такое E-max и ламинаты и кому они подходят.
 - [Смайл Мейковер в Турции, Анталья (Голливудская Улыбка)](https://akdenizdental.com/ru/hollywood-smile): Что может входить в голливудскую улыбку: виниры, коронки и другие эстетические процедуры. Объясняет варианты, показания и с чего начать.
@@ -338,15 +338,15 @@
 - [16, 20 или 24 циркониевые коронки в Анталье: цены пакетов](https://akdenizdental.com/ru/pakety-tsirkonievyh-koronok): Цены пакетов с отелем на 5 ночей и трансфером: 16 коронок 2800 €, 20 коронок 3350 €, 24 коронки 3600 €. Что оплачивается отдельно и когда достаточно меньшего числа коронок.
 ### Клиника
 - [Стоматологическая клиника в Анталье, Турция](https://akdenizdental.com/ru)
-- [О нас: стоматологическая клиника Akdeniz Dental в Анталье](https://akdenizdental.com/ru/our-history)
+- [О нас: стоматологическая клиника Akdeniz Dental в Анталье](https://akdenizdental.com/ru/o-nas)
 - [Наша команда: стоматологи в Анталье](https://akdenizdental.com/ru/our-team)
 - [Как выбрать стоматологическую клинику в Турции](https://akdenizdental.com/ru/kak-vybrat-stomatologiyu-v-turtsii): 10 вопросов для любой стоматологии в Турции и ответы этой клиники: сертификат медицинского туризма, имя врача, цена в письменном виде, гарантия и помощь после возвращения.
 - [Как мы готовим и проверяем материалы](https://akdenizdental.com/ru/redaktsionnaya-politika)
 - [До и после: стоматологические процедуры в Турции в Akdeniz Dental](https://akdenizdental.com/ru/before-after)
-- [Галерея клиники](https://akdenizdental.com/ru/clinic-gallery)
+- [Галерея клиники](https://akdenizdental.com/ru/galereya-kliniki)
 - [Лаборатория Акдениз Дентал](https://akdenizdental.com/ru/akdeniz-dental-lab): Собственная зуботехническая лаборатория клиники в Анталье, где техники вместе с врачами изготавливают коронки, виниры и протезы на имплантах.
 - [Часто задаваемые вопросы](https://akdenizdental.com/ru/faq): Общие вопросы о лечении зубов в Турции: стоимость, марки имплантов, технологии, поездка с семьёй и дорога.
-- [КОНТАКТЫ](https://akdenizdental.com/ru/contact-us)
+- [КОНТАКТЫ](https://akdenizdental.com/ru/kontakty)
 - [Блог стоматологической клиники Akdeniz Dental в Анталье](https://akdenizdental.com/ru/blog)
 ### Врачи
 - [Dr. Mustafa Akça — стоматолог-эстетист в Анталье](https://akdenizdental.com/ru/mustafa-akca): Стоматолог, владелец клиники.
@@ -362,7 +362,7 @@
 - [Dr. Ömer İsen — ортодонт в Анталье](https://akdenizdental.com/ru/omer-isen): Ортодонт, владелец клиники.
 - [Dr. Özer İlhan — стоматолог-эстетист в Анталье](https://akdenizdental.com/ru/ozer-ilhan)
 ### Статьи
-- [Безвинтовые зубные импланты в Турции: винтовая или клеевая фиксация](https://akdenizdental.com/ru/what-are-screwless-dental-implants-screw-implant-or-bonding)
+- [Безвинтовые зубные импланты в Турции: винтовая или клеевая фиксация](https://akdenizdental.com/ru/implanty-bez-vinta)
 - [Боль в скуле и зубах: причины](https://akdenizdental.com/ru/bol-v-skule-i-zubah)
 - [Боль зубного нерва: можно ли снять её за 3 секунды?](https://akdenizdental.com/ru/kak-bystro-snyat-zubnuyu-bol)
 - [Будут ли зубные импланты All on 4 выглядеть естественно в Анталии?](https://akdenizdental.com/ru/all-on-4-estestvennyy-vid)
@@ -374,7 +374,7 @@
 - [Имплантация All-on-4 за границей: почему стоит выбрать Турцию?](https://akdenizdental.com/ru/all-on-4-dental-implants-abroad)
 - [Импланты All-on-4: возможные проблемы и осложнения](https://akdenizdental.com/ru/all-on-4-problemy)
 - [Как восстановить отсутствующие зубы в Анталье, Турция](https://akdenizdental.com/ru/vosstanovlenie-utrachennyh-zubov)
-- [Когда можно есть после имплантации зубов?](https://akdenizdental.com/ru/how-long-after-dental-implants-can-i-eat-normally)
+- [Когда можно есть после имплантации зубов?](https://akdenizdental.com/ru/kogda-mozhno-est-posle-implantatsii)
 - [Может ли синусит (гайморит) вызвать зубную боль?](https://akdenizdental.com/ru/zubnaya-bol-pri-gaymorite)
 - [Можно ли поставить зубные импланты после съёмных протезов в Анталье?](https://akdenizdental.com/ru/implanty-posle-semnyh-protezov)
 - [Можно ли ставить импланты при пародонтите и болезнях дёсен?](https://akdenizdental.com/ru/implanty-pri-parodontite)
@@ -388,9 +388,9 @@
 - [Сколько служат виниры E-max?](https://akdenizdental.com/ru/skolko-sluzhat-viniry-e-max)
 - [Сколько служат виниры, установленные в Анталье, Турция?](https://akdenizdental.com/ru/skolko-sluzhat-viniry)
 - [Сколько служат импланты All-on-4?](https://akdenizdental.com/ru/skolko-sluzhat-implanty-all-on-4)
-- [Удаление зубного импланта в Анталье: когда и как его проводят](https://akdenizdental.com/ru/dental-implant-removal)
+- [Удаление зубного импланта в Анталье: когда и как его проводят](https://akdenizdental.com/ru/udalenie-zubnogo-implanta)
 - [Уход после установки All on 4 в Анталии, Турция](https://akdenizdental.com/ru/all-on-4-uhod-posle-lecheniya)
-- [Цвет зубов B1 по шкале VITA: как выбрать оттенок](https://akdenizdental.com/ru/b1-tooth-shade)
+- [Цвет зубов B1 по шкале VITA: как выбрать оттенок](https://akdenizdental.com/ru/tsvet-zubov-b1)
 
 ## Optional
 - [Sitemap index](https://akdenizdental.com/sitemap.xml)

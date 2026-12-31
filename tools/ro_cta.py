@@ -12,7 +12,7 @@ from urllib.parse import quote_plus
 RO = Path(__file__).resolve().parent.parent / 'site' / 'ro'
 CSS = '<link rel="stylesheet" href="../css/ro-cta.css">'
 PRICE = ('/ro/pret-implant-dentar-turcia', 'Vedeți toate prețurile')
-CONTACT = ('/ro/contact-us', 'Completați formularul')
+CONTACT = ('/ro/contact', 'Completați formularul')
 FREE = 'Consultația, radiografia panoramică și tomografia 3D sunt gratuite la clinică.'
 PACK = 'Pachetul include hotel cu mic dejun și transfer de la și la aeroport. Zborul nu este inclus.'
 
