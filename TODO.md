@@ -370,3 +370,11 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [ ] B grubu, 4 Ocak sonrası ve AYRI ONAYLA: tedavi sayfalarına doğrudan cevap girişi; yüzdeli başarı iddiaları (18 sayfa); hekim satırı (33 trafik sayfasının 4'ünde var); pl/our-history H1; all-on-4 "Antalya,Turkey"; 19 sayfada uzun H2; pl/all-on-4 ile pl/all-on-4-dental-implants-abroad (%83 aynı)
 - [ ] Kullanıcı: Google Ads'te hatalı son URL `/uk/all-on-6https://akdenizdental.com/ro/lp-implant` (30.12 akşamından beri AdsBot 12 kez 404 aldı); Trustpilot, Google ve Facebook'ta aynı ad ve adres; WhatClinic ve Bookimed koşulları
 - llms-full.txt: şimdilik açılmayacak (öneri); kanıtlanmış etkisi yok
+
+## İkinci derin denetim (31.12.2026)
+- [x] `seo-content/drafts/2027-01-denetim-2/`: `rapor.html`, `denetim-2.xlsx` (18 sayfa), `bulgular.csv`, `sayfa_envanteri.csv`, `is_listesi.csv`, `soru_firsatlari.csv`. Sitede değişiklik yok. Puan 67/100.
+- YANLIŞ ÇIKTI, YAPMA: pl/all-on-4 ile pl/all-on-4-dental-implants-abroad birleştirme. İkincisi Google yapay zekâ özetlerinde en çok atıf alan Lehçe sayfa; yalnız metin ayrıştırılacak.
+- KORU: /dental-finance-turkey (İngiltere taksit sorularında yapay zekâ atıfı alıyor).
+- [ ] ONAY BEKLİYOR (24 saat): A2-03 gizli reviewedBy/lastReviewed 5 sayfadan silinsin (all-on-4, all-on-6, e-max, can-enamel-regrow, how-long-do-emax-veneers-last); A2-21 all-on-4-dental-implants-abroad Meta pikseli 625783863491773 olsun; A2-19 ru/faq ve de/faq'te "İngilizce konuşan hastalar" sorusu
+- [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
+- [ ] 4 Ocak sonrası: rs6/rbtools/rslider 261 sayfadan kaldır (kopyada test edildi, fark 0); title-bg.webp preload DE/PL/RO/RU (248 sayfa); 35 başlık/H1 metni; fiyat kutusu 26 sayfa; All-on-6 iç bağlantı; `sitemap_lastmod.py` dateModified'ı da yazsın (155 sayfa)
