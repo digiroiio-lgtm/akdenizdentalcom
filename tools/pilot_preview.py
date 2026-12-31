@@ -3,8 +3,8 @@ Usage: python3 tools/pilot_preview.py <draft dir> <lang> <out.html> "<intro html
 import html, pathlib, re, sys
 d, L, out, intro = pathlib.Path(sys.argv[1]), sys.argv[2], pathlib.Path(sys.argv[3]), sys.argv[4]
 il = lambda s: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<span class="lk">\1</span>', html.escape(s, quote=False)))
-WA = {"tr": "Röntgeninizi WhatsApp'tan gönderin", "nl": "Stuur je röntgenfoto via WhatsApp", "pt": "Envie a sua radiografia pelo WhatsApp"}
-NAME = {"nl": "Felemenkçe", "pt": "Portekizce"}[L]; FAQ = {"tr": "Sık sorulan sorular", "nl": "Veelgestelde vragen", "pt": "Perguntas frequentes"}
+WA = {"tr": "Röntgeninizi WhatsApp'tan gönderin", "nl": "Stuur je röntgenfoto via WhatsApp", "pt": "Envie a sua radiografia pelo WhatsApp", "es": "Envía tu radiografía por WhatsApp"}
+NAME = {"nl": "Felemenkçe", "pt": "Portekizce", "es": "İspanyolca"}[L]; FAQ = {"tr": "Sık sorulan sorular", "nl": "Veelgestelde vragen", "pt": "Perguntas frequentes", "es": "Preguntas frecuentes"}
 def parse(l):
     P = []
     for b in (d / f"{l}.txt").read_text("utf-8").split("=== ")[1:]:

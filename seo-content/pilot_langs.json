@@ -142,7 +142,101 @@
    "Ons team": "A nossa equipa",
    "Foto's van de kliniek": "Fotografias da clínica",
    "Contactformulier": "Formulário de contacto",
-   "Hoe we teksten maken": "Como preparamos os textos"
+   "Hoe we teksten maken": "Como preparamos os textos",
+   "Portugees": "Português"
+  }
+ },
+ "es": {
+  "short": {
+   "es": "Inicio",
+   "es/implantes-dentales-turquia": "Implantes",
+   "es/all-on-4-turquia": "All-on-4 y All-on-6",
+   "es/coronas-zirconio-turquia": "Coronas y carillas",
+   "es/precios-dentista-turquia": "Precios",
+   "es/dentista-vacaciones-antalya": "Vacaciones"
+  },
+  "img": {
+   "es": [
+    "treatments/how-to-choose-a-dental-clinic-in-turkey",
+    533,
+    "Entrada de la clínica Akdeniz Dental en Antalya"
+   ],
+   "es/implantes-dentales-turquia": [
+    "treatments/parts-of-a-dental-implant",
+    540,
+    "Partes de un implante dental: implante, pilar y corona"
+   ],
+   "es/all-on-4-turquia": [
+    "treatments/all-on-4-dental-implants-diagram",
+    530,
+    "Puente fijo sobre cuatro implantes en el maxilar inferior (All-on-4)"
+   ],
+   "es/coronas-zirconio-turquia": [
+    "treatments/zirconia-crown-packages",
+    533,
+    "Protésico dental trabajando en coronas en el laboratorio de Akdeniz Dental"
+   ],
+   "es/precios-dentista-turquia": [
+    "treatments/sedation-dentistry",
+    533,
+    "Sala de espera, recepción y consultas de Akdeniz Dental en Antalya"
+   ],
+   "es/dentista-vacaciones-antalya": [
+    "blog/antalya",
+    600,
+    "Playa de Konyaaltı y las montañas junto a Antalya"
+   ]
+  },
+  "link": {
+   "implantes": "es/implantes-dentales-turquia",
+   "all-on-4": "es/all-on-4-turquia",
+   "coronas": "es/coronas-zirconio-turquia",
+   "precios": "es/precios-dentista-turquia",
+   "vacaciones": "es/dentista-vacaciones-antalya"
+  },
+  "source_after": "Los precios de España son del portal",
+  "source": "<p>Fuente: <a href=\"https://dentometro.es/precio-implantes-dentales/\" target=\"_blank\" rel=\"noopener\">Dentómetro, precio de los implantes dentales en España en 2026</a>.</p>",
+  "locale": "es_ES",
+  "code": "ES",
+  "text": {
+   "Nederlandse vlag": "Bandera de España",
+   "Engels": "en inglés",
+   "Duits": "Alemán",
+   "Pools": "Polaco",
+   "Roemeens": "Rumano",
+   "Russisch": "Ruso",
+   "Nederlands": "Neerlandés",
+   "Ma t/m za 9.00–19.00 uur": "Lun. a sáb., 9:00–19:00",
+   "Menu openen": "Abrir menú",
+   "Akdeniz Dental op ": "Akdeniz Dental en ",
+   "Veelgestelde vragen": "Preguntas frecuentes",
+   "Gratis schriftelijk plan. We antwoorden op WhatsApp in het Engels.": "Plan por escrito gratis. Te respondemos en español por WhatsApp.",
+   "Stuur je röntgenfoto via WhatsApp": "Envía tu radiografía por WhatsApp",
+   "Heb je een vraag?": "¿Tienes alguna pregunta?",
+   "Schrijf ons gerust. We antwoorden in het Engels.": "Escríbenos. Te respondemos en español.",
+   "Over ons": "Sobre nosotros",
+   "Openingstijden": "Horario",
+   "Zondag": "Domingo",
+   "Gesloten": "Cerrado",
+   "Pagina's": "Páginas",
+   "Adres: ": "Dirección: ",
+   "Telefoon: ": "Teléfono: ",
+   "E-mail: ": "E-mail: ",
+   "Ma – di": "Lun. – mar.",
+   "Wo – do": "Mié. – jue.",
+   "Vr – za": "Vie. – sáb.",
+   "9.00 – 19.00": "9:00 – 19:00",
+   "Alle rechten voorbehouden.": "Todos los derechos reservados.",
+   "Certificaatnummer:": "Certificado n.º:",
+   "Vergunning gezondheidstoerisme": "Autorización para turismo de salud",
+   "WhatsApp-chat": "Chat de WhatsApp",
+   "Vergunning voor internationaal gezondheidstoerisme van Akdeniz Dental, afgegeven door het Turkse ministerie van Volksgezondheid in 2026": "Certificado de autorización para turismo de salud internacional de Akdeniz Dental, emitido por el Ministerio de Sanidad de Turquía en 2026",
+   "Akdeniz Dental is een tandartskliniek in Muratpaşa, Antalya, met 12 tandartsen en een eigen tandtechnisch laboratorium.": "Akdeniz Dental es una clínica dental en Muratpaşa, Antalya, con 12 dentistas y laboratorio propio.",
+   "Ons team": "Nuestro equipo",
+   "Foto's van de kliniek": "Fotos de la clínica",
+   "Contactformulier": "Formulario de contacto",
+   "Hoe we teksten maken": "Cómo preparamos los textos",
+   "Portugees": "Portugués"
   }
  }
 }
