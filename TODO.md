@@ -349,8 +349,10 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## Yeni dil pilotu (31.12.2026)
 - Karar: önce Felemenkçe (6 sayfa), sonuç iyi çıkarsa Fransızca (6 sayfa). Ülkeye özel sigorta/vergi rehberleri iptal.
 - [x] Felemenkçe 6 sayfanın taslağı: `seo-content/drafts/2027-01-felemenkce-pilot.html` (yayında değil)
-- [x] Kullanıcı 31.12.2026'da metinlerin okunduğunu yazdı ve yayınlanmasını istedi; 6 sayfa `tools/nl_pages.py` ile üretildi. NZa 2027 puan değeri (7,729160536) resmî Staatscourant belgesiyle doğrulandı; yalnız J057 (450,71) ikincil kaynaktan
+- [x] Kullanıcı 31.12.2026'da metinlerin okunduğunu yazdı ve yayınlanmasını istedi; 6 sayfa `tools/pilot_pages.py` ile üretildi. NZa 2027 puan değeri (7,729160536) resmî Staatscourant belgesiyle doğrulandı; yalnız J057 (450,71) ikincil kaynaktan
 - [x] 5 ana sayfanın dil menüsüne NL satırı eklendi (31.12.2026)
 - [ ] Ayrı onay: hekim satırı (hangi hekim okudu?)
 - [ ] Yayından 90 gün sonra: tıklama ve NL- kodlu WhatsApp mesajları; büyüt / durdur kararı
 - [x] Felemenkçe WhatsApp mesajlarına Elif İngilizce yanıt verecek (+90 541 248 35 62); hazır mesajlar `nl-pilot-2027-01/whatsapp.json`
+- [x] Portekizce (Portekiz) 6 sayfanın taslağı: `seo-content/drafts/2027-01-portekizce-pilot.html` (yayında değil)
+- [ ] Portekizce yayından önce: temsilci adı, WhatsApp numarası ve yanıt dili (`pt-pilot-2027-01/whatsapp.json`); ConsultaDentária.pt rakamlarını sayfanın kendisinden kontrol; hekim ve ana dili Portekizce okuyucu; kullanıcı onayı. Sonra: bayrak `flag-pt.png` -> `site/images/`, `page_lang.py` PILOT'a `pt`, `build_llms.py` dil adı, `/pt/index` yönlendirmesi, `python3 tools/pilot_pages.py site TARİH pt`, ana sayfa menüleri

@@ -1,0 +1,147 @@
+{
+ "nl": {
+  "short": {
+   "nl": "Home",
+   "nl/tandimplantaten-turkije": "Implantaten",
+   "nl/all-on-4-turkije": "All-on-4 en All-on-6",
+   "nl/zirkonia-kronen-turkije": "Kronen en facings",
+   "nl/prijzen-tandarts-turkije": "Prijzen",
+   "nl/tandarts-antalya-vakantie": "Vakantie"
+  },
+  "img": {
+   "nl": [
+    "treatments/how-to-choose-a-dental-clinic-in-turkey",
+    533,
+    "Ingang van de kliniek Akdeniz Dental in Antalya"
+   ],
+   "nl/tandimplantaten-turkije": [
+    "treatments/parts-of-a-dental-implant",
+    540,
+    "Onderdelen van een tandimplantaat: implantaat, opbouw en kroon"
+   ],
+   "nl/all-on-4-turkije": [
+    "treatments/all-on-4-dental-implants-diagram",
+    530,
+    "Vaste brug op vier implantaten in de onderkaak (All-on-4)"
+   ],
+   "nl/zirkonia-kronen-turkije": [
+    "treatments/zirconia-crown-packages",
+    533,
+    "Tandtechnicus werkt aan kronen in het laboratorium van Akdeniz Dental"
+   ],
+   "nl/prijzen-tandarts-turkije": [
+    "treatments/sedation-dentistry",
+    533,
+    "Wachtruimte, receptie en behandelkamers van Akdeniz Dental in Antalya"
+   ],
+   "nl/tandarts-antalya-vakantie": [
+    "blog/antalya",
+    600,
+    "Konyaaltı-strand en de bergen bij Antalya"
+   ]
+  },
+  "link": {
+   "implantaten": "nl/tandimplantaten-turkije",
+   "all-on-4": "nl/all-on-4-turkije",
+   "kronen": "nl/zirkonia-kronen-turkije",
+   "prijzen": "nl/prijzen-tandarts-turkije",
+   "vakantie": "nl/tandarts-antalya-vakantie"
+  },
+  "source_after": "(NZa)",
+  "source": "<p>Bronnen: <a href=\"https://puc.overheid.nl/nza/doc/PUC_816481_22/1/\" target=\"_blank\" rel=\"noopener\">Nederlandse Zorgautoriteit, tariefbeschikking tandheelkundige zorg 2027</a> en <a href=\"https://zoek.officielebekendmakingen.nl/stcrt-2026-24443.pdf\" target=\"_blank\" rel=\"noopener\">Staatscourant 2026, 24443</a>.</p>",
+  "locale": "nl_NL",
+  "code": "NL",
+  "text": {}
+ },
+ "pt": {
+  "short": {
+   "pt": "Início",
+   "pt/implantes-dentarios-turquia": "Implantes",
+   "pt/all-on-4-turquia": "All-on-4 e All-on-6",
+   "pt/coroas-zirconia-turquia": "Coroas e facetas",
+   "pt/precos-dentista-turquia": "Preços",
+   "pt/dentista-ferias-antalya": "Férias"
+  },
+  "img": {
+   "pt": [
+    "treatments/how-to-choose-a-dental-clinic-in-turkey",
+    533,
+    "Entrada da clínica Akdeniz Dental em Antalya"
+   ],
+   "pt/implantes-dentarios-turquia": [
+    "treatments/parts-of-a-dental-implant",
+    540,
+    "Partes de um implante dentário: implante, pilar e coroa"
+   ],
+   "pt/all-on-4-turquia": [
+    "treatments/all-on-4-dental-implants-diagram",
+    530,
+    "Ponte fixa sobre quatro implantes no maxilar inferior (All-on-4)"
+   ],
+   "pt/coroas-zirconia-turquia": [
+    "treatments/zirconia-crown-packages",
+    533,
+    "Técnico de prótese a trabalhar em coroas no laboratório da Akdeniz Dental"
+   ],
+   "pt/precos-dentista-turquia": [
+    "treatments/sedation-dentistry",
+    533,
+    "Sala de espera, receção e gabinetes da Akdeniz Dental em Antalya"
+   ],
+   "pt/dentista-ferias-antalya": [
+    "blog/antalya",
+    600,
+    "Praia de Konyaaltı e as montanhas junto a Antalya"
+   ]
+  },
+  "link": {
+   "implantes": "pt/implantes-dentarios-turquia",
+   "all-on-4": "pt/all-on-4-turquia",
+   "coroas": "pt/coroas-zirconia-turquia",
+   "precos": "pt/precos-dentista-turquia",
+   "ferias": "pt/dentista-ferias-antalya"
+  },
+  "source_after": "Os valores de Portugal são do portal",
+  "source": "<p>Fonte: <a href=\"https://www.consultadentaria.pt/precos\" target=\"_blank\" rel=\"noopener\">ConsultaDentária.pt, preços de tratamentos dentários em Portugal 2026</a>.</p>",
+  "locale": "pt_PT",
+  "code": "PT",
+  "text": {
+   "Nederlandse vlag": "Bandeira de Portugal",
+   "Engels": "em inglês",
+   "Duits": "Alemão",
+   "Pools": "Polaco",
+   "Roemeens": "Romeno",
+   "Russisch": "Russo",
+   "Ma t/m za 9.00–19.00 uur": "Seg. a sáb., 9h00–19h00",
+   "Menu openen": "Abrir menu",
+   "Akdeniz Dental op ": "Akdeniz Dental no ",
+   "Veelgestelde vragen": "Perguntas frequentes",
+   "Gratis schriftelijk plan. We antwoorden op WhatsApp in het Engels.": "Plano escrito gratuito. Respondemos em português no WhatsApp.",
+   "Stuur je röntgenfoto via WhatsApp": "Envie a sua radiografia pelo WhatsApp",
+   "Heb je een vraag?": "Tem alguma pergunta?",
+   "Schrijf ons gerust. We antwoorden in het Engels.": "Escreva-nos. Respondemos em português.",
+   "Over ons": "Sobre nós",
+   "Openingstijden": "Horário",
+   "Zondag": "Domingo",
+   "Gesloten": "Fechado",
+   "Pagina's": "Páginas",
+   "Adres: ": "Morada: ",
+   "Telefoon: ": "Telefone: ",
+   "E-mail: ": "E-mail: ",
+   "Ma – di": "Seg. – ter.",
+   "Wo – do": "Qua. – qui.",
+   "Vr – za": "Sex. – sáb.",
+   "9.00 – 19.00": "9h00 – 19h00",
+   "Alle rechten voorbehouden.": "Todos os direitos reservados.",
+   "Certificaatnummer:": "Certificado n.º:",
+   "Vergunning gezondheidstoerisme": "Autorização para turismo de saúde",
+   "WhatsApp-chat": "Conversa no WhatsApp",
+   "Vergunning voor internationaal gezondheidstoerisme van Akdeniz Dental, afgegeven door het Turkse ministerie van Volksgezondheid in 2026": "Certificado de autorização para turismo de saúde internacional da Akdeniz Dental, emitido pelo Ministério da Saúde da Turquia em 2026",
+   "Akdeniz Dental is een tandartskliniek in Muratpaşa, Antalya, met 12 tandartsen en een eigen tandtechnisch laboratorium.": "A Akdeniz Dental é uma clínica dentária em Muratpaşa, Antalya, com 12 médicos dentistas e laboratório próprio.",
+   "Ons team": "A nossa equipa",
+   "Foto's van de kliniek": "Fotografias da clínica",
+   "Contactformulier": "Formulário de contacto",
+   "Hoe we teksten maken": "Como preparamos os textos"
+  }
+ }
+}
