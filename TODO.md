@@ -33,6 +33,10 @@ Etki 5 en yüksek (değerlendirme). 7–17 yayınları AYRI ONAY ister.
 **Sprint 2 BİTTİ (01.01.2027, kullanıcı onayı; Dr. Akça zirkonyum metnini okudu):** 40 satır, 10 sayfa (`seo-content/sprint2_2027-01.json`, `tools/sprint2_apply.py`), kron yenileme yazısında kutu EN-REN (Elif). Hekim satırı eklenmedi: ayrı onay ister. Yanıt bekleyen sorular (Dr. Akça): kron ömrü 5–10 mu 10–15 yıl mı (zirkonyum sayfası 5–10, Hollywood Smile ve kron yazısı 10–15 diyor), eski kronu sökme ücreti var mı. Lehçe metni Joanna okumadı.
 Zirkonyum EN düşüşü: 1–15 Aralık 447, 16–30 Aralık 25 gösterim; taşınmadan 12 gün önce, Google Aralık çekirdek güncellemesinin (2–18 Aralık) son günlerinde. Neden kesin değil. `g1.py` içindeki sorgu dosyası 18 Aralık'tan sonra kesik; sorgu için bölünmüş dosyaları kullan.
 
+**Sprint 3 BİTTİ (02.01.2027, kullanıcı onayı; Dr. Merey EN rehberi okudu):** 67 satır, 45 sayfa (`seo-content/sprint3_2027-01.json`) ve yeni `/dental-implants-turkey-cost` (`seo-content/drafts/price-guide-en.txt`, `tools/sprint3_apply.py`, kutu EN-GUIDE, Merey satırı). RO rehberle hreflang eşi. İzle: EN dental-implants, all-on-4, all-on-6 ile aynı aramalarda çakışma. Koordinatörler yeni cümleleri okumadı. Açık: tek implant üstü kron garantisi (RO rehber ömür boyu diyor, EN süre yazmıyor).
+Romence bulgu: "dinti/dantura + turcia" aramaları 14.11–29.12 arası 2.002 gösterim, 4 tıklama, çoğu ro/all-on-6 (7–12. sıra). Yeni hedef sayfa ro/implanturi-dentare-dantura-completa.
+Google İşletme Profili metinleri: `drafts/2027-01-google-isletme-profili.html` (kullanıcı girer). Sprint 4'e aday: DE/PL/RO/RU zirkonyum sayfalarındaki yanlış sağlık cümleleri ("%70 tasarruf", "dezavantajı yok"), İngilizcesi Sprint 2'de düzeldi.
+
 Klinikten: garanti kapsamı (tek implant üstü kron süresi), Hollywood Smile ve RU lamine paket fiyatı, zigoma/titanyum bar, hasta fotoğraf ve yorum izinleri, diploma bilgileri.
 Hatırlatmalar: 4 Ocak trafik, 14 ve 28 Ocak B1, 1 Şubat 35 metin.
 Form botu (01.01.2027): 24 saatte yaklaşık 45 deneme, 23 adres; formu teşekkür sayfasına GET ile gönderiyor. /thank-you istek sayısı gerçek form sayısı DEĞİLDİR.

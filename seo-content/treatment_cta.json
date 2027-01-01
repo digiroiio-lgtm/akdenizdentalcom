@@ -15,6 +15,7 @@
    "sedation-dentistry": ["EN-SED", "Price of sedation at Akdeniz Dental", "dental treatment with sedation", [["Sedation, charged separately", "€400"]], "free"],
    "dental-bridges": ["EN-BRI", "Dental bridge price at Akdeniz Dental", "a dental bridge", [["Zirconia crown", "€150"], ["Bridge with three crowns", "€450"]], "free"],
    "bone-graft-sinus-lift": ["EN-BONE", "Bone graft and sinus lift price", "a bone graft or sinus lift", [["Bone graft", "€250"], ["Sinus lift", "€300"], ["Membrane, if needed", "€200"]], "free"],
+   "dental-implants-turkey-cost": ["EN-GUIDE", "Get your exact implant price", "dental implants", [["Single implant", "from €300"], ["All-on-4, one jaw", "from €3,500"], ["All-on-6, one jaw", "from €4,000"]], "free"],
    "zirconia-crown-packages": ["EN-PAK", "Zirconia crown package prices", "a zirconia crown package", [["16 crowns", "€2,800"], ["20 crowns", "€3,350"], ["24 crowns", "€3,600"]], "pack"]
   }},
  "de": {"phone": "905074524049", "hi": "Hallo Dilek, ich möchte einen Behandlungsplan und einen Preis für", "form": ["/de/contact-us", "Formular ausfüllen"], "button": "Röntgenbild per WhatsApp senden",
