@@ -16,7 +16,7 @@ Etki 5 en yüksek (değerlendirme). 7–17 yayınları AYRI ONAY ister.
 | 5 | Form e-postasında Rusça "нарколог" spam'i var mı? Varsa ASN "Servers Tech Fzco" (NL) engeli önerilir | Kullanıcı | 3 | Şimdi |
 | 6 | GA4: bağlantı hesabına Görüntüleyici izni | Kullanıcı | 3 | Şimdi |
 | ~~7~~ | BİTTİ (01.01.2027, kullanıcı onayı): 21 sayfada 31 cümleden kaynaksız başarı yüzdeleri kaldırıldı. Kayıt `seo-content/success_rates_2027-01.json`, araç `tools/text_swap.py`, grup `change_groups.json`. Kaynaklı yüzdeler (E-max, veneer, köprü, sinüs lifting) bilerek duruyor. "%70 tasarruf" iddiaları 13 ile birlikte | – | – | – |
-| 8 | All-on-6 ve klinik seçme sayfalarına metin içi bağlantı, 6 yazı × 5 dil | Claude | 4 | 4 Ocak sonrası |
+| 8 | All-on-6 ve klinik seçme bağlantıları: TASLAK HAZIR, yayın onayı bekliyor. 63 yer / 49 sayfa `seo-content/internal_links_2027-01.json`; eski adlı 89 kutu bağlantısı / 81 sayfa `internal_link_names_2027-01.json`; ikisi de `python3 tools/text_swap.py site …`. Okunacak dosya `drafts/2027-01-ic-baglanti-taslagi.html`. Öneri: 4 Ocak ölçümünden sonra | Claude | 4 | Onay gelince |
 | 9 | İmplant fiyat rehberi: EN, sonra DE (taslak hazır; PL .com'da yok) | Claude | 4 | 4 Ocak sonrası |
 | 10 | Çok tıklanan yaklaşık 10 sayfada ilk paragraf doğrudan cevap | Claude | 4 | 4 Ocak sonrası |
 | 11 | EN B1 ve E-max yeni metni | Claude | 4 | 14 Ocak sonrası |
