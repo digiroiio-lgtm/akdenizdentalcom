@@ -5,6 +5,7 @@
   "pages": {
    "dental-implants": ["EN-IMP", "Dental implant price at Akdeniz Dental", "dental implants", [["Osstem implant, without crown", "€300"], ["Crown on the implant", "€150"]], "free"],
    "all-on-4": ["EN-A4", "All-on-4 price at Akdeniz Dental", "All-on-4", [["One jaw", "from €3,500"], ["Both jaws", "€6,000"]], "pack"],
+   "all-on-4-dental-implants-abroad": ["EN-ABR", "All-on-4 package price", "All-on-4", [["One jaw", "from €3,500"], ["Both jaws", "€6,000"]], "pack"],
    "all-on-6": ["EN-A6", "All-on-6 price at Akdeniz Dental", "All-on-6", [["One jaw", "from €4,000"], ["Both jaws", "€6,700"]], "pack"],
    "zirconium-crowns": ["EN-ZIR", "Zirconium crown price", "zirconium crowns", [["Zirconium crown, per tooth", "from €150"]], "free"],
    "e-max": ["EN-EMAX", "E-max veneer price", "E-max veneers", [["E-max veneer, per tooth", "from €225"]], "free"],
