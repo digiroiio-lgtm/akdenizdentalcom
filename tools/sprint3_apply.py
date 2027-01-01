@@ -1,5 +1,5 @@
 """Sprint 3 (January 2027): build the English implant price guide from seo-content/drafts/price-guide-en.txt and apply the approved texts.
-The page is built from site/zirconia-crown-packages.html (same layout). No reviewing doctor line: add it only after a dentist has read the text.
+The page is built from site/zirconia-crown-packages.html (same layout). The reviewing doctor line is for Dr Merey, who read this text; remove it if the text changes and he has not read the new one.
 Usage: python3 tools/sprint3_apply.py ROOT [YYYY-MM-DD]     (a copy first; `site` only after approval). Safe to run twice.
 """
 import datetime, html, json, pathlib, re, subprocess, sys
@@ -79,6 +79,10 @@ i = t.index('<div class="pbmit-service-contant">'); j = close(t, i); t = t[:i] +
 i = t.index('<div class="accordion accordion-style-1" id="adfaq">'); j = close(t, i); t = t[:i] + '<div class="accordion accordion-style-1" id="adfaq">\n' + "".join(item(k, q, a) for k, (q, a) in enumerate(d["faq"])) + "\t\t\t\t\t\t\t" + t[j:]
 BOX = ["EN-GUIDE", "Get your exact implant price", "dental implants", [["Single implant", "from €300"], ["All-on-4, one jaw", "from €3,500"], ["All-on-6, one jaw", "from €4,000"]], "free"]
 t = c.apply(t, "en", c.box(c.CFG["en"], BOX)); left = [x for x in re.findall(r'.{30}' + OLD + '.{20}', t) if f'href="{OLD}"' not in x]; assert not left, left
+# Dr Mehmet Onur Merey read this text (clinic statement, 1 January 2027)
+REV = {"@type": "Person", "@id": f"{B}/mehmet-onur-merey#person", "name": "Dr Mehmet Onur Merey", "jobTitle": "Oral & Maxillofacial Surgeon", "url": f"{B}/mehmet-onur-merey"}
+t = t.replace('<div class="pbmit-service-contant">\n', f'<div class="pbmit-service-contant">\n{T}<p class="ad-review" style="font-size:15px;margin:0 0 16px">Medically reviewed by <a href="/mehmet-onur-merey" style="text-decoration:underline">Dr Mehmet Onur Merey</a>, Oral &amp; Maxillofacial Surgeon</p>\n', 1)
+t = sub1(r'("@type": "MedicalWebPage", )', lambda m: m[1] + '"reviewedBy": ' + json.dumps(REV, ensure_ascii=False) + ', "lastReviewed": "2027-01-01", ', t)
 wr(f"{slug}.html", t); print("page", slug, len(d["faq"]), "questions")
 # Romanian guide and the sitemaps: the two guides are versions of the same page
 r = rd(f"{RO}.html"); wr(f"{RO}.html", sub1(r'(?:[ \t]*<link rel="alternate" hreflang="[^"]+" href="[^"]+">\r?\n)+', "".join(f'\t<link rel="alternate" hreflang="{h}" href="{u}">\n' for h, u in HRE), r) if f'hreflang="en" href="{url}"' not in r else r)
