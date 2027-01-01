@@ -28,7 +28,7 @@ Etki 5 en yüksek (değerlendirme). 7–17 yayınları AYRI ONAY ister.
 | 17 | dateModified (153 sayfa), sayfa yolu (84), RU "Анталии" (26), 14 eski adres, tek CSS, RU alt bilgi boşluğu | Claude | 2 | Şubat |
 
 **Sprint planı (01.01.2027, Search Console raporuna göre):** 1) 4–10 Ocak Romence implant ve EN All-on-4/6; 2) 11–17 Ocak EN zirkonyum, EN/PL Hollywood Smile, kron yenileme yazısı; 3) 18–24 Ocak tam çene/tam ağız, EN fiyat rehberi, Google İşletme Profili; 4) 25–31 Ocak Trustpilot, garanti sayfası, DE rehber, ölçüm.
-**Sprint 1 TASLAĞI HAZIR, yayın onayı bekliyor:** `seo-content/sprint1_2027-01.json` (31 satır, 9 sayfa), `python3 tools/sprint1_apply.py site`, okunacak dosya `drafts/2027-01-sprint1-taslagi.html`. Yayında: kutu konusu EN-ABR `treatment_cta.json` içine, llms.txt, site haritası tarihi, grup. Kullanıcı ayrıca 20 adres için dizin isteği gönderecek. 31.12–01.01'de değişen 23 H1'e 14 Ocak'a kadar dokunma. DE/PL/RO/RU "abroad" sayfalarında da fiyat kutusu yok (PL yapay zekâ atıflı, dikkat).
+**Sprint 1 BİTTİ (01.01.2027, kullanıcı onayı):** 31 satır, 9 sayfa (`seo-content/sprint1_2027-01.json`), EN "abroad" sayfasına fiyat kutusu (EN-ABR, Elif). Sorina ve Elif henüz okumadı; düzeltme gelirse `text_swap.py` ile. Kullanıcı ayrıca 20 adres için dizin isteği gönderecek. 31.12–01.01'de değişen H1'lere 14 Ocak'a kadar dokunma. DE/PL/RO/RU "abroad" sayfalarında fiyat kutusu yok (PL yapay zekâ atıflı, dikkat).
 
 Klinikten: garanti kapsamı (tek implant üstü kron süresi), Hollywood Smile ve RU lamine paket fiyatı, zigoma/titanyum bar, hasta fotoğraf ve yorum izinleri, diploma bilgileri.
 Hatırlatmalar: 4 Ocak trafik, 14 ve 28 Ocak B1, 1 Şubat 35 metin.
