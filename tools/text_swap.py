@@ -8,6 +8,7 @@ rx = lambda s: re.compile(r"(?:\s|\u00a0|&nbsp;)+".join(map(re.escape, s.split()
 out, errors, done = {}, [], 0
 for r in rows:
     f = ROOT / f'{r["page"]}.html'; t = out.get(f) or f.read_bytes().decode("utf-8")
+    if " ".join(r["old"].split()) in " ".join(r["new"].split()) and rx(r["new"]).search(t): done += 1; continue  # text was inserted before
     n = len(rx(r["old"]).findall(t))
     if n == 0 and (not r["new"] or len(rx(r["new"]).findall(t)) >= r["count"]): done += 1; continue
     if n != r["count"]: errors.append((r["page"], n, r["count"], r["old"][:60])); continue
