@@ -36,7 +36,7 @@ def steps(h, st): return sec(h, f'<ol>{"".join(f"<li><div><h3>{a}</h3><p>{t}</p>
 def clinic(h, alts, note): return sec(h, f'<div class="clin">{img("homepage-1/portfolio/clinic-1.webp", 770, 770, alts[0])}{img("homepage-1/portfolio/clinic-5-480.webp", 480, 480, alts[1])}{img("homepage-1/portfolio/clinic-3-480.webp", 480, 480, alts[2])}</div><p class="note">{note}</p>', top=False)
 def docs(h, ds): return sec(h, f'<div class="docs">{"".join(f"""<div class="doc">{img(f"homepage-1/team/{i}-480.webp", 480, 600, n)}<h3>{n}</h3><p>{r}</p></div>""" for i, n, r in ds)}</div>', top=False)
 def revs(h, rs, note, link): return sec(h, f'<div class="revs">{"".join(f"<blockquote><p>{t}</p><cite>{n}</cite></blockquote>" for t, n in rs)}</div><p class="note">{note} <a href="https://www.google.com/maps?cid=17203087416811821981" target="_blank" rel="noopener">{link}</a></p>', top=False)
-def faq(h, qs): return sec(h, "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in qs), "faq")
+def faq(h, qs, first_open=False): return sec(h, "".join(f"<details{' open' if first_open and not i else ''}><summary>{q}</summary><p>{a}</p></details>" for i, (q, a) in enumerate(qs)), "faq")
 def lab(h, t, alt): return f'<section style="padding-top:0"><div class="w lab">{img("akdeniz-dental-lab/lab-10.webp", *LAB, alt)}<div><h2>{h}</h2><p>{t}</p></div></div></section>'
 end = lambda h, t: f'<section class="end"><div class="w"><h2>{h}</h2><p>{t}</p>{{CTA}}</div></section>'
 from PIL import Image
@@ -44,7 +44,7 @@ LAB = Image.open(U.SITE / "images/akdeniz-dental-lab/lab-10.webp").size
 A6 = ["all-on-6-dental-implants-01-480.webp"] + [f"gallery/before-after{n}-480.webp" for n in (6, 12, 10, 44, 33)]
 KR = [f"gallery/before-after{n}-480.webp" for n in (22, 43, 27, 42, 5, 18)]
 MER, SEL, AKC, BOZ = "dr-mehmet-onur-merey", "dr-selen", "dr-mustafa-akca", "dr-ali-burak-bozkurt"
-def foot(cert, home, site): return f'<div class="w">{img("health-tourism-authorization-2026-small.webp", 320, 237, cert)}<div><b>Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği</b><br>{cert}<br>Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok, 07100 Muratpaşa/Antalya<br><a class="site" href="{home}">{site}</a></div></div>'
+def foot(cert, home, site, alt=""): return f'<div class="w">{img("health-tourism-authorization-2026-small.webp", 320, 237, alt or cert)}<div><b>Özel Antalya Akdeniz Ağız ve Diş Sağlığı Polikliniği</b><br>{cert}<br>Çaybaşı, 1358. Sk. Premier Plaza D:1 B Blok, 07100 Muratpaşa/Antalya<br><a class="site" href="{home}">{site}</a></div></div>'
 def page(file, code, title, desc, h1, lead, co, role, under, fig, msg, q, opts, ft, secs):
     l = file[:2]
     return dict(file=file, code=code, title=title, desc=desc, h1=h1, lead=lead, co=co, role=role, under=under, fig=fig, q=q, opts=opts, foot=ft, secs=secs,
@@ -129,7 +129,7 @@ P.append(page("es/lp-dientes", "ES-DIE", "Dientes en Turquía: precios de implan
   f"Dientes en Turquía: dientes fijos desde {C('3.500')} por maxilar", f"All-on-4 por {C('3.500')} y All-on-6 por {C('4.000')}, por maxilar. 20 coronas de zirconio por {C('3.350')}. Hotel y traslados incluidos, vuelo aparte. Clínica en Antalya, atención en español.",
   "Thuani te responde", "Coordinación de la clínica, <nobr>en español</nobr>", "¿No tienes radiografía? Una foto de tus dientes hecha con el móvil basta para empezar. El plan por escrito con el precio es gratis.",
   FIG6("Dientes nuevos All-on-6 en Akdeniz Dental", "All-on-6 en nuestra clínica, después del tratamiento."), "¡Hola Thuani! Me gustaría saber el precio para mis dientes. Puedo enviar una radiografía.",
-  "¿Qué necesitas?", ["Maxilar completo sobre implantes", "Coronas de zirconio", "Uno o pocos implantes"], foot("Autorización de turismo médico internacional del Ministerio de Sanidad de Turquía", "/es", "Web de la clínica"), [
+  "¿Qué necesitas?", ["Maxilar completo sobre implantes", "Coronas de zirconio", "Uno o pocos implantes"], foot("Autorización de turismo médico internacional del Ministerio de Sanidad de Turquía", "/es", "Web de la clínica", "Certificado oficial de la clínica"), [
   arch("Dientes fijos sobre implantes: precio", "Paquete", ("Un maxilar", C("3.500"), C("4.000")), ("Dos maxilares", C("6.000"), C("6.700")), "4 implantes por maxilar", "6 implantes por maxilar", f"Con hotel y traslados. Un implante con corona cuesta desde {C('450')}, sin hotel. El importe exacto va en el plan por escrito, antes de empezar el tratamiento."),
   crowns("Coronas de zirconio: precio", [("24 coronas", "12 arriba y 12 abajo", C("3.600")), ("20 coronas", "10 arriba y 10 abajo", C("3.350")), ("16 coronas", "Los dientes que se ven al sonreír", C("2.800")), ("Una corona", "Sin hotel ni traslados", C("150"))], "Los paquetes de coronas incluyen 5 noches de hotel y traslados.", top=False),
   inc("Incluido en los paquetes", ["Revisión, radiografía y plan por escrito", "Implantes Osstem y puente provisional, en All-on-4 y All-on-6", "Puente fijo con 12 coronas de zirconio por maxilar, en All-on-4 y All-on-6", "Anestesia local", "Hotel con desayuno", "Traslados desde y hasta el aeropuerto"], "Se paga aparte", f"Los vuelos. Solo si hace falta: extracción {C('75–100')}, injerto de hueso {C('250')}, elevación de seno {C('300')}, endodoncia {C('250')} (diente con una raíz)."),
@@ -140,11 +140,11 @@ P.append(page("es/lp-dientes", "ES-DIE", "Dientes en Turquía: precios de implan
   docs("Quién hace el tratamiento", [(MER, "Dr. Mehmet Onur Merey", "Cirugía oral y maxilofacial"), (AKC, "Dr. Mustafa Akça", "Rehabilitación oral y zirconio")]),
   revs("Lo que dicen los pacientes", [("Un proceso muy detallado de principio a fin, y los dientes nuevos quedaron excelentes.", "Stephen Frank"), ("Me puse 28 coronas de zirconio. Una gran ventaja fue combinar el tratamiento con vacaciones en el mar.", "Senator")], "Extractos de reseñas de pacientes, traducidos por nosotros.", "Reseñas en Google"),
   faq("Preguntas frecuentes", [("¿Me quedo sin dientes entre los viajes?", "Normalmente, no. El puente provisional está incluido y se coloca en el primer viaje. El dentista lo confirma después del escáner 3D."),
-   ("¿Puedo pagar en dos partes?", f"Sí, en All-on-4 y All-on-6. Para un maxilar pagas en el primer viaje {C('2.000')} (All-on-4) o {C('2.500')} (All-on-6) y el resto en el segundo. Para los dos maxilares, el 60% en el primero. Con tarjeta se añade un 5%."),
+   ("¿Puedo pagar en dos partes?", f"Sí, en All-on-4 y All-on-6. Para un maxilar pagas en el primer viaje {C('2.000')} (All-on-4) o {C('2.500')} (All-on-6) y el resto en el segundo. Para los dos maxilares, el 60{N}% en el primero. Con tarjeta se añade un 5{N}%."),
    ("¿Qué garantía tengo?", "De por vida en los implantes, con una revisión al año en la clínica de Antalya, y 5 años en las coronas y los puentes de zirconio."),
    ("¿Se tallan los dientes para las coronas?", "Sí, y no tiene vuelta atrás. Si el diente está casi todo sano, pregunta por un empaste o una carilla. No te pongas más coronas de las que necesitas."),
    ("Me han dicho que tengo poco hueso. ¿Es posible?", "Muchas veces, sí. A veces hace falta un injerto de hueso, que alarga el tratamiento. Se decide después del escáner 3D."),
-   ("¿Qué riesgos hay?", "Un implante puede no unirse al hueso y la encía puede inflamarse. Con las coronas, los dientes pueden quedar sensibles y a veces hace falta una endodoncia. Fumar y la diabetes no controlada aumentan el riesgo.")]),
+   ("¿Qué riesgos hay?", "Un implante puede no unirse al hueso y la encía puede inflamarse. Con las coronas, los dientes pueden quedar sensibles y a veces hace falta una endodoncia. Fumar y la diabetes no controlada aumentan el riesgo.")], True),
   end("Descubre el precio para tus dientes", "Un formulario corto. Sin compromiso.")]))
 
 def build(d, preview=False):
