@@ -41,6 +41,11 @@
       "permanent": true
     },
     {
+      "source": "/research-style-1",
+      "destination": "/clinic-gallery",
+      "permanent": true
+    },
+    {
       "source": "/de/research-style-1",
       "destination": "/de/klinik-galerie",
       "permanent": true
