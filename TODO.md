@@ -4,6 +4,35 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 
 ---
 
+## ⭐ ÖNCELİK TABLOSU (01.01.2027, kullanıcı onayladı). Aşağıdaki eski bölümler ayrıntı içindir.
+Etki 5 en yüksek (değerlendirme). 7–17 yayınları AYRI ONAY ister.
+
+| Sıra | İş | Kim | Etki | En erken |
+|---|---|---|---|---|
+| 1 | Google Ads hatalı son URL `uk/all-on-6https…` (30.12–01.01 arası 14 kez 404) | Kullanıcı | 5 | Şimdi |
+| 2 | GTM-KP2W6K3 (sürüm 13): WhatsApp etiketlerinden "All Elements" çıkar, "Just Links" kalsın | Kullanıcı | 5 | Şimdi |
+| 3 | Olumsuz Trustpilot yorumlarını göndermek, cevap taslağı | Kullanıcı, sonra Claude | 5 | Şimdi |
+| 4 | Gizlilik metni ve çerez izni: avukata göndermek | Kullanıcı, avukat | 5 | Şimdi |
+| 5 | Form e-postasında Rusça "нарколог" spam'i var mı? Varsa ASN "Servers Tech Fzco" (NL) engeli önerilir | Kullanıcı | 3 | Şimdi |
+| 6 | GA4: bağlantı hesabına Görüntüleyici izni | Kullanıcı | 3 | Şimdi |
+| ~~7~~ | BİTTİ (01.01.2027, kullanıcı onayı): 21 sayfada 31 cümleden kaynaksız başarı yüzdeleri kaldırıldı. Kayıt `seo-content/success_rates_2027-01.json`, araç `tools/text_swap.py`, grup `change_groups.json`. Kaynaklı yüzdeler (E-max, veneer, köprü, sinüs lifting) bilerek duruyor. "%70 tasarruf" iddiaları 13 ile birlikte | – | – | – |
+| 8 | All-on-6 ve klinik seçme sayfalarına metin içi bağlantı, 6 yazı × 5 dil | Claude | 4 | 4 Ocak sonrası |
+| 9 | İmplant fiyat rehberi: EN, sonra DE (taslak hazır; PL .com'da yok) | Claude | 4 | 4 Ocak sonrası |
+| 10 | Çok tıklanan yaklaşık 10 sayfada ilk paragraf doğrudan cevap | Claude | 4 | 4 Ocak sonrası |
+| 11 | EN B1 ve E-max yeni metni | Claude | 4 | 14 Ocak sonrası |
+| 12 | EN ilk 20 sayfaya hekim satırı, önce hekim okur | Hekim, sonra Claude | 4 | Okununca |
+| 13 | PL/DE/RO/RU sayfalarda İngiltere fiyat karşılaştırması, yaklaşık 35 sayfa | Claude | 3 | Ocak ortası |
+| 14 | pl/all-on-4 ile pl/all-on-4-dental-implants-abroad ayrıştırma (birleştirme YOK) | Claude | 3 | Ocak sonu |
+| 15 | Adres grubu 2, 12 sayfa | Claude | 2 | 25 Ocak |
+| 16 | Almanca vidasız yazıyı /de adresine taşıma | Claude | 3 | 25 Ocak – 8 Şubat |
+| 17 | dateModified (153 sayfa), sayfa yolu (84), RU "Анталии" (26), 14 eski adres, tek CSS, RU alt bilgi boşluğu | Claude | 2 | Şubat |
+
+Klinikten: garanti kapsamı (tek implant üstü kron süresi), Hollywood Smile ve RU lamine paket fiyatı, zigoma/titanyum bar, hasta fotoğraf ve yorum izinleri, diploma bilgileri.
+Hatırlatmalar: 4 Ocak trafik, 14 ve 28 Ocak B1, 1 Şubat 35 metin.
+Form botu (01.01.2027): 24 saatte yaklaşık 45 deneme, 23 adres; formu teşekkür sayfasına GET ile gönderiyor. /thank-you istek sayısı gerçek form sayısı DEĞİLDİR.
+
+---
+
 ## ✅ Canlıya alma: DNS Vercel'e aktarıldı (28.12.2026)
 **Kurulum (Squarespace → akdenizdental.com → DNS):**
 - Ad sunucuları Cloudflare'den (eski yöneticinin hesabı) Squarespace'e alındı: nsb1–nsb4.squarespacedns.com.
@@ -27,7 +56,7 @@ Durum etiketleri: ⏸️ Beklemede · ⏳ Devam ediyor · ✅ Tamam
 - [x] 28.12.2026: Google'da henüz görünmeyen 102 blog yazısına (PL/DE/RO/RU) "ilgili yazılar" bloğu eklendi (`tools/related_links.py`). Korunan sayfalara dokunulmadı (`seo-content/gsc_protected_pages.txt`, 140 sayfa). llms.txt 5 dilde yeniden üretildi (`tools/build_llms.py`).
 - [ ] Search Console: 5 dil haritasını ayrıca göndermek (`sitemap-en.xml` … `sitemap-ru.xml`; isteğe bağlı, dil bazında takip için).
 - [ ] Search Console: ilk 20 sayfa için URL denetimi → "Dizine eklenmesini iste" (günde ~10). Ek: /pl/what-are-screwless-… ve /can-enamel-regrow.
-- [ ] 1 gün sonra: DNS yayılması bitti mi, tekrar canlı kontrol (scratchpad'deki live_check betiği / tools/preview_check.py mantığı).
+- [x] 1 gün sonra: DNS yayılması bitti mi, tekrar canlı kontrol (scratchpad'deki live_check betiği / tools/preview_check.py mantığı). → BİTTİ: site 28.12.2026'dan beri Vercel'de, canlı karşılaştırmalar temiz.
 - [ ] Form gönderimi ve reCAPTCHA canlı alan adında test (5 dilde teşekkür sayfası). Test101 kaydının e-postaya gelip gelmediği cevabı bekleniyor (30.12.2026: kullanıcı henüz bakmadı).
 - [ ] JivoChat, WhatsApp, GA4/GTM, Meta Pixel, Yandex Metrika canlıda çalışıyor mu.
 - [ ] E-posta: Google Workspace yönetim panelinden DKIM anahtarı kontrol edilecek; Squarespace'teki 2 DKIM kaydından fazlası silinecek. DMARC isteğe bağlı eklenebilir.
@@ -149,7 +178,7 @@ PR: https://github.com/digiroiio-lgtm/akdenizdentalcom/pull/1
 
 ## Lehçe tedavi sayfaları (2026-12-29, Google Ads verisine göre)
 - [x] 1. adım: pl/dental-implants ve pl/e-max (başlık, açıklama, H1, H2, fiyat ve ziyaret metni). Kullanıcı onayladı. 3–4 hafta sonra Search Console'da bak (önce: 12 tıklama sıra 17; 21 tıklama sıra 18, 16 ay).
-- [ ] 2. adım, 4 Ocak'tan sonra ve onayla. H1: all-on-4 "All-on-4 w Antalyi w Turcji: cała szczęka na 4 implantach" (şimdiki H1 all-on-4-dental-implants-abroad ile aynı); all-on-6 "All-on-6 w Antalyi w Turcji: cała szczęka na 6 implantach"; zirconium-crowns "Korony cyrkonowe w Antalyi w Turcji: cena i przebieg leczenia"; hollywood-smile "Hollywood Smile w Turcji: metamorfoza uśmiechu w Antalyi". İngiltere karşılaştırmaları ve "Скачать" kelimesi de.
+- [x] 2. adım, 4 Ocak'tan sonra ve onayla. H1: all-on-4 "All-on-4 w Antalyi w Turcji: cała szczęka na 4 implantach" (şimdiki H1 all-on-4-dental-implants-abroad ile aynı); all-on-6 "All-on-6 w Antalyi w Turcji: cała szczęka na 6 implantach"; zirconium-crowns "Korony cyrkonowe w Antalyi w Turcji: cena i przebieg leczenia"; hollywood-smile "Hollywood Smile w Turcji: metamorfoza uśmiechu w Antalyi". İngiltere karşılaştırmaları ve "Скачать" kelimesi de. → all-on-4, all-on-6, zirconium-crowns H1'leri 31.12.2026–01.01.2027'de onaylı listedeki metinlerle yayınlandı. Kalan: hollywood-smile H1 (fiyat onayıyla), İngiltere karşılaştırmaları (öncelik tablosu 13).
 - [x] 2. adımın taslağı hazır: `seo-content/drafts/2026-12-pl-4-sayfa-taslagi.html`. Yayın sırası: hollywood-smile, zirconium-crowns, 2–3 hafta sonra all-on-4, all-on-6.
 - [ ] Doktor: kron ve licówki kaç yıl dayanır? (zirconium-crowns 5–10 yıl, hollywood-smile 10–15 ve 5–10 yıl diyor)
 - .pl sitesi "w Turcji – cena 2026" aramalarını hedefler, .com/pl başlıkları "Antalya" ile ayrışır.
@@ -267,7 +296,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] 30.12.2026 PageSpeed mobil 86 (önceki test 96), plan onaylı: 5 ana sayfada yorum kartlarındaki iç içe bağlantılar ayrıldı, 20 önce-sonra fotoğrafına 640 px boy ve gerçek `sizes`, bayrak/WhatsApp/logo dosyaları aynı adreste küçültüldü, 4 dilde sosyal medya bağlantılarına ad.
 - [x] 30.12.2026 14:55 PageSpeed mobil (EN ana sayfa): hız 90, erişilebilirlik 93, SEO 100. Gerçek ziyaretçi CLS 0,28 (28 günlük, çoğu eski site); 25 Ocak'ta tekrar bak.
 - [ ] ÖNEMLİ JivoChat (30.12, JivoChat sunucusundan kontrol): beş dil kodu da silinmiş (`isDeleted:true`: EN rFQ5P23ADe, DE ou4qmgALgh, PL 4qTTIlcVKj, RO dNpOc9pQiG, RU DZXXbPCdBf; 332 sayfa). Ortak `4rX5NV9hTP` (333 sayfa) her denemede 504 zaman aşımı. Sohbet kutusu büyük olasılıkla hiçbir sayfada çıkmıyor. Tarayıcı testi (canlı 6 sayfa, telefon görünümü): kutu hiçbirinde yok. Deney: silinmiş kod önce çalışınca ikinci kod hiç başlamıyor (`jivo_magic_var`); yani ortak kod düzelse bile dil kodları kaldırılmalı. Kullanıcı panelden/destekten çalışan kodu gönderecek; onaysız dokunma. **Karar (kullanıcı, 30.12.2026): şimdilik kalsın; kullanıcı istemeden yeniden sorma.**
-- [ ] GA4 `G-5F4T38S98Z` hem sayfada hem GTM-KP2W6K3 üzerinden yükleniyor: çift sayım olabilir. Kullanıcı GTM etiket listesini gönderecek.
+- [x] GA4 `G-5F4T38S98Z` hem sayfada hem GTM-KP2W6K3 üzerinden yükleniyor: çift sayım olabilir. Kullanıcı GTM etiket listesini gönderecek. → BİTTİ: eski etiket 31.12.2026'da 358 sayfadan kaldırıldı, kalan G-NK1EXH5999.
 - [ ] 25 Ocak 2027: gerçek ziyaretçi verisi (28 gün) tamamen yeni siteye geçer; kayma 0,28 düşmüş mü bak (eski slider kayması 0,267 idi). Yüksekse önce yorum kutusuna bak.
 - [ ] 4 Ocak'tan sonra, önizleme ve onayla: 12 CSS dosyasını azaltma, yazı rengi kontrastı, slider noktalarının dokunma alanı.
 
@@ -310,12 +339,12 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - [x] B1 RO/DE YAYINLANDI (01.01.2027, kullanıcı onayı, PL sonucu beklenmedi), Dr. Akça satırıyla. Başlık, açıklama, H1 ve adres aynı. Karşılaştırma tabanı (Search Console), 17–27 Aralık günlük: RO 0,8 tık / 47 gösterim / sıra 8,8; DE 0,6 / 58 / 10,7. 1–16 Aralık: RO 1,8 / 100 / 6,1; DE 1,0 / 108 / 8,2. 14 ve 28 Ocak'ta PL ile birlikte bak; az veri, gösterim ve sıra esas. Kötüyse kullanıcıya sor, bu commit'i geri al.
 - [x] Yanlış dilde kalan yazılar düzeltildi (30.12.2026): 8 PL sayfa (indirme düğmesi, 4'ünde menü adları), 10 DE sayfa ("Не Gerne"). Başlık, metin, tarih aynı.
 - [x] İkinci dil taraması, beş dil (30.12.2026): düğmeler, menü ("Fly Ticket", "E max Veneers", "Home"), hekim sayfası "Klinik", FAQ "Dentiq", resim açıklamaları, bayrak adları. PL B1'deki 6 İngilizce paragraf bilerek kaldı: 4 Ocak sonrası yeni metinle silinir. Vidasız implantın PL adresindeki Almanca metin ayrı iş.
-- [ ] Tam metin bekleyenler (ayrı onayla, 4 Ocak karşılaştırmasından sonra): B1 ve E-max
+- [ ] Tam metin bekleyenler (ayrı onayla, 14 Ocak B1 sonucundan sonra): İngilizce B1 ve E-max. İngilizce B1 karşılaştırma sayfası, önce değişmesin.
 - [x] 4 İngilizce sayfa: inlay-onlay-vs-crown, b1-tooth-shade, emax-veneers-pros-and-cons, veneers-vs-crowns. Metin `seo-content/drafts/lead-2027-01/pages.json`, araç `tools/lead_page.py KLASÖR TARİH --only ...`, okuma dosyası `taslak-ve-hekim-okumasi.html`
 - [ ] Dr. Akça okusun; onaydan sonra yalnız o sayfa için `--reviewed`. Klinik: inley/onley yapılıyor mu, fiyatı? (tabloda şimdilik "Ask us")
 - [ ] B1 ve E-max'ta hekim satırı yeni metinle, metni okuyan hekimin adıyla gelir.
 - [ ] 4 Ocak karşılaştırması: 4 sayfa ayrı tablo; EN-INL, EN-VVC, EN-B1, EN-EMX kodlu mesaj sayısı. Tıklama 2 hafta %20'den fazla düşerse kullanıcıya bildir.
-- [ ] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları
+- [x] Yayında: gerçek tarih, `python3 tools/build_llms.py site`, WhatsApp test mesajı. Sonra: vidasız implant, ağız kokusu, B1'in PL/RO/DE sayfaları → BİTTİ: vidasız, ağız kokusu ve B1 PL/RO/DE yayında.
 
 ## Reklam sayfaları tek kalıp (30.12.2026, taslak, yayınlanmadı)
 - [x] 8 reklam sayfası ölçüldü ve puanlandı: `seo-content/drafts/lp-2027-01/rapor.html`. Tek kalıp aracı `tools/lp_unified.py` (yalnız önizleme yazar), örnek `seo-content/drafts/lp-2027-01/uk-all-on-6.html`.
@@ -367,8 +396,8 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 ## SEO, GEO ve AEO denetimi (31.12.2026)
 - [x] Rapor: `seo-content/drafts/2027-01-seo-geo-denetim.html` (359 sayfa; sitede değişiklik yok)
 - [x] A grubu yayınlandı (31.12.2026, kullanıcı onayı): llms.txt (354 bağlantı); site haritasında 105 tarih (`tools/sitemap_lastmod.py`); PL çalışma günü 65, "Kontakt" 65, RU "воскресенье" 66, RO "Vineri –" 67, tek adres biçimi 274 sayfa; `site/404.html` (`tools/page_404.py`, 8 dil, WhatsApp kodu "XX-404"); 96 px simge, `favicon.ico`, `apple-touch-icon.png`; 6 sayfada SSS verisi; can-enamel-regrow için 3 iç link
-- [ ] B grubuna eklendi: ru/faq ve de/faq'te "İngilizce konuşan hastalar" sorusu (metin hatası; ru/faq'te cevap Rusça konuşanları anlatıyor), RU alt bilgide gün aralarındaki boşluk
-- [ ] B grubu, 4 Ocak sonrası ve AYRI ONAYLA: tedavi sayfalarına doğrudan cevap girişi; yüzdeli başarı iddiaları (18 sayfa); hekim satırı (33 trafik sayfasının 4'ünde var); pl/our-history H1; all-on-4 "Antalya,Turkey"; 19 sayfada uzun H2; pl/all-on-4 ile pl/all-on-4-dental-implants-abroad (%83 aynı)
+- [x] B grubuna eklendi: ru/faq ve de/faq'te "İngilizce konuşan hastalar" sorusu (metin hatası; ru/faq'te cevap Rusça konuşanları anlatıyor), RU alt bilgide gün aralarındaki boşluk → SSS soruları 31.12.2026'da düzeldi. Kalan: RU alt bilgide gün aralarındaki boşluk (öncelik 17).
+- [ ] B grubu, 4 Ocak sonrası ve AYRI ONAYLA: tedavi sayfalarına doğrudan cevap girişi; yüzdeli başarı iddiaları (18 sayfa); hekim satırı (33 trafik sayfasının 4'ünde var); 19 sayfada uzun H2; pl/all-on-4 ile pl/all-on-4-dental-implants-abroad (%83 aynı)
 - [ ] Kullanıcı: Google Ads'te hatalı son URL `/uk/all-on-6https://akdenizdental.com/ro/lp-implant` (30.12 akşamından beri AdsBot 12 kez 404 aldı); Trustpilot, Google ve Facebook'ta aynı ad ve adres; WhatClinic ve Bookimed koşulları
 - llms-full.txt: şimdilik açılmayacak (öneri); kanıtlanmış etkisi yok
 
@@ -378,7 +407,7 @@ Kendi ölçütümüz (Google puanı değil): 59 → **75**. Site sağlık puanı
 - KORU: /dental-finance-turkey (İngiltere taksit sorularında yapay zekâ atıfı alıyor).
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): A2-03 gizli hekim kaydı 5 sayfadan silindi (şemada 111 = görünen 111); A2-21 Meta pikseli eşitlendi; A2-19 ru/faq ve de/faq sorusu düzeltildi
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): pl/faq sorusu ve cevabı Lehçe konuşan hastaya göre; ro/faq cevabı düzeltildi
-- [ ] KULLANICI: hangi GA4 hesabı kullanılıyor, G-NK1EXH5999 (GTM, WhatsApp olayları burada) mı G-5F4T38S98Z mi (A2-01); Search Console erişimi (A2-35); Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
+- [ ] KULLANICI (GA4 seçimi ve Search Console erişimi bitti): Google Ads adresi (A2-02); Trustpilot'taki olumsuz yorumlara cevap (A2-05)
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı, 4 Ocak beklenmedi): kaydırıcı dosyaları (rs6, rbtools, rslider 261 sayfa; rs6.css 332 sayfa) kaldırıldı, title-bg.webp önden çağrısı 253 sayfaya eklendi. 332 sayfa telefon ve masaüstünde öğe öğe karşılaştırıldı, fark 0. Geri alma: bu commit'i revert et.
 - NOT: ana sayfa önce-sonra fotoğrafları zaten geç yükleniyor (loading="lazy", 480/640 px); denetimdeki A2-23 kök nedeni yanlıştı, küçültmek netliği düşürür, yapılmadı.
 - [x] YAYINLANDI (31.12.2026, kullanıcı onayı): eski GA4 kodu G-5F4T38S98Z 358 sayfadan ve iki reklam sayfası aracından kaldırıldı. Aktif hesap G-NK1EXH5999 (GTM-KP2W6K3 içinden). Ziyaret, WhatsApp, telefon, form ve Google Ads kayıtları 7 sayfada önce/sonra test edildi, aynı. Taksit tıklaması (finance_apply_click) artık G-NK1EXH5999'a gidiyor.
