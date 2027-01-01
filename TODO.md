@@ -15,7 +15,7 @@ Etki 5 en yüksek (değerlendirme). 7–17 yayınları AYRI ONAY ister.
 | 4 | Gizlilik metni ve çerez izni: avukata göndermek | Kullanıcı, avukat | 5 | Şimdi |
 | 5 | Form e-postasında Rusça "нарколог" spam'i var mı? Varsa ASN "Servers Tech Fzco" (NL) engeli önerilir | Kullanıcı | 3 | Şimdi |
 | 6 | GA4: bağlantı hesabına Görüntüleyici izni | Kullanıcı | 3 | Şimdi |
-| 7 | Kanıtsız başarı yüzdeleri, 21 sayfa 31 cümle. TASLAK HAZIR (`seo-content/success_rates_2027-01.json`, `python3 tools/text_swap.py site …`, okunacak dosya `drafts/2027-01-basari-yuzdeleri-taslagi.html`), yayın onayı bekliyor. Yayında `seo-content/out_*.json` içindeki aynı cümleler de düzeltilir | Claude | 5 | Onay gelince (4 Ocak beklenmez) |
+| ~~7~~ | BİTTİ (01.01.2027, kullanıcı onayı): 21 sayfada 31 cümleden kaynaksız başarı yüzdeleri kaldırıldı. Kayıt `seo-content/success_rates_2027-01.json`, araç `tools/text_swap.py`, grup `change_groups.json`. Kaynaklı yüzdeler (E-max, veneer, köprü, sinüs lifting) bilerek duruyor. "%70 tasarruf" iddiaları 13 ile birlikte | – | – | – |
 | 8 | All-on-6 ve klinik seçme sayfalarına metin içi bağlantı, 6 yazı × 5 dil | Claude | 4 | 4 Ocak sonrası |
 | 9 | İmplant fiyat rehberi: EN, sonra DE (taslak hazır; PL .com'da yok) | Claude | 4 | 4 Ocak sonrası |
 | 10 | Çok tıklanan yaklaşık 10 sayfada ilk paragraf doğrudan cevap | Claude | 4 | 4 Ocak sonrası |
