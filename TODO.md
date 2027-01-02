@@ -37,7 +37,11 @@ Zirkonyum EN düşüşü: 1–15 Aralık 447, 16–30 Aralık 25 gösterim; taş
 Romence bulgu: "dinti/dantura + turcia" aramaları 14.11–29.12 arası 2.002 gösterim, 4 tıklama, çoğu ro/all-on-6 (7–12. sıra). Yeni hedef sayfa ro/implanturi-dentare-dantura-completa.
 Google İşletme Profili metinleri: `drafts/2027-01-google-isletme-profili.html` (kullanıcı girer). Sprint 4'e aday: DE/PL/RO/RU zirkonyum sayfalarındaki yanlış sağlık cümleleri ("%70 tasarruf", "dezavantajı yok"), İngilizcesi Sprint 2'de düzeldi.
 
-Klinikten: garanti kapsamı (tek implant üstü kron süresi), Hollywood Smile ve RU lamine paket fiyatı, zigoma/titanyum bar, hasta fotoğraf ve yorum izinleri, diploma bilgileri.
+**Sprint 4 TASLAĞI HAZIR (02.01.2027), yayın onayı bekliyor:** `seo-content/sprint4_2027-01.json` (102 satır, 48 sayfa), garanti sayfası 5 dil (`seo-content/drafts/guarantee/*.txt`), DE rehber `seo-content/drafts/price-guide-de.txt` → `/de/zahnimplantate-tuerkei-kosten`; `python3 tools/sprint4_apply.py site`, kurucu `tools/guide_page.py`, okunacak dosya `drafts/2027-01-sprint4-taslagi.html`. **Garanti metninde 9 satır "?? " ile işaretli (klinik teyidi + avukat); teyitsizken araç siteye yazmaz.** Garantisiz yayın istenirse: garanti sayfaları, grup 6'daki garanti bağlantıları ve `GU` bağlantılı satırlar ayrılmalı. Yayında: `url_slugs_native.json` ve `page_lang` için yeni adresler, llms özetleri, site haritası tarihi, grup, 1 Şubat hatırlatması.
+Kullanıcı cevapları (02.01.2027): implant üstü kron garantisi 5 yıl; garanti işleminde tedavi ücretsiz, uçak/otel/transfer hastadan; kron ömrü 10–15 yıl; eski kronu sökmek fiyata dahil.
+Trustpilot: 7 olumsuz yorum için cevaplar hazır, kullanıcıya gönderildi; hasta bilgisi içerdiği için depoda YOK. İkisi avukat görmeden yayınlanmaz. İngiltere All-on-4 fiyatı için güvenilir kaynak bulunamadı. Sonra bakılacak: "sigara kan dolaşımını %70'e kadar azaltır" cümlesi (how-long-do-all-on-4…, 5 dil) kaynaksız.
+
+Klinikten: garanti kapsam dışı hâller ve E-max garantisi, Hollywood Smile ve RU lamine paket fiyatı, zigoma/titanyum bar, hasta fotoğraf ve yorum izinleri, diploma bilgileri.
 Hatırlatmalar: 4 Ocak trafik, 14 ve 28 Ocak B1, 1 Şubat 35 metin.
 Form botu (01.01.2027): 24 saatte yaklaşık 45 deneme, 23 adres; formu teşekkür sayfasına GET ile gönderiyor. /thank-you istek sayısı gerçek form sayısı DEĞİLDİR.
 
